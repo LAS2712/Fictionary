@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_arts",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_arts",
+    "name": "Kunst, Musik & Theater",
+    "description": "Geheimnisvolle Begriffe aus Oper, Bühne, Malerei, Buchdruck und Musikgeschichte.",
+    "emoji": "🎻",
+    "accentColorIndex": 7,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_art_01",
+        "word": "Souffleur",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/zuˈfløːɐ̯/",
+        "trueDefinition": "Mitarbeiter am Theater, der während einer Aufführung verborgen den Text mitliest und Schauspielern bei Gedächtnislücken leise einhilft.",
+        "fakeDefinitions": [
+          "Ein technischer Bühnenhelfer, der mit großen Blasebälgen Wind- und Sturmgeräusche hinter der Kulisse erzeugt.",
+          "Ein französischer Fachbegriff für den Stimmtrainer, der Opernsängern kurz vor dem Auftritt Atemübungen vorgibt.",
+          "Der feierliche erste Trompetenstoß aus dem Orchestergraben, der das Publikum zur Ruhe ruft.",
+          "Ein spezialisierter Maskenbildner für historische Perücken und künstliche Bärte im klassischen Schauspiel.",
+          "Ein schmaler Luftkanal unter dem Bühnenboden, der dichten Kunstnebel gleichmäßig in den Raum bläst.",
+          "Ein Theaterkritiker der Barockzeit, der seinen Bericht noch während der Pause in Druck gab."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_02",
+        "word": "Inspizient",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɪnspiˈt͡si̯ɛnt/",
+        "trueDefinition": "Organisatorischer Leiter des Bühnenablaufs im Theater, der Auftritte, Lichtwechsel, Tonzeichen und Umbauten sekundengenau koordiniert.",
+        "fakeDefinitions": [
+          "Ein behördlicher Gutachter, der historische Theatergebäude vor jeder Spielzeit auf Brandschutz prüft.",
+          "Ein musikalischer Assistent, der im Orchestergraben die Notenblätter der ersten Geiger umblättert.",
+          "Derjenige Schauspieler einer Truppe, der sämtliche Nebenrollen bei plötzlicher Krankheit kurzfristig übernimmt.",
+          "Ein Kunsthändler, der die Echtheit antiker Gemälde unter starkem Streiflicht und Lupe untersucht.",
+          "Der künstlerische Berater eines Museums, der die genaue Reihenfolge neuer Gemälde im Saal bestimmt.",
+          "Ein Garderobenmeister, der vor jedem Akt die historische Genauigkeit der getragenen Kostüme überprüft."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_03",
+        "word": "Proszenium",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/pʁoˈst͡seːni̯ʊm/",
+        "trueDefinition": "Der vorderste Abschnitt einer Theaterbühne zwischen dem Hauptvorhang und dem Orchestergraben beziehungsweise dem Zuschauerraum.",
+        "fakeDefinitions": [
+          "Eine kurze einleitende Szene vor dem eigentlichen ersten Akt, in der ein Erzähler die Vorgeschichte schildert.",
+          "Die oberste, halbkreisförmige Galerie in alten Opernhäusern mit ausschließlich günstigen Stehplätzen.",
+          "Ein kunstvoll bemalter Hintergrundvorhang aus Leinwand, der eine weite Landschaft vortäuscht.",
+          "Der schallgedämpfte Probenraum unter dem Dach eines Schauspielhauses für erste Leseproben.",
+          "Die feierliche Eröffnungsansprache des Intendanten am ersten Abend einer neuen Theatersaison.",
+          "Ein schwerer, vergoldeter Holzrahmen, der den Blick auf das gesamte Bühnenbild seitlich abschließt."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_04",
+        "word": "Schnürboden",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃnyːɐ̯ˌboːdn̩/",
+        "trueDefinition": "Hoch oben im Bühnenturm eines Theaters angebrachtes Gerüst, von dem aus Kulissen, Vorhänge und Scheinwerfer über Seilzüge bewegt werden.",
+        "fakeDefinitions": [
+          "Eine historische Werkstatt im Theater, in der enge Korsette und historische Bühnenkleider angepasst wurden.",
+          "Ein rutschfester, mit dünnen Hanfseilen markierter Probenboden für präzise Schrittfolgen im Ballett.",
+          "Der hölzerne Lattenrost unter dem eigentlichen Bühnenboden, auf dem Versenkungsmaschinen laufen.",
+          "Ein kleiner Lagerraum hinter der Bühne, in dem abgebaute Seile und alte Vorhänge getrocknet werden.",
+          "Die fein abgestimmte Bespannung eines großen Gemälderahmens mit roher, unbehandelter Malleinwand.",
+          "Ein schmaler Laufsteg oberhalb des Zuschauerraums zur Wartung der großen Kronleuchter."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_05",
+        "word": "Guckkastenbühne",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʊkkastn̩ˌbyːnə/",
+        "trueDefinition": "Klassische, nach drei Seiten geschlossene Theaterbühne, in die das Publikum wie durch einen Bilderrahmen nur von vorn hineinblickt.",
+        "fakeDefinitions": [
+          "Ein tragbares Miniaturtheater aus Holz mit winzigen Papierfiguren für bürgerliche Wohnzimmer des neunzehnten Jahrhunderts.",
+          "Eine winzige, fest verglaste Regiekabine ganz hinten im Saal zur Überwachung von Licht und Ton.",
+          "Ein besonders kleines Kellertheater mit weniger als dreißig dicht gedrängten Zuschauerplätzen.",
+          "Eine historische Jahrmarktsbude, in der Besucher durch winzige Linsen gemalte Stadtansichten betrachteten.",
+          "Eine erhöhte Nebenbühne im Barocktheater, auf der nur kurze pantomimische Zwischenspiele stattfanden.",
+          "Ein aufklappbares Holzmodell eines Bühnenbildners zur ersten Vorstellung neuer Kulissenentwürfe."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_06",
+        "word": "Fundus",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfʊndʊs/",
+        "trueDefinition": "Umfangreiches Lager eines Theaters oder Filmstudios, in dem Kostüme, Möbel und Requisiten aus zahlreichen Produktionen gesammelt aufbewahrt werden.",
+        "fakeDefinitions": [
+          "Die tragende steinerne Grundmauer unter einer großen Freilichtbühne zur Verbesserung der Akustik.",
+          "Ein feierlicher Abschlussakkord im tiefsten Bassregister, der ein mehrstimmiges Chorwerk beendet.",
+          "Die sorgfältig vorbereitete erste Grundierungsschicht aus Kreide und Leim auf einer hölzernen Altartafel.",
+          "Ein vollständiges Verzeichnis sämtlicher im Besitz eines Museums befindlichen Druckgrafiken.",
+          "Die unterste Schublade eines traditionellen Setzkastens für besonders seltene Sonderzeichen.",
+          "Ein geheimer Hohlraum unter historischen Konzertpodien zur Verstärkung tiefer Streicherklänge."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_07",
+        "word": "Claqueur",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/klaˈkøːɐ̯/",
+        "trueDefinition": "Bezahlter Zuschauer in Opern oder Theatern, der durch gezieltes Klatschen und Bravorufe das übrige Publikum zum Applaus animieren soll.",
+        "fakeDefinitions": [
+          "Ein Musiker im Orchester, der ausschließlich kleine Holzklappern und Kastagnetten im Takt bedient.",
+          "Ein aufwendiger, klappbarer Zylinderhut aus schwarzer Seide für feierliche Opernabende des neunzehnten Jahrhunderts.",
+          "Ein bissiger Theaterkritiker, der neue Stücke grundsätzlich wegen kleinster Fehler scharf verspottet.",
+          "Ein Bühnenarbeiter, der kurz vor jedem Szenenwechsel mit einer Holzklappe den Einsatz markiert.",
+          "Ein geschickter Steptänzer in französischen Varietés, dessen Schuhe mit Metallplättchen beschlagen sind.",
+          "Ein ungeduldiger Zuschauer, der bei zu langen Umbauten demonstrativ mit dem Gehstock auf den Boden pocht."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_08",
+        "word": "Koloratur",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/koloʁaˈtuːɐ̯/",
+        "trueDefinition": "Virtuose, stark verzierende Gesangspassage aus raschen Läufen, Sprüngen und Trillern, wie sie besonders in barocken und klassischen Opernarien vorkommt.",
+        "fakeDefinitions": [
+          "Das nachträgliche Einfärben schwarzweißer Kupferstiche mit zarten, durchscheinenden Wasserfarben von Hand.",
+          "Die gezielte Abstimmung von Kostümfarben und Bühnenbeleuchtung in modernen Operninszenierungen.",
+          "Die feine, leuchtende Farbigkeit venezianischer Gemälde im Vergleich zur strengen Zeichnung der Toskana.",
+          "Ein historisches Handbuch für Buchdrucker über das richtige Anmischen roter und blauer Druckfarben.",
+          "Die stimmungsvolle Mischung verschiedener Holz- und Blechblasinstrumente in einer sinfonischen Partitur.",
+          "Eine dünne farbige Tönung des Buchschnitts zum Schutz vor raschem Vergilben durch Sonnenlicht."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_09",
+        "word": "Falsett",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/falˈzɛt/",
+        "trueDefinition": "Hohe, leicht und meist luftig klingende Gesangslage der männlichen Stimme oberhalb des normalen Bruststimmumfangs.",
+        "fakeDefinitions": [
+          "Ein beabsichtigt schief gespielter Ton in humoristischen Opern, um eine komische Figur zu kennzeichnen.",
+          "Eine schmale, künstlich vorgetäuschte Buchseite, die beim Binden alter Prachtbände als Schutz eingelegt wurde.",
+          "Ein kurzes, zweistimmiges Zwischenspiel für zwei Flöten zwischen zwei dramatischen Opernszenen.",
+          "Eine besonders feine Falte im gemalten Gewand barocker Heiligenfiguren zur Betonung von Bewegung.",
+          "Ein kleines, verstimmtes Übungsklavier hinter der Bühne zum leisen Einsingen der Chorsänger.",
+          "Die rasche Wiederholung eines einzigen tiefen Tons auf der Pauke unmittelbar vor dem Finale."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_10",
+        "word": "Glissando",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡlɪˈsando/",
+        "trueDefinition": "Stufenloses, fließendes Hinübergleiten von einem Ton zu einem anderen, etwa durch Entlangfahren auf einer Saite, Klaviatur oder Harfe.",
+        "fakeDefinitions": [
+          "Ein spiegelglatter, glänzender Lacküberzug auf kostbaren Konzertgeigen zum Schutz des Resonanzholzes.",
+          "Ein besonders sanfter, scheinbar schwereloser Gleitschritt im klassischen romantischen Ballett.",
+          "Das allmähliche, kaum merkliche Verklingen eines letzten Orchesterakkords bis in völlige Stille.",
+          "Eine glänzende Silberschicht auf barocken Bühnenkulissen, die im Kerzenlicht fließendes Wasser nachahmt.",
+          "Die gleichmäßige Bewegung des Dirigentenstabs bei besonders ruhigen, getragenen langsamen Sätzen.",
+          "Ein rasches, trockenes Abstoppen schwingender Becken unmittelbar nach einem lauten Schlag."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_11",
+        "word": "Pizzicato",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/pɪt͡siˈkaːto/",
+        "trueDefinition": "Spielweise bei Streichinstrumenten, bei der die Saiten nicht mit dem Bogen gestrichen, sondern kurz mit den Fingern gezupft werden.",
+        "fakeDefinitions": [
+          "Eine sehr rasche, stechend kurze Artikulation bei Holzblasinstrumenten in heiteren Opernouvertüren.",
+          "Ein winziger, spitzer Zeichenstift aus Hartblei für feinste Schraffuren in der Architekturzeichnung.",
+          "Ein kurzes, witziges Gesangsduett zweier Dienerfiguren in der italienischen komischen Oper.",
+          "Eine punktierte Maltechnik, bei der reine Farbtupfer winzig dicht nebeneinander gesetzt werden.",
+          "Ein leichter Schlag mit dem hölzernen Rücken des Geigenbogens direkt auf die gespannten Saiten.",
+          "Eine winzige, kaum sichtbare Kerbe am Rand einer Druckplatte zur exakten Ausrichtung des Papiers."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_12",
+        "word": "Mordent",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/mɔʁˈdɛnt/",
+        "trueDefinition": "Kurze musikalische Verzierung, bei der der Hauptton sehr rasch einmal mit dem unmittelbar darunterliegenden Nebenton abgewechselt wird.",
+        "fakeDefinitions": [
+          "Eine ätzende Säuremischung, mit der Kupferstecher tiefe Linien in polierte Metallplatten fressen ließen.",
+          "Ein besonders scharf und schneidend klingender Dämpfer aus Messing für hohe Orchestertrompeten.",
+          "Eine finstere, spannungsgeladene Melodiefolge, die in Opern regelmäßig einen Verrat ankündigt.",
+          "Ein historisches Bindemittel aus Knochenleim und Kalk zum dauerhaften Vergolden von Bilderrahmen.",
+          "Ein abrupter, harter Abbruch einer langen Arie mitten auf einem unaufgelösten Spannungston.",
+          "Ein spitzer Stichel aus gehärtetem Stahl zum Nachschneiden abgenutzter Holzschnittstöcke."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_13",
+        "word": "Synkope",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/zʏnˈkoːpə/",
+        "trueDefinition": "Rhythmische Verschiebung in der Musik, bei der ein eigentlich unbetonter Taktteil betont und über die nachfolgende betonte Zählzeit hinweg gebunden wird.",
+        "fakeDefinitions": [
+          "Das gleichzeitige Erklingen zweier völlig verschiedener Tonarten in modernen sinfonischen Werken.",
+          "Ein abrupter Wechsel von sehr lautem Orchesterspiel zu einem kaum hörbaren Einzelinstrument.",
+          "Die exakte zeitliche Abstimmung zwischen einem laufenden Stummfilm und der begleitenden Klaviermusik.",
+          "Ein kunstvoller Zweiklang im Barockgesang, bei dem zwei Stimmen exakt im gleichen Atemzug schließen.",
+          "Die bewusste Verkürzung einer zu langen Opernpartitur für eine besonders knappe Aufführung.",
+          "Ein kleines hölzernes Schlagwerkzeug, das zwei kurze, trockene Klicktöne rasch hintereinander erzeugt."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_14",
+        "word": "Fermate",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/fɛʁˈmaːtə/",
+        "trueDefinition": "Musikalisches Zeichen aus einem kleinen Bogen mit Punkt über einer Note oder Pause, das den Klang nach freiem Ermessen über seinen Notenwert hinaus verlängert.",
+        "fakeDefinitions": [
+          "Ein fester, unverschiebbarer Metallstift in Klavieren, um den die obersten Stahlsaiten gewickelt sind.",
+          "Die vorgeschriebene, unveränderliche Grundgeschwindigkeit eines klassischen Satzes am Beginn der Partitur.",
+          "Ein schwerer Eisenriegel, der nach einer Vorstellung den großen eisernen Sicherheitsvorhang verriegelt.",
+          "Eine abschließende Signatur des Künstlers in der unteren rechten Ecke eines fertiggestellten Kupferstichs.",
+          "Ein schmaler, fester Kartonstreifen, mit dem Buchbinder den Buchrücken vor dem Beziehen verstärken.",
+          "Ein plötzliches, genau festgelegtes Verstummen sämtlicher Streicher für genau einen ganzen Takt."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_15",
+        "word": "Sarabande",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/zaʁaˈbandə/",
+        "trueDefinition": "Langsamer, feierlicher höfischer Tanz im Dreiertakt mit betonter zweiter Zählzeit, der ein fester Bestandteil barocker Instrumentalsuiten ist.",
+        "fakeDefinitions": [
+          "Eine bunte, goldbestickte Seidenschärpe, die historische Hofmusiker zu festlichen Konzerten trugen.",
+          "Eine kleine Gruppe fahrender Straßenmusikanten, die im siebzehnten Jahrhundert mit Lauten durch Städte zog.",
+          "Ein besonders feines, gestreiftes Vorsatzpapier aus Italien für kostbare handgebundene Musiknoten.",
+          "Ein geschwungener hölzerner Balkon in venezianischen Opernhäusern direkt neben der großen Bühne.",
+          "Eine alte arabische Bezeichnung für die kunstvoll geschnitzte Schallöffnung einer Barocklaute.",
+          "Ein lebhafter, von Kastagnetten begleiteter Abschlusstanz am Ende spanischer Komödien."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_16",
+        "word": "Gigue",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʒiːk/",
+        "trueDefinition": "Rascher, schwungvoller Barocktanz ursprünglich englisch-irischer Herkunft, der klassischerweise den lebhaften Schlusssatz einer Instrumentalsuite bildet.",
+        "fakeDefinitions": [
+          "Eine kleine, birnenförmige historische Geige mit nur drei Darmsaiten für fahrende Spielleute.",
+          "Ein kurzer, witziger Zwischenruf des Chores in französischen Barockopern unmittelbar vor dem Finale.",
+          "Ein schmaler, gebogener Schnitzmeißel für besonders feine Faltenwürfe in barocken Holzskulpturen.",
+          "Eine drehbare mechanische Figur auf historischen Spieluhren, die im Takt der Melodie hüpft.",
+          "Ein schneller, kaum gehörter Vorschlagston vor einem langen Triller auf dem Cembalo.",
+          "Eine leichte, rasch hingeworfene Federzeichnung als erster Entwurf für ein großes Deckengemälde."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_17",
+        "word": "Barcarole",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/baʁkaˈʁoːlə/",
+        "trueDefinition": "Wiegenliedartig schwingendes Gesangs- oder Instrumentalstück im Sechsachteltakt, inspiriert vom gleichmäßigen Ruderschlag venezianischer Gondolieri.",
+        "fakeDefinitions": [
+          "Eine festliche, mit bemalten Segeln geschmückte Theaterkulisse für Seestücke des achtzehnten Jahrhunderts.",
+          "Ein tiefes, weich klingendes Blechblasinstrument mit eng gewundenem Schallrohr für Platzkonzerte.",
+          "Eine aufwendige, vergoldete Holzleiste in Wellenform rund um barocke Spiegel und Porträts.",
+          "Ein langer, getragener Trauergesang für Männerchor ohne jede instrumentale Begleitung.",
+          "Eine besondere Spielart des Cembalos, bei der zwei Töne ständig weich gegeneinander gerieben werden.",
+          "Ein kleines, handliches Liederbuch für Reisende mit beliebten Opernmelodien des neunzehnten Jahrhunderts."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_18",
+        "word": "Bänkelsang",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɛŋkl̩ˌzaŋ/",
+        "trueDefinition": "Historische volkstümliche Vortragskunst auf Jahrmärkten, bei der fahrende Sänger von einer kleinen Bank herab schaurige Geschichten mit Bildtafeln besangen.",
+        "fakeDefinitions": [
+          "Ein mehrstimmiger, einfacher Kirchengesang, bei dem die Gemeinde abwechselnd in den vorderen und hinteren Bänken sang.",
+          "Das leise, rhythmische Summen von Handwerkern an langen Werkbänken zur Erleichterung eintöniger Arbeit.",
+          "Eine spöttische Bezeichnung für die derben Trinklieder, die Studenten an langen Wirtshausbänken anstimmten.",
+          "Ein altes Kinderliederspiel, bei dem alle Sänger auf einer langen Holzbank im Takt die Plätze tauschen.",
+          "Ein zweistimmiger Wechselgesang zweier Sänger im Orchestergraben während langer Bühnenumbauten.",
+          "Eine improvisierte Spottdichtung, die bei Handwerkerfesten auf den Meister der Zunft gesungen wurde."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_19",
+        "word": "Moritat",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/moʁiˈtaːt/",
+        "trueDefinition": "Schaurig-moralisches Erzähllied über Verbrechen, Unglücke oder tragische Schicksale, das früher mit erhobenem Zeigefinger auf Märkten vorgetragen wurde.",
+        "fakeDefinitions": [
+          "Ein kurzes, nachdenkliches Bühnenmonolog-Stück unmittelbar vor dem tragischen Ende einer Oper.",
+          "Eine mittelalterliche Holztafel mit gemalten Sprichwörtern, die in Ratsstuben zur Mahnung hing.",
+          "Ein langsamer, schwermütiger Trauermarsch für gedämpfte Trommeln und tiefe Bläser.",
+          "Eine streng geregelte Gedichtform aus genau vierzehn Zeilen mit moralischer Schlusswendung.",
+          "Ein dunkler, erdfarbener Lack, mit dem Gemälde absichtlich älter und düsterer wirken sollten.",
+          "Ein historisches Lehrstück für Klosterschüler, das ausschließlich in lateinischer Sprache aufgeführt wurde."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_20",
+        "word": "Gassenhauer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡasn̩ˌhaʊ̯ɐ/",
+        "trueDefinition": "Äußerst eingängiges, populäres Lied mit schlichter Melodie, das sich rasch verbreitet und überall auf den Straßen mitgesungen wird.",
+        "fakeDefinitions": [
+          "Ein grober, wenig geschliffener Holzbildhauer, der günstige Heiligenfiguren für schlichte Straßenkapellen fertigte.",
+          "Ein besonders lautes, derbes Schwankstück, das wandernde Theatertruppen unter freiem Himmel spielten.",
+          "Ein breiter, kraftvoller Pinselstrich in der modernen Malerei, der gezielt unruhige Kanten stehen lässt.",
+          "Ein historischer Straßenmusiker, der mit einer großen Trommel durch enge Altstadtgassen zog und Aufführungen ankündigte.",
+          "Eine abfällige Bezeichnung unter Schriftsetzern für billig und flüchtig gedruckte Flugblätter.",
+          "Ein kurzer, schmissiger Trommelwirbel, mit dem Straßenkünstler Passanten vor ihrem Auftritt versammelten."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_21",
+        "word": "Hackbrett",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhakˌbʁɛt/",
+        "trueDefinition": "Trapezförmiges Saiteninstrument mit vielen paarweise gespannten Metallsaiten, das mit zwei leichten, gebogenen Holzschlägeln angeschlagen wird.",
+        "fakeDefinitions": [
+          "Eine dicke, fein geschliffene Platte aus Birnbaumholz, aus der Künstler grobe Holzschnitte herausschlagen.",
+          "Ein einfaches Rhythmusinstrument aus der Volksmusik, bei dem zwei Holzbretter klappernd gegeneinandergeschlagen werden.",
+          "Die abgenutzte, von Messerschnitten gezeichnete Arbeitsplatte eines Buchbinders zum Zuschneiden von Pappe.",
+          "Ein altes, hart klingendes Übungsklavier ohne Resonanzboden für angehende Organisten.",
+          "Ein schmales Resonanzbrett unter dem Schuh von Volkstänzern zur Verstärkung rhythmischer Stampfschritte.",
+          "Ein grob behauenes Holzgestell, auf dem Bildhauer feuchten Ton vor dem Modellieren kräftig durchkneten."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_22",
+        "word": "Theorbe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/teˈɔʁbə/",
+        "trueDefinition": "Große barocke Basslaute mit auffällig langem zweitem Hals für frei schwingende, unverkürzte tiefe Begleitsaiten.",
+        "fakeDefinitions": [
+          "Eine theoretische Abhandlung der Renaissance über die mathematischen Verhältnisse harmonischer Tonintervalle.",
+          "Ein halbkugelförmiges Resonanzgewölbe über historischen Theaterbühnen zur besseren Schallverteilung.",
+          "Ein kleines, tragbares Tasteninstrument mit zwei kurzen Pfeifenreihen für weltliche Hofkonzerte.",
+          "Eine kunstvoll verzierte Metallschließe aus Messing an besonders dicken mittelalterlichen Prachthandschriften.",
+          "Ein tiefes, hölzernes Blasinstrument in Schlangenform, das im Kirchenchor die Männerstimmen stützte.",
+          "Ein gewölbter Spiegel in der Ateliermalerei, mit dem Künstler verzerrte Perspektiven überprüften."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_23",
+        "word": "Cembalo",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡ʃɛmbalo/",
+        "trueDefinition": "Historisches Tasteninstrument des Barock, bei dem die Saiten nicht durch Hämmer angeschlagen, sondern von kleinen Kielen angerissen werden.",
+        "fakeDefinitions": [
+          "Ein kleines, rundes Beckenpaar aus Bronze, das in barocken Opern nur an dramatischen Höhepunkten erklingt.",
+          "Ein zierliches Streichinstrument der Renaissance, das beim Spielen aufrecht zwischen den Knien gehalten wird.",
+          "Ein aufwendiges, mit Einlegearbeiten verziertes Notenpult für zwei gleichzeitig spielende Kammermusiker.",
+          "Ein kleines, hohes Glockenspiel aus genau zwölf gestimmten Stahlstäben in barocken Kirchenkantaten.",
+          "Ein tragbarer hölzerner Kasten mit Kurbel, der über eine Stiftwalze kurze Tanzmelodien abspielt.",
+          "Eine besonders kleine, tragbare Hausorgel mit ledernem Blasebalg auf dem Schoß des Spielers."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_24",
+        "word": "Schalmei",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʃalˈmaɪ̯/",
+        "trueDefinition": "Historisches, laut und durchdringend klingendes Holzblasinstrument mit Doppelrohrblatt und trichterförmigem Schallbecher, Vorläufer der Oboe.",
+        "fakeDefinitions": [
+          "Ein zartes, lyrisches Liebeslied aus dem späten Mittelalter, das ausschließlich zur Harfe gesungen wurde.",
+          "Eine flache, muschelförmige Palette aus Porzellan zum Anmischen kostbarer blauer Farbpigmente.",
+          "Ein kleines, hölzernes Saiteninstrument mit rundem Bauch, das Hirten im Gebirge spielten.",
+          "Die dünne, halbdurchsichtige Farbschicht aus Bienenwachs über antiken Porträtmalereien.",
+          "Ein melodischer Wechselruf zwischen zwei Waldhörnern im langsamen Satz romantischer Sinfonien.",
+          "Eine schmale, schallreflektierende Holzwand hinter kleinen Kammermusikensembles im Konzertsaal."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_25",
+        "word": "Krummhorn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkʁʊmˌhɔʁn/",
+        "trueDefinition": "Unten hakenförmig gebogenes Holzblasinstrument der Renaissance mit aufgesetzter Windkapsel und kräftigem, näselndem Klang.",
+        "fakeDefinitions": [
+          "Ein kleines, gebogenes Signalhorn aus Rinderhorn, mit dem Bühnenmeister früher die Pause beendeten.",
+          "Ein krumm geschliffener, feiner Polierstein aus Achat zum Glätten von Blattgold in mittelalterlichen Büchern.",
+          "Ein barockes Waldhorn mit absichtlich verbogenem Schalltrichter für gedämpfte Echowirkungen.",
+          "Die geschwungene hölzerne Schnecke ganz oben am Wirbelkasten alter Gamben und Violinen.",
+          "Ein spöttischer Ausdruck unter Musikern für einen ungeschickten Bläser, der regelmäßig Töne verfehlt.",
+          "Ein gebogener Knochenfalzer der Buchbinder zum sauberen Knicken dicker, schwerer Büttenbogen."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_26",
+        "word": "Maultrommel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmaʊ̯lˌtʁɔml̩/",
+        "trueDefinition": "Kleines, an die Zähne gehaltenes Metallinstrument mit elastischer Zunge, die angezupft wird, während die Mundhöhle als veränderlicher Klangraum wirkt.",
+        "fakeDefinitions": [
+          "Eine winzige, handgehaltene Rahmentrommel mit Ziegenfell, die Spielleute mit den Fingern beklopften.",
+          "Ein humorvoller Spitzname für einen übermäßig geschwätzigen Schauspieler, der jede Pause füllt.",
+          "Ein kleines, trichterförmiges Sprachrohr aus Blech, mit dem Regisseure früher über weite Bühnen riefen.",
+          "Eine besondere Gesangstechnik im Alpenraum mit raschem, klapperndem Zungenschlag ohne Instrumente.",
+          "Ein hölzernes Rhythmusgerät in Form eines Tierkopfes, dessen beweglicher Kiefer im Takt klappert.",
+          "Ein winziges, rundes Metallgehäuse im Inneren alter Blechblasinstrumente zur Erzeugung summender Töne."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_27",
+        "word": "Glasharmonika",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡlaːshaʁˌmoːnika/",
+        "trueDefinition": "Musikinstrument aus ineinander geschachtelten, auf einer waagerechten Achse rotierenden Glasschalen, die durch Berühren mit nassen Fingern erklingen.",
+        "fakeDefinitions": [
+          "Ein kleines, zartes Handzuginstrument mit durchsichtigen Klangzungen aus dünn geschliffenem Kristallglas.",
+          "Eine Reihe verschieden hoch mit Wasser gefüllter Weingläser, die mit dünnen Korkschlägeln geschlagen werden.",
+          "Eine historische Beleuchtungsanlage vor Opernbühnen mit bunten Glasfiltern für fließende Farbwechsel.",
+          "Ein zartes, glockenartiges Orgelregister, dessen Pfeifen vollständig aus dünnwandigem Glas geblasen sind.",
+          "Ein optisches Spielzeug des achtzehnten Jahrhunderts, das zu leiser Musik farbige Lichtkreise an die Wand warf.",
+          "Ein kleiner, geschlossener Resonanzkasten mit Glasdeckel zum Schutz kostbarer Spieluhren."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_28",
+        "word": "Sgraffito",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/sɡʁaˈfiːto/",
+        "trueDefinition": "Künstlerische Kratztechnik, bei der aus übereinanderliegenden verschiedenfarbigen Putz- oder Farbschichten Ornamente bis zur unteren Schicht freigekratzt werden.",
+        "fakeDefinitions": [
+          "Eine schnelle, skizzenhafte Kohlezeichnung auf rauem Papier zur ersten Planung großer Wandgemälde.",
+          "Die heimliche, winzige Signatur eines Baumeisters in einer kaum sichtbaren Ecke einer Steinfassade.",
+          "Eine besonders raue, grobkörnige Mischung aus Ölfarbe und feinem Marmormehl für plastische Oberflächen.",
+          "Ein italienisches Druckverfahren des Barock, bei dem Buchstaben erhaben in nassen Karton gepresst wurden.",
+          "Eine absichtlich ungleichmäßige, fleckige Vergoldung von Bilderrahmen zur Erzielung antiker Wirkung.",
+          "Ein schmales, dekoratives Friesband aus bemalten Keramikfliesen rund um hohe Museumssäle."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_29",
+        "word": "Gouache",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡuˈaʃ/",
+        "trueDefinition": "Mit Wasser verdünnbare, durch Kreidezusatz stark deckende und samtig matt auftrocknende Malerei mit leuchtenden Farbpigmenten.",
+        "fakeDefinitions": [
+          "Eine durchsichtige, stark wässrige Grundierschicht auf frischem Kalkputz unmittelbar vor der Freskomalerei.",
+          "Ein flacher, breiter Waschpinsel aus feinem Dachshaar zum gleichmäßigen Verwischen von Pastellkreide.",
+          "Eine französische Technik des Stoffdrucks, bei der Muster mit warmem Wachs auf Seide aufgetragen werden.",
+          "Ein kleiner, runder Tuschkasten aus lackiertem Holz für Landschaftsmaler auf Reisen im Freien.",
+          "Die schnelle, nasse Vorzeichnung mit verdünnter schwarzer Tinte vor dem eigentlichen Farbauftrag.",
+          "Eine dickflüssige, glänzende Lackschicht aus Baumharz zur Versiegelung fertiger Aquarelle."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_30",
+        "word": "Rötel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁøːtl̩/",
+        "trueDefinition": "Weicher, erdig-rotbrauner Zeichenstift aus eisenoxidhaltigem Tonmineral, der besonders für warme, lebendige Skizzen und Porträts geschätzt wird.",
+        "fakeDefinitions": [
+          "Eine leuchtend rote Buchdruckfarbe aus zerriebenen Schildläusen für kostbare mittelalterliche Anfangsbuchstaben.",
+          "Ein feiner, rötlicher Staub aus gemahlenem Ziegelstein zum Polieren frisch geätzter Kupferplatten.",
+          "Die auffällig rote Umrandung sämtlicher Regieanweisungen in handgeschriebenen historischen Rollenbüchern.",
+          "Ein kleines, rundes Kissen aus rotem Samt, auf dem Kupferstecher ihre Metallplatte beim Arbeiten drehen.",
+          "Ein rötlicher, stark nach Harz riechender Schutzlack für die Innenseiten alter Geigenböden.",
+          "Ein schmaler, rot gefärbter Lederstreifen zum Ausbessern eingerissener alter Buchrücken."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_31",
+        "word": "Aquatinta",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/akvaˈtɪnta/",
+        "trueDefinition": "Grafische Tiefdrucktechnik, bei der aufgeschmolzenes Harzpulver auf einer Metallplatte geätzt wird, um feine, aquarellartige Halbtöne zu erzielen.",
+        "fakeDefinitions": [
+          "Eine stark verdünnte, leicht bläuliche Zeichentusche aus dem achtzehnten Jahrhundert für Seekarten und Architektur.",
+          "Ein spezielles Wasserbad in Restaurierungswerkstätten, mit dem vergilbtes Papier schonend gebleicht wird.",
+          "Eine italienische Maltechnik, bei der reine Wasserfarben direkt auf noch feuchte, ungrundierte Leinwand aufgetragen werden.",
+          "Ein durchsichtiger, grünlicher Farbton aus feinem Kupferpulver für die Darstellung ruhiger Meeresflächen.",
+          "Das kunstvolle Marmorieren von Buchvorsatzpapier durch schwimmende Ölfarben auf einer Wasseroberfläche.",
+          "Eine leichte, wasserlösliche Schutzschicht, mit der Lithografiesteine zwischen zwei Druckvorgängen feucht gehalten werden."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_32",
+        "word": "Mezzotinto",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/mɛt͡soˈtɪnto/",
+        "trueDefinition": "Aufwendige Tiefdrucktechnik, bei der eine vollständig aufgeraute Kupferplatte stellenweise wieder geglättet wird, um samtige Hell-Dunkel-Übergänge zu schaffen.",
+        "fakeDefinitions": [
+          "Eine mittlere, weder helle noch dunkle Grundfarbe, mit der Maler eine Leinwand vor der ersten Skizze tönen.",
+          "Ein gedämpfter, halb lauter Klang eines großen Sinfonieorchesters zwischen sanftem Piano und kräftigem Forte.",
+          "Ein zweifarbiger Buchdruck aus dem sechzehnten Jahrhundert, der ausschließlich mit Schwarz und Grau arbeitete.",
+          "Ein gemischtes Farbpigment aus feinem Bleigrau und warmem Ocker für zurückhaltende Hintergründe.",
+          "Eine halbtransparente Stoffbahn auf Theaterbühnen, die je nach Beleuchtung undurchsichtig oder durchscheinend wirkt.",
+          "Eine mittlere Stimmlage im Operngesang genau zwischen warmem Alt und strahlendem Sopran."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_33",
+        "word": "Lasur",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/laˈzuːɐ̯/",
+        "trueDefinition": "Hauchdünne, durchscheinend aufgetragene Farbschicht in der Malerei, durch die darunterliegende Farbtöne schimmern und besondere Tiefe gewinnen.",
+        "fakeDefinitions": [
+          "Ein kostbares, tiefblaues Farbpigment aus fein zerriebenem Lapislazuli für mittelalterliche Himmelsdarstellungen.",
+          "Eine harte, spiegelglatte Glasschicht, die bei hoher Hitze auf feines Porzellan aufgeschmolzen wird.",
+          "Die abschließende Politur eines fertigen Holzbildwerks mit reinem Bienenwachs und weichem Leinen.",
+          "Ein besonders feiner, schmaler Goldrand rund um kolorierte Buchillustrationen der Spätgotik.",
+          "Die erste, kaum sichtbare Vorzeichnung mit hellem Bleistift auf einer frisch gespannten Leinwand.",
+          "Ein flüssiges Lösungsmittel, mit dem alte, nachgedunkelte Ölgemälde vorsichtig gereinigt werden."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_34",
+        "word": "Impasto",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɪmˈpasto/",
+        "trueDefinition": "Malweise mit besonders dick, pastos und reliefartig aufgetragener Öl- oder Acrylfarbe, sodass Pinsel- und Spachtelspuren plastisch hervortreten.",
+        "fakeDefinitions": [
+          "Eine geschmeidige, knetbare Masse aus Kreide und Leim zum Ausbessern abgebrochener Stücke an alten Bilderrahmen.",
+          "Die feuchte, klebrige Mischung aus Lumpenfasern und Wasser, aus der in Papiermühlen Büttenpapier geschöpft wird.",
+          "Ein dicht gedrängtes, fast undurchdringliches Gewirr aus Stimmen am dramatischen Höhepunkt einer Fuge.",
+          "Die sorgfältige Mischung trockener Farbpigmente mit kaltgepresstem Leinöl auf einer glatten Steinplatte.",
+          "Eine schwere, dunkle Grundierung aus Lehm und Ruß auf spanischen Barockgemälden.",
+          "Ein fest zusammengepresster Stapel frisch gedruckter Buchbögen unmittelbar vor dem Beschneiden."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_35",
+        "word": "Firnis",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfɪʁnɪs/",
+        "trueDefinition": "Durchsichtiger Schutzüberzug aus Harzen und trocknenden Ölen, der vollendete Gemälde vor Schmutz schützt und ihre Farbtiefe verstärkt.",
+        "fakeDefinitions": [
+          "Ein feines, weißliches Kristallpulver aus gemahlenem Kalk zur Herstellung besonders heller Kreidefarben.",
+          "Die dünne, silbrige Oxidschicht, die antiken Bronzeskulpturen nach Jahrzehnten im Freien ihren Glanz gibt.",
+          "Ein schweres, zähflüssiges Bindemittel aus Fischleim, mit dem historische Buchrücken verklebt wurden.",
+          "Der feine, gleichmäßige Glanz von echtem Blattgold nach dem gründlichen Abreiben mit einem Achatstein.",
+          "Eine erste, dünne Schicht aus schwarzer Druckfarbe zum Prüfen eines frisch geschnittenen Holzstocks.",
+          "Ein zarter, bläulicher Schimmer auf alten Theaterkulissen durch wiederholtes Auftragen von Stärkekleister."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_36",
+        "word": "Krakelüre",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kʁakəˈlyːʁə/",
+        "trueDefinition": "Feines Netz aus winzigen Alterungs- oder Spannungsrissen in der Farbschicht alter Ölgemälde oder in der Glasur von Keramik.",
+        "fakeDefinitions": [
+          "Eine krakelige, kaum noch lesbare Handschrift berühmter Komponisten in hastig hingeworfenen Partituren.",
+          "Eine kunstvoll geschnitzte, stark durchbrochene Zierleiste an gotischen Altarschreinen.",
+          "Das leise, störende Knacken älterer Holzinstrumente bei plötzlichen Schwankungen der Luftfeuchtigkeit.",
+          "Eine fehlerhafte, brüchige Stelle in frisch gegossenen Bleilettern durch zu schnelles Abkühlen.",
+          "Eine grobe, unruhige Schraffurtechnik in satirischen Federzeichnungen des neunzehnten Jahrhunderts.",
+          "Ein unregelmäßiger, fransiger Rand an handgeschöpftem Büttenpapier, der als Echtheitsmerkmal gilt."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_37",
+        "word": "Pentimento",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/pɛntiˈmɛnto/",
+        "trueDefinition": "Vom Künstler selbst übermalte, im Laufe der Zeit durch transparenter werdende Ölfarbe wieder schwach sichtbar werdende frühere Fassung in einem Gemälde.",
+        "fakeDefinitions": [
+          "Ein reuevoller, tief klagender Gesangsabschnitt einer Opernfigur unmittelbar nach einer schweren Verfehlung.",
+          "Eine fünfteilige Wandmalerei der italienischen Renaissance mit genau fünf nebeneinanderliegenden Bildfeldern.",
+          "Das nachträgliche Einfügen einer fehlenden Textzeile am unteren Rand einer bereits fertig gedruckten Buchseite.",
+          "Eine vorsichtige, völlig rückgängig machbare Ausbesserung kleiner Fehlstellen durch moderne Kunstrestauratoren.",
+          "Ein langsamer, feierlicher Übergang zwischen zwei Sätzen einer Sinfonie ohne völlige Stille dazwischen.",
+          "Eine späte, absichtlich vereinfachte Zweitfassung eines erfolgreichen Theaterstücks durch denselben Autor."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_38",
+        "word": "Vedute",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/veˈduːtə/",
+        "trueDefinition": "Möglichst wirklichkeitsgetreue, detailreiche Ansicht einer Stadt, eines bekannten Platzes oder einer Landschaft in Malerei und Druckgrafik.",
+        "fakeDefinitions": [
+          "Eine schmale, hohe Sichtöffnung in historischen Theaterlogen, durch die Adlige ungesehen die Bühne verfolgten.",
+          "Ein kleiner, rahmenloser Handspiegel, mit dem Landschaftsmaler die spiegelverkehrte Ausgewogenheit ihres Bildes prüften.",
+          "Eine feierliche Widmungsseite ganz vorn in kostbaren Kunstbüchern des achtzehnten Jahrhunderts.",
+          "Ein besonders kleines, ovales Porträtgemälde auf Elfenbein zum Tragen in einem Medaillon.",
+          "Eine kurze, bildhafte Regiebemerkung am Rand eines alten Librettos über das Aussehen der Bühne.",
+          "Eine feine, durchsichtige Zeichenfolie zum exakten Übertragen kleiner Skizzen auf größere Leinwände."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_39",
+        "word": "Predella",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/pʁeˈdɛla/",
+        "trueDefinition": "Sockelartiger, waagerechter Unterbau eines mehrteiligen Flügelaltars, der meist mit kleinen erzählenden Gemälden oder Reliefs geschmückt ist.",
+        "fakeDefinitions": [
+          "Ein schmales, erhöhtes Holzpult für den Dirigenten im Orchestergraben barocker Opernhäuser.",
+          "Ein kleines, einleitendes Vorspiel für die Orgel unmittelbar vor Beginn einer feierlichen Messe.",
+          "Eine klappbare, mit Samt bezogene Ablage an antiken Staffeleien für Pinsel und Farbtuben.",
+          "Ein geschwungener, steinerner Treppenaufgang zur Kanzel in frühbarocken Klosterkirchen.",
+          "Eine kurze, vorangestellte Inhaltsangabe vor jedem einzelnen Akt eines gedruckten Theaterstücks.",
+          "Ein dünnes, langes Schutzbrett, das beim Transport vor die empfindliche Vorderseite eines Gemäldes geschraubt wird."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_40",
+        "word": "Grisaille",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡʁiˈzaɪ̯jə/",
+        "trueDefinition": "Kunstvolle Malerei, die ausschließlich in fein abgestuften Grautönen ausgeführt wird, oft um plastische Steinskulpturen oder Reliefs vorzutäuschen.",
+        "fakeDefinitions": [
+          "Ein feines, graues Schleiergewebe vor der Bühne, das bei gedämpftem Licht geisterhafte Traumsequenzen erzeugt.",
+          "Eine besonders harte, graue Zeichenkreide aus Schieferstein für feine technische Architekturpläne.",
+          "Der feine graue Schleier aus Staub und Kerzenruß auf jahrhundertealten Kirchenfresken vor ihrer Reinigung.",
+          "Eine feinkörnige, graue Metalllegierung aus Blei und Zinn für historische Druckbuchstaben.",
+          "Eine zurückhaltende, leise Begleitstimme im Chor, die die Hauptmelodie fast unhörbar umspielt.",
+          "Ein grobes, ungebleichtes graues Leinen, das im siebzehnten Jahrhundert bevorzugt für großformatige Theatervorhänge genutzt wurde."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_41",
+        "word": "Sfumato",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/sfuˈmaːto/",
+        "trueDefinition": "Maltechnik der Renaissance, bei der Umrisse und Farbübergänge wie durch feinen Rauch oder Dunst weich und fließend ineinander verschmelzen.",
+        "fakeDefinitions": [
+          "Eine besonders rauchige, dunkle Klangfarbe tiefer Holzbläser in spätromantischen Orchesterwerken.",
+          "Das vorsichtige Anräuchern einer polierten Kupferplatte über einer Kerzenflamme vor dem Gravieren.",
+          "Eine rasche, duftige Wischtechnik mit weichem Lederlappen zur Aufhellung zu dunkler Kohlezeichnungen.",
+          "Eine theatralische Bühnentechnik der Barockzeit, bei der duftender Weihrauch aus verborgenen Bodenluken aufstieg.",
+          "Ein sanftes, immer leiser werdendes Ausklingen einer einzelnen Singstimme am Ende einer Arie.",
+          "Eine dunkle, leicht bräunliche Tönung frisch gedruckter Radierungen durch leicht erwärmtes Büttenpapier."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_42",
+        "word": "Malstock",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmaːlˌʃtɔk/",
+        "trueDefinition": "Langer, leichter Holzstab mit weich gepolsterter Spitze, auf dem Maler bei feinen Detailarbeiten ihre Pinselhand ruhig abstützen, ohne das Bild zu berühren.",
+        "fakeDefinitions": [
+          "Ein geschnitzter Holzblock aus Birnbaumholz, in den spiegelverkehrte Motive für den Hochdruck eingeschnitten werden.",
+          "Ein gedrechselter Messstab mit genauen Proportionskerben, mit dem Bildhauer Maße auf Marmor übertragen.",
+          "Ein kräftiger Rührstab aus Buchenholz zum gründlichen Durchmischen großer Bottiche mit Bühnenfarbe.",
+          "Ein kleiner, stehender Halter aus Gusseisen im Atelier, in dem saubere Pinsel kopfüber getrocknet werden.",
+          "Der feierliche, verzierte Taktstock älterer Kapellmeister, mit dem im Barock der Takt auf den Boden gestoßen wurde.",
+          "Ein hölzerner Spannkeil in den Ecken eines Bilderrahmens zum nachträglichen Straffen lockerer Leinwand."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_43",
+        "word": "Inkunabel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɪŋkuˈnaːbl̩/",
+        "trueDefinition": "Besonders frühes gedrucktes Buch aus der Anfangszeit des Buchdrucks mit beweglichen Lettern von den Anfängen bis zum Jahr 1500.",
+        "fakeDefinitions": [
+          "Ein kunstvoll aus Elfenbein geschnitzter Buchdeckel aus frühmittelalterlichen Klosterschatzkammern.",
+          "Ein unvollendet gebliebener Entwurf eines berühmten Komponisten, der erst nach seinem Tod entdeckt wurde.",
+          "Eine winzige, handgemalte Miniatur innerhalb des ersten großen Anfangsbuchstabens einer Handschrift.",
+          "Ein seltener, besonders feiner Fehldruck, bei dem eine einzige Seite versehentlich spiegelverkehrt erschien.",
+          "Ein alter Fachbegriff für eine schmale, tragbare Notenrolle aus dünnem Kalbspergament.",
+          "Eine frühbarocke Skulptur aus gebranntem Ton, die als Modell für ein späteres Bronzestandbild diente."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_44",
+        "word": "Kolophon",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/koloˈfoːn/",
+        "trueDefinition": "Abschließender Vermerk am Ende eines Buches oder einer Handschrift mit Angaben zu Drucker, Erscheinungsort, Jahr und verwendeter Schrift.",
+        "fakeDefinitions": [
+          "Ein gelbliches, festes Baumharz, mit dem Streicher die Pferdehaare ihres Bogens griffig einreiben.",
+          "Ein großes, tief gestimmtes Blasinstrument aus Messing mit weitem Schalltrichter für frühe Militärkapellen.",
+          "Eine schmale, säulenartige Verzierung aus gedruckten Ornamenten genau zwischen zwei Textspalten.",
+          "Ein hölzerner Lautsprechertrichter an frühen Schallplattenspielern zur Verstärkung von Opernaufnahmen.",
+          "Ein kurzer, abschließender Nachruf des Verlegers am Ende der Gesamtausgabe eines verstorbenen Dichters.",
+          "Ein kunstvolles Wasserzeichen in schwerem Büttenpapier, das erst im Gegenlicht sichtbar wird."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_45",
+        "word": "Exlibris",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɛksˈliːbʁɪs/",
+        "trueDefinition": "Kunstvoll gestaltetes, kleines Papieretikett oder Stempel auf der Innenseite des vorderen Buchdeckels, das den Eigentümer des Buches ausweist.",
+        "fakeDefinitions": [
+          "Ein kurzes Zitat aus einem fremden Werk, das ein Autor seinem eigenen Roman als Leitspruch voranstellt.",
+          "Ein amtliches Verzeichnis seltener Bücher, die eine Bibliothek wegen Beschädigung aus dem Bestand ausscheidet.",
+          "Ein schmales Lesezeichen aus geprägtem Leder mit goldener Kordel für kostbare Prachtausgaben.",
+          "Eine freie, stark gekürzte Bühnenbearbeitung eines bekannten Romans ohne direkte Beteiligung des Autors.",
+          "Ein handschriftlicher Vermerk eines Antiquars über den historischen Zustand eines seltenen Erstausgabenbandes.",
+          "Eine feierliche Widmung des Schriftstellers mit persönlicher Unterschrift auf dem Vorsatzblatt."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_46",
+        "word": "Makulatur",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/makulaˈtuːɐ̯/",
+        "trueDefinition": "Fehldrucke oder unbrauchbar gewordenes bedrucktes Papier aus einer Druckerei; im übertragenen Sinn auch etwas völlig Überholtes oder Wertloses.",
+        "fakeDefinitions": [
+          "Eine kunstvolle, verschnörkelte Rahmung rund um alte Landkarten und barocke Kupferstiche.",
+          "Die dunkle, fleckige Verfärbung alter Buchseiten durch jahrzehntelange Lagerung in feuchten Archiven.",
+          "Ein kleines, spitzes Korrekturmesser, mit dem Schreiber früher Tintenkleckse sauber vom Pergament schabten.",
+          "Eine grobe, vorläufige Buchbindung aus schlichter grauer Pappe vor der eigentlichen Lederverarbeitung.",
+          "Eine aufwendige, mehrschichtige Grundierung aus Altpapier und Leim für leichte Theatermasken.",
+          "Die vollständige handschriftliche Erstfassung eines Theaterstücks voller durchgestrichener Zeilen."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_47",
+        "word": "Zwiebelfisch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡sviːbl̩ˌfɪʃ/",
+        "trueDefinition": "Typografischer Satzfehler, bei dem versehentlich ein einzelner Buchstabe aus einer falschen Schriftart oder Schriftgröße in eine Textzeile gerät.",
+        "fakeDefinitions": [
+          "Ein geschwungenes, schuppenartiges Ziermuster auf den Deckeln barocker Noten- und Prachtbände.",
+          "Ein scherzhafter Fachausdruck von Kunstmalern für eine unfreiwillig matschige Mischung zu vieler Ölfarben.",
+          "Ein besonders kleines, ovales Zeichenbrett aus Schichtholz für schnelle Reiseskizzen unterwegs.",
+          "Eine alte Buchbindertechnik, bei der dünnes Leder schichtweise überlappend um gewölbte Buchrücken geklebt wird.",
+          "Ein spöttischer Begriff unter Orchestermusikern für einen unüberhörbaren falschen Einsatz der tiefen Bläser.",
+          "Ein schmales, gebogenes Messinglineal zum Ausmessen gewölbter Notenlinien auf handgeschriebenen Partituren."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_48",
+        "word": "Winkelhaken",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvɪŋkl̩ˌhaːkn̩/",
+        "trueDefinition": "Handliches Metallgerät des Schriftsetzers mit verstellbarem Anschlag, in dem einzelne Bleilettern zeilenweise zu druckfertigen Textzeilen zusammengestellt werden.",
+        "fakeDefinitions": [
+          "Ein kleiner, abgewinkelter Metallbügel hinter Ölgemälden zum sicheren und völlig geraden Aufhängen an Museumswänden.",
+          "Ein gekrümmter Stimmhaken aus Messing, mit dem die tiefsten Wirbel einer großen Konzertharfe gedreht werden.",
+          "Ein spezielles Bühnenwerkzeug zum lautlosen Einhängen schwerer hölzerner Kulissenwände ineinander.",
+          "Ein kleines typografisches Sonderzeichen am Rand alter Handschriften, das einen neuen Sinnabschnitt markiert.",
+          "Ein gebogener Greifer aus Stahl in alten Druckpressen, der das bedruckte Papierblatt von der Walze hebt.",
+          "Ein abgewinkelter Schnitzbeitel für scharfe innere Ecken bei kunstvollen Holzrahmen."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_49",
+        "word": "Schusterjunge",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃuːstɐˌjʊŋə/",
+        "trueDefinition": "Traditioneller Fachbegriff im Buchdruck für die erste Zeile eines neuen Absatzes, die unschön allein ganz unten am Fuß einer Buchseite steht.",
+        "fakeDefinitions": [
+          "Ein kleiner, dreibeiniger Holzhocker für junge Lehrlinge in historischen Kupferstichwerkstätten.",
+          "Eine schlichte, besonders robuste Buchbindung mit dickem Zwirn und kräftigem Lederrücken für viel genutzte Schulbücher.",
+          "Ein spöttischer Spitzname für einen unerfahrenen Statisten, der auf der Bühne ständig im falschen Licht steht.",
+          "Ein kurzer, derber Volkstanz mit kräftigem Hackenaufschlag im zweiten Akt klassischer Spielopern.",
+          "Ein kleiner hölzerner Keil zum festen Verspannen der einzelnen Druckseiten im eisernen Schließrahmen.",
+          "Ein besonders grober, tiefschwarzer Tintenklecks am äußeren Rand eines rasch abgezogenen Probedrucks."
+        ],
+        "deckId": "pack_de_arts"
+      },
+      {
+        "id": "de_art_50",
+        "word": "Kapitalband",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kapiˈtaːlˌbant/",
+        "trueDefinition": "Schmaler, oft farbig gewebter Stoffstreifen, der am oberen und unteren Ende des Buchrückens zwischen Buchblock und Einbanddecke angebracht ist.",
+        "fakeDefinitions": [
+          "Ein besonders kostbar gebundener erster Band einer mehrteiligen Gesamtausgabe mit echtem Goldschnitt.",
+          "Eine schmale, mit Großbuchstaben bedruckte Zierleiste direkt über dem Titel eines historischen Theaterplakats.",
+          "Ein breites, seidenes Lesezeichen, das fest in den oberen Rücken schwerer Altarbücher eingenäht wurde.",
+          "Ein dekoratives, umlaufendes Schriftband am oberen Abschluss gemalter Säulen in der Wandmalerei.",
+          "Ein breiter Ledergurt, mit dem kostbare, schwere Folianten in alten Klosterbibliotheken verschlossen wurden.",
+          "Eine durchgehende Reihe ausschließlich großer Druckbuchstaben am Beginn eines neuen Buchkapitels."
+        ],
+        "deckId": "pack_de_arts"
+      }
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "id": "builtin_de_folklore",
+  "name": "Sagen, Spott & Handwerk",
+  "description": "Skurrile deutsche Ausdrücke aus Seefahrt, Handwerk und alten Geschichten.",
+  "emoji": "🎭",
+  "accentColorIndex": 4,
+  "isBuiltIn": true,
+  "languageCode": "de",
+  "source": "BUILT_IN",
+  "packVersion": 1,
+  "words": [
+    {
+      "id": "de_flk_01",
+      "word": "Klabautermann",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/klaˈbaʊ̯tɐman/",
+      "trueDefinition": "Ein sagenhafter, meist unsichtbarer Schiffsgeist, der Seeleute vor drohenden Gefahren warnt und nachts im Gebälk klopft.",
+      "fakeDefinitions": [
+        "Ein erfahrener Schiffszimmermann, der die Planken alter Segelschiffe mit Werg und Pech abdichtet.",
+        "Eine geschnitzte Holzfigur unter dem Bugspriet, die den Tiefgang eines Handelsschiffes anzeigt.",
+        "Ein schwerer Holzhammer mit kurzem Stiel, mit dem Fassdauben im Laderaum festgekeilt wurden.",
+        "Ein altes Sturmsignal aus bunten Laternen, das Hafenwächter bei aufziehendem Orkan hissten.",
+        "Ein nächtlicher Ausguckposten im Mastkorb, der bei dichtem Nebel regelmäßig auf eine Glocke schlug.",
+        "Ein derber seemännischer Gesang, der beim rhythmischen Einholen der schweren Ankerkette angestimmt wurde."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_02",
+      "word": "Wolpertinger",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈvɔlpɐtɪŋɐ/",
+      "trueDefinition": "Ein bayerisches Fabelwesen, das meist als schräges Mischwesen aus Hase, Rehbockgeweih, Vogelflügeln und Entenfüßen dargestellt wird.",
+      "fakeDefinitions": [
+        "Ein altertümliches Jagdhorn aus gedrechseltem Kirschholz, das im bayerischen Oberland geblasen wurde.",
+        "Ein knorriger, dicht verflochtener Wurzelstock, den Holzschnitzer für Masken verwenden.",
+        "Ein fahrender Kesselflicker, der früher auf Almen Kupfergeschirr ausbesserte.",
+        "Ein gewürzter, besonders starker Bockbier-Sud, der nur zur Sonnenwende ausgeschenkt wurde.",
+        "Ein mittelalterliches Maß für Brennholz, das genau einer zweispännigen Wagenladung entsprach.",
+        "Ein dicht geflochtener Tragekorb aus Weidenruten für die Pilzsuche im Hochgebirge."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_03",
+      "word": "Tinnef",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈtɪnəf/",
+      "trueDefinition": "Minderwertige Ware, wertloser Ramsch oder billiger Schund.",
+      "fakeDefinitions": [
+        "Feines Zinnpulver, mit dem Zinngießer früher stumpfe Krüge auf Hochglanz polierten.",
+        "Ein schmaler, eiserner Schmelzlöffel zum Gießen kleiner Bleigewichte für Fischernetze.",
+        "Eine dünne, kaum noch genießbare Suppe aus den letzten Resten der Wochenküche.",
+        "Ein kleines, flaches Blechkästchen, in dem fahrende Händler ihre Wechselmünzen verwahrten.",
+        "Ein schriller, metallischer Klang, wenn eine Glocke einen feinen Riss im Mantel hat.",
+        "Ein abgenutzter Schleifstein aus feinkörnigem Sandstein für stumpfe Schnitzmesser."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_04",
+      "word": "Kinkerlitzchen",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/kɪŋkɐˈlɪt͡sçən/",
+      "trueDefinition": "Nebensächliche Kleinigkeiten, unnötige Verzierungen oder alberne Ausflüchte.",
+      "fakeDefinitions": [
+        "Winzige, bunt bemalte Holzschlitten, die man im Erzgebirge an Zweige hängte.",
+        "Feine, kunstvoll gedrehte Metallspiralen, die Uhrmacher in Taschenuhren verbauten.",
+        "Kleine, knusprige Mandelplätzchen, die nur an Namenstagen verschenkt wurden.",
+        "Zarte, gekräuselte Haarlocken an den Schläfen, die mit einem heißen Eisen geformt wurden.",
+        "Winzige, gläserne Spielmurmeln mit farbigen Schlieren im Inneren.",
+        "Kleine, gedrechselte Knöpfe aus Hirschhorn für Trachtenwesten."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_05",
+      "word": "Quacksalber",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈkvakˌzalbɐ/",
+      "trueDefinition": "Ein zweifelhafter Wunderheiler oder Kurpfuscher, der marktschreierisch fragwürdige Mittel anpreist.",
+      "fakeDefinitions": [
+        "Ein ausgebildeter Zunftapotheker, der Salben ausschließlich aus wilden Sumpfkräutern herstellte.",
+        "Ein hölzerner Mörser mit langem Stößel zum Verreiben von Bienenwachs und Harzen.",
+        "Ein fahrender Tierarzt, der sich auf die Behandlung lahmer Zugochsen spezialisierte.",
+        "Ein dicker, wasserabweisender Lederbalsam aus Talg und Fichtenpech für Seestiefel.",
+        "Ein kleiner, grün schimmernder Laubfrosch, dem man früher heilende Kräfte nachsagte.",
+        "Ein geschwätziger Badergeselle, der beim Rasieren die neuesten Dorfgerüchte verbreitete."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_06",
+      "word": "Duckmäuser",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈdʊkˌmɔɪ̯zɐ/",
+      "trueDefinition": "Ein furchtsamer, überangepasster Mensch, der nicht wagt, seine eigene Meinung offen zu vertreten.",
+      "fakeDefinitions": [
+        "Ein besonders geduldiger Stallkater, der stundenlang reglos vor einem Mauseloch lauert.",
+        "Eine kleine, niedrige Getreidekammer unter dem Dach, die man nur gebückt betreten kann.",
+        "Ein geschickter Rattenfänger, der im Mittelalter gegen Lohn Vorratsspeicher säuberte.",
+        "Eine raffinierte hölzerne Klappfalle für Feldmäuse aus dem alten Bauernhandwerk.",
+        "Ein gedrungener, brauner Wasservogel, der bei Gefahr blitzschnell unter die Oberfläche abtaucht.",
+        "Ein vorsichtiger Bergmann, der in besonders niedrigen Stollen auf den Knien arbeitete."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_07",
+      "word": "Kokolores",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/kokoˈloːʁɛs/",
+      "trueDefinition": "Albernes Gerede, Unsinn oder unnötige, lächerliche Umstände.",
+      "fakeDefinitions": [
+        "Ein bunt bemalter Wetterhahn aus Kupferblech auf dem First alter Scheunen.",
+        "Ein altes Würfelspiel der Seeleute, bei dem nur ungerade Augenzahlen gewertet wurden.",
+        "Eine farbige Lasur aus pflanzlichen Farbstoffen zum Bemalen von Bauernschränken.",
+        "Ein fröhlicher Faschingsruf, mit dem Narren früher Süßigkeiten von den Zuschauern forderten.",
+        "Ein exotisches Gewürzgemisch aus Nelken und Muskat für festlichen Gewürzwein.",
+        "Ein kunstvoll gefalteter Papierhut, den Kinder aus alten Zeitungsbögen bastelten."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_08",
+      "word": "Lappalie",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/laˈpaːli̯ə/",
+      "trueDefinition": "Eine unbedeutende Kleinigkeit oder geringfügige Angelegenheit, die keiner großen Aufregung wert ist.",
+      "fakeDefinitions": [
+        "Eine kleine, farbenfrohe Stoffquaste an den Ecken traditioneller Altartücher.",
+        "Ein altes Recht der Schneiderzunft, übrige Stoffreste aus teuren Aufträgen behalten zu dürfen.",
+        "Eine seltene Gebirgspflanze mit samtigen, herabhängenden Blättern.",
+        "Ein feierlicher Umzug der Tuchmacher am Ende der jährlichen Handelsmesse.",
+        "Eine kleine, gedruckte Quittung über entrichtete Brückenzölle im 18. Jahrhundert.",
+        "Ein schmaler Lederstreifen zum Flicken eingerissener Buchrücken."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_09",
+      "word": "Fatzke",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈfat͡skə/",
+      "trueDefinition": "Ein eingebildeter, geckenhafter Mensch, der übertrieben viel Wert auf sein Äußeres legt und sich aufspielt.",
+      "fakeDefinitions": [
+        "Ein kleines, kunstvoll gefaltetes Einstecktuch aus gestärktem Batist.",
+        "Ein kurzer, schnippischer Triller auf der Querflöte zu Beginn eines Volkstanzes.",
+        "Ein schmaler, gedrechselter Spazierstock mit versilbertem Knauf aus der Biedermeierzeit.",
+        "Ein kecker, kleiner Hofnarr, der bei dörflichen Hochzeiten den Brautzug anführte.",
+        "Eine flache, runde Schirmmütze aus feinem Samt für Kutscher herrschaftlicher Kutschen.",
+        "Ein flinker Taschendieb, der sich besonders auf überfüllten Jahrmärkten herumtrieb."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_10",
+      "word": "Galgenvogel",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈɡalɡn̩ˌfoːɡl̩/",
+      "trueDefinition": "Ein durchtriebener Gauner, Spitzbube oder verwegener Hallodri, der früher sprichwörtlich am Galgen zu enden drohte.",
+      "fakeDefinitions": [
+        "Ein großer, pechschwarzer Rabe, der bevorzugt auf hohen, kahlen Eichen am Dorfrand nistet.",
+        "Ein beweglicher hölzerner Schwenkarm über dem offenen Herdfeuer zum Aufhängen schwerer Suppenkessel.",
+        "Eine drehbare Wetterfahne in Vogelform auf dem Giebel historischer Gerichtsgebäude.",
+        "Ein altes Kinderspielzeug aus Holz, bei dem ein Vogel durch ein Pendelgewicht unaufhörlich pickt.",
+        "Ein düsterer Aberglaube, wonach ein tief fliegender Bussard bevorstehendes Unwetter ankündigt.",
+        "Ein eiserner Wandhaken in Form eines Adlers zum Aufhängen von Laternen an Hausfassaden."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_11",
+      "word": "Krakeel",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/kʁaˈkeːl/",
+      "trueDefinition": "Lauter, wüster Lärm, heftiges Geschrei oder rabiater Streit.",
+      "fakeDefinitions": [
+        "Ein altertümliches hölzernes Rätscheninstrument, mit dem Nachtwächter bei Feuer Alarm schlugen.",
+        "Ein schwerer, gekrümmter Enterhaken, der im Mittelalter bei Seegefechten eingesetzt wurde.",
+        "Ein feines Geflecht aus trockenen Zweigen, das Köhler zum Anzünden eines Meilers schichteten.",
+        "Eine raue, kratzige Bürste aus Schweineborsten zum Reinigen verkrusteter Bierfässer.",
+        "Ein kräftiger, stürmischer Böenwind, der plötzlich durch enge Hafenstraßen fegt.",
+        "Ein altes Schiffermaß für die Länge eines mehrfach geflickten Hanftaus."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_12",
+      "word": "Zimperliese",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈt͡sɪmpɐˌliːzə/",
+      "trueDefinition": "Eine übertrieben zimperliche, leicht verängstigte oder besonders empfindliche Person.",
+      "fakeDefinitions": [
+        "Eine zarte, hellrosa blühende Gartenpflanze, deren Blütenblätter sich bei leichtem Regen sofort schließen.",
+        "Eine winzige, filigrane Porzellanfigur einer Schäferin auf barocken Kaminsimsen.",
+        "Ein besonders fein gewebtes Spitzentaschentuch mit eingesticktem Monogramm.",
+        "Ein leises, zitterndes Klingen dünner Weingläser, wenn schwere Fuhrwerke vorbeifahren.",
+        "Eine kleine, scheue Wiesengrille, die beim kleinsten Schritt verstummt.",
+        "Ein leichtes, luftiges Biskuitgebäck mit einem Hauch Zimtzucker aus alten Backbüchern."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_13",
+      "word": "Schaumschläger",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈʃaʊ̯mˌʃlɛːɡɐ/",
+      "trueDefinition": "Ein prahlerischer Mensch, der mit großen Worten mehr vortäuscht, als tatsächlich dahintersteckt.",
+      "fakeDefinitions": [
+        "Ein kunstvoll gedrechselter Holzquirl mit mehreren Ringen zum Aufschlagen von Eiweiß und Sahne.",
+        "Ein Geselle in historischen Seifensiedereien, der die heiße Lauge stundenlang kräftig umrührte.",
+        "Ein schmales, durchlöchertes Kupferblech zum Abschöpfen von Schaum beim Einkochen von Marmelade.",
+        "Ein junger Brauerlehrling, der die Gärbottiche kontrollierte und überschäumende Hefe abschöpfte.",
+        "Ein breites, geschwungenes Ruderblatt an schnellen Flussbooten, das viel Gischt aufwirbelt.",
+        "Ein kleiner Handbesen aus feinen Birkenreisern für historische Rasierstuben."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_14",
+      "word": "Sperenzien",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ʃpeˈʁɛnt͡si̯ən/",
+      "trueDefinition": "Widerspenstiges Getue, unnötige Schwierigkeiten, Umstände oder kleinliche Ausflüchte.",
+      "fakeDefinitions": [
+        "Lange, zugespitzte Holzstifte, mit denen Zimmerleute Dachbalken ohne eiserne Nägel verbanden.",
+        "Kleine, bittere Gewürzkörner, die im Mittelalter teuer über die Alpen gehandelt wurden.",
+        "Scharfe, gebogene Eisensporen an den Reitstiefeln fürstlicher Kuriere.",
+        "Verzierte Sperrriegel aus Schmiedeeisen an den Stadttoren alter Reichsstädte.",
+        "Hohe, kunstvoll geschnittene Heckenlabyrinthe in barocken Schlossgärten.",
+        "Feine, abgespreizte Federkiele zum Verzieren mittelalterlicher Urkunden."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_15",
+      "word": "Flausen",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈflaʊ̯zn̩/",
+      "trueDefinition": "Närrische Einfälle, abwegige Gedanken, leere Ausreden oder unsinnige Träumereien.",
+      "fakeDefinitions": [
+        "Lose, flockige Wollreste, die beim Kämmen von roher Schafwolle in der Werkstatt umherfliegen.",
+        "Weiche, gefütterte Filzpantoffeln, die früher abends vor dem Kachelofen getragen wurden.",
+        "Kurze, leise Windböen, die auf einem sonst windstillen See kaum die Segel blähen.",
+        "Kleine, federleichte Daunenbüschel, mit denen man im Winter zugige Fensterfugen ausstopfte.",
+        "Unregelmäßige Luftblasen in mundgeblasenem Fensterglas aus alten Glashütten.",
+        "Dünne, flockige Teigstreifen, die als Einlage in kräftige Festtagssuppen gegeben wurden."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_16",
+      "word": "Wechselbalg",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈvɛksl̩ˌbalk/",
+      "trueDefinition": "Im Volksglauben ein fremdartiges, oft unruhiges Wesen, das von Geistern, Elfen oder Dämonen heimlich gegen ein Menschenkind ausgetauscht wurde.",
+      "fakeDefinitions": [
+        "Ein doppelter Blasebalg aus Ziegenleder, der beim Schmieden einen ununterbrochenen Luftstrom erzeugt.",
+        "Eine wendbare Lederweste der Wandergesellen mit einer wetterfesten und einer feinen Seite.",
+        "Ein altertümlicher Geldbeutel mit zwei getrennten Fächern für fremde und heimische Münzen.",
+        "Ein beweglicher Faltenbalg aus schwerem Tuch zwischen zwei aneinandergekoppelten Kutschen.",
+        "Eine abgeworfene Schlangenhaut, die man im Mittelalter als Glücksbringer unter die Türschwelle legte.",
+        "Ein schmales Weinfass, in dem junger Most während der Gärung mehrfach umgefüllt wurde."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_17",
+      "word": "Tatzelwurm",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈtat͡sl̩ˌvʊʁm/",
+      "trueDefinition": "Ein sagenhaftes Fabelwesen der Alpen mit dem gedrungenen, schlangenartigen Leib einer Echse und kräftigen Vorderpranken.",
+      "fakeDefinitions": [
+        "Ein großer, träger Holzkäfer, dessen Larven tiefe Gänge in alte Dachstühle von Almhütten fressen.",
+        "Ein langes, schweres Holzseil mit eiserner Kralle zum Herausziehen gefällter Stämme aus steilen Schluchten.",
+        "Ein krummer, knorriger Gebirgsbach, der sich über mehrere Stufen durch ein Felstal windet.",
+        "Eine traditionelle, spiralförmig gedrehte Bratwurst, die auf oberbayerischen Kirchweihen gegrillt wird.",
+        "Ein eiserner Bohrer mit gedrehter Spitze zum Herstellen hölzerner Wasserrohre.",
+        "Eine seltene, dunkel gefleckte Bergraupe, die man nur oberhalb der Baumgrenze findet."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_18",
+      "word": "Irrlicht",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈɪʁlɪçt/",
+      "trueDefinition": "Eine geisterhafte, flackernde Lichterscheinung über Mooren und Sümpfen, die Wanderer der Sage nach vom sicheren Weg ablockt.",
+      "fakeDefinitions": [
+        "Eine falsch eingestellte Hafenlaterne, mit der Strandräuber früher Schiffe auf Sandbänke lockten.",
+        "Eine einfache Ölfunzel ohne Glasschutz, deren Flamme schon beim kleinsten Luftzug hin- und herspringt.",
+        "Ein kleiner, schiefer Dachfensterladen, durch den bei Sonnenaufgang ein schmaler Lichtstrahl fällt.",
+        "Ein flackerndes Spiegelbild von Kerzen in alten, unebenen Butzenscheiben.",
+        "Ein fahrender Laternenanzünder, der versehentlich eine falsche Gasse zuerst beleuchtete.",
+        "Ein schnell verglühender Funke, der aus einem überheizten Kachelofen auf den Steinboden springt."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_19",
+      "word": "Lindwurm",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈlɪntvʊʁm/",
+      "trueDefinition": "Ein mächtiges, schlangenartiges Drachenwesen aus germanischen Sagen, oft flügellos oder mit nur zwei kräftigen Beinen.",
+      "fakeDefinitions": [
+        "Ein harmloser, grünlicher Schädling, der im Frühsommer die jungen Blätter von Dorflinden befällt.",
+        "Ein langes, biegsames Seil aus geflochtenem Lindenbast, das früher zum Vertäuen von Flößen diente.",
+        "Eine kunstvoll gewundene Zierleiste aus geschnitztem Lindenholz an barocken Kirchenaltären.",
+        "Ein sanfter, lauer Sommerwind, der abends den süßen Duft blühender Linden durch das Dorf trägt.",
+        "Ein altertümlicher Holzbohrer, mit dem Drechsler lange Pfeifenrohre aushöhlten.",
+        "Eine schmale, gewundene Dorfstraße, die einst direkt zum zentralen Tanzplatz unter der Linde führte."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_20",
+      "word": "Korinthenkacker",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/koˈʁɪntn̩ˌkakɐ/",
+      "trueDefinition": "Ein übertrieben kleinlicher Pedant, der rechthaberisch auf völlig belanglosen Details herumreitet.",
+      "fakeDefinitions": [
+        "Ein kleiner, gefräßiger Singvogel, der im Herbst ganze Schwärme bildend getrocknete Weinbeeren stiehlt.",
+        "Ein alter, handbetriebener Stößel zum Auspressen kleiner getrockneter Rosinen in Konditoreien.",
+        "Ein geiziger Gewürzhändler, der jede einzelne Trockenfrucht misstrauisch auf einer Briefwaage abwog.",
+        "Ein ungeduldiger Bäckerlehrling, der die Rosinen heimlich aus dem frischen Stollenteig naschte.",
+        "Eine winzige, gekrümmte Pinzette zum Entfernen kleiner Stiele aus importierten Südfrüchten.",
+        "Ein alter Spitzname für Seeleute auf Handelsschiffen, die Trockenobst aus dem Mittelmeer geladen hatten."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_21",
+      "word": "Pfennigfuchser",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈpfɛnɪçˌfʊksɐ/",
+      "trueDefinition": "Ein übertrieben geiziger Mensch, der bei jeder noch so winzigen Ausgabe knausert und feilscht.",
+      "fakeDefinitions": [
+        "Ein listiger Falschmünzer, der im Mittelalter Kupfermünzen heimlich dünn versilberte.",
+        "Ein kleiner, eiserner Münzprüfer, mit dem Kaufleute den Rand von Kleingeld auf Echtheit testeten.",
+        "Ein geschickter Straßenkünstler, der winzige Kupfermünzen scheinbar hinter dem Ohr verschwinden ließ.",
+        "Ein schlichtes Ledertäschchen mit federndem Bügelverschluss ausschließlich für kleinste Münzen.",
+        "Ein historischer Steuereintreiber, der an Stadttoren das Wegegeld von Handkarren kassierte.",
+        "Ein hölzernes Zählbrett mit schmalen Rillen zum raschen Sortieren von Kleingeld."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_22",
+      "word": "Grünschnabel",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈɡʁyːnˌʃnaːbl̩/",
+      "trueDefinition": "Ein junger, unerfahrener und oft etwas vorlauter Mensch (benannt nach dem noch weichen, blassen Schnabel junger Vögel).",
+      "fakeDefinitions": [
+        "Eine schmale, gebogene Metallkanne aus patiniertem Kupfer zum Gießen zarter Gewächshauspflanzen.",
+        "Ein mittelalterlicher Schnabelschuh aus grün gefärbtem Ziegenleder für junge Edelleute.",
+        "Ein seltener, waldbewohnender Specht mit olivgrünem Gefieder und besonders langem Schnabel.",
+        "Eine spitze, grün lackierte Holzschaufel zum Abmessen von frischem Saatgut auf dem Markt.",
+        "Ein junger Forstgehilfe im ersten Lehrjahr, der noch keine eigene Jagdwaffe tragen durfte.",
+        "Ein spitz zulaufender Giebelvorsprung an alten Fachwerkhäusern, der mit grünen Schindeln gedeckt war."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_23",
+      "word": "Hasenfuß",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈhaːzn̩ˌfuːs/",
+      "trueDefinition": "Ein übermäßig ängstlicher, feiger Mensch, der beim kleinsten Anlass sofort die Flucht ergreift.",
+      "fakeDefinitions": [
+        "Ein weicher, fellbezogener Pinsel der Vergolder zum vorsichtigen Andrücken hauchdünnen Blattgolds.",
+        "Ein besonders schmaler, schnell laufender Holzschlitten für vereiste Waldwege.",
+        "Ein geschwungener, nach außen gebogener Möbelfuß an zierlichen Kommoden des Rokoko.",
+        "Eine wild wachsende Kleeart mit samtigen, weiß-grauen Blütenköpfen auf trockenen Wiesen.",
+        "Ein gekrümmtes Hebeleisen der Zimmerleute zum Herausziehen tief sitzender Holznägel.",
+        "Ein flinker Laufbursche, der früher dringende Briefe zu Fuß zwischen benachbarten Dörfern überbrachte."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_24",
+      "word": "Wiedergänger",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈviːdɐˌɡɛŋɐ/",
+      "trueDefinition": "Im Volksglauben ein Verstorbener, der im Grab keine Ruhe findet und in körperlicher Gestalt zu den Lebenden zurückkehrt.",
+      "fakeDefinitions": [
+        "Ein erfahrener Handwerksgeselle, der nach seiner Wanderschaft ein zweites Mal im selben Betrieb anheuert.",
+        "Ein mechanisches Zahnrad in historischen Turmuhren, das den Zeiger nach einem Fehler zurückführt.",
+        "Ein treuer Jagdhund, der verlorenes Wild selbstständig entlang der eigenen Fährte zurückverfolgt.",
+        "Ein schmaler, verdeckter Laufgang hinter den Kulissen alter Hoftheater für rasche Auftritte.",
+        "Ein abgewiesener Bittsteller, der an jedem Gerichtstag unermüdlich erneut vorspricht.",
+        "Ein altes Weberschiffchen, das durch einen Federmechanismus automatisch in die Ausgangslage schnellt."
+      ],
+      "deckId": "builtin_de_folklore"
+    },
+    {
+      "id": "de_flk_25",
+      "word": "Bönhase",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈbøːnˌhaːzə/",
+      "trueDefinition": "Im alten Zunftwesen ein unzünftiger Handwerker, der ohne Meisterbrief heimlich auf Dachböden („Böden“) arbeitete.",
+      "fakeDefinitions": [
+        "Ein großer, brauner Feldhase, der sich im Herbst bevorzugt in abgeernteten Bohnenfeldern versteckt.",
+        "Eine kleine, hölzerne Figur auf dem Dachfirst, die das Haus vor Blitzschlag schützen sollte.",
+        "Ein altertümlicher Spitzname für einen geschickten Dachdecker, der sich furchtlos über steile Sparren bewegt.",
+        "Ein kräftiger Eintopf aus weißen Bohnen und Wildfleisch, der nach der Herbstjagd serviert wurde.",
+        "Ein scheuer Marder, der sich im Winter unbemerkt auf warmen Kornspeichern einnistet.",
+        "Ein schwerer, mit Stoff bezogener Holzblock zum Bohnern gewachster Dielenböden."
+      ],
+      "deckId": "builtin_de_folklore"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+name: Fictionary
+options:
+  bundleIdPrefix: com.fictionary
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+    SUPPORTS_MACCATALYST: "NO"
+
+targets:
+  Fictionary:
+    type: application
+    platform: iOS
+    sources:
+      - path: Fictionary
+        excludes:
+          - Info.plist
+          - Resources/base_decks
+          - Resources/packs
+      - path: Fictionary/Resources/base_decks
+        type: folder
+        buildPhase: resources
+      - path: Fictionary/Resources/packs
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        INFOPLIST_FILE: Fictionary/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.fictionary.partygame
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: "NO"
+      configs:
+        Debug:
+          CODE_SIGNING_ALLOWED: "NO"
+          CODE_SIGNING_REQUIRED: "NO"
+        Release:
+          CODE_SIGN_STYLE: Automatic
+
+  FictionaryTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: FictionaryTests
+    dependencies:
+      - target: Fictionary
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fictionary.partygame.tests
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+
+schemes:
+  Fictionary:
+    build:
+      targets:
+        Fictionary: all
+        FictionaryTests: [test]
+    test:
+      targets:
+        - FictionaryTests
+    archive:
+      config: Release

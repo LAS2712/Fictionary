@@ -1,0 +1,413 @@
+{
+  "id": "builtin_de_curiosities",
+  "name": "Deutsche Kuriositäten",
+  "description": "Seltene, herrlich schräge deutsche Wörter aus vergessenen Wörterbüchern.",
+  "emoji": "🦉",
+  "accentColorIndex": 1,
+  "isBuiltIn": true,
+  "languageCode": "de",
+  "source": "BUILT_IN",
+  "packVersion": 1,
+  "words": [
+    {
+      "id": "de_cur_01",
+      "word": "Scharteke",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ʃaʁˈteːkə/",
+      "trueDefinition": "Ein altes, abgenutztes, zerlesenes oder wertloses Buch; ursprünglich ein altes Schriftstück.",
+      "fakeDefinitions": [
+        "Eine hölzerne Vorratstruhe mit Eisenbeschlägen zur Lagerung von geräuchertem Speck.",
+        "Ein gezacktes Schabmesser, mit dem Buchbinder früher altes Pergament glätteten.",
+        "Eine enge, zugige Gasse zwischen zwei mittelalterlichen Fachwerkhäusern.",
+        "Ein schwerer Filzvorhang, der im Winter vor alten Kirchentüren angebracht wurde.",
+        "Eine schmale, schräg abfallende Ablage an historischen Apothekerregalen.",
+        "Ein grober Leinenumschlag zum Schutz wertvoller Landkarten auf Reisen."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_02",
+      "word": "Felleisen",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈfɛlˌʔaɪ̯zn̩/",
+      "trueDefinition": "Ein alter, oft mit Fell überzogener lederner Reisesack oder Rucksack der Handwerksgesellen auf der Walz.",
+      "fakeDefinitions": [
+        "Ein gekrümmtes Schabeisen der Kürschner zum Entfernen von Fettschichten an Tierhäuten.",
+        "Ein schweres Bügeleisen aus Gusseisen, das innen mit glühender Holzkohle gefüllt wurde.",
+        "Ein eiserner Wandhaken in Jagdhütten, an dem nasse Pelzmäntel getrocknet wurden.",
+        "Ein schmaler Metallkamm zum Ausbürsten verfilzter Schafwolle vor dem Spinnen.",
+        "Eine geschmiedete Falle aus zwei Bügeln, die früher gegen Marder in Scheunen aufgestellt wurde.",
+        "Ein massiver Beschlag am unteren Rand alter Schlittenkufen für vereiste Wege."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_03",
+      "word": "Hagestolz",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈhaːɡəʃtɔlt͡s/",
+      "trueDefinition": "Ein älterer, eingefleischter Junggeselle, der meist etwas eigenbrötlerisch lebt.",
+      "fakeDefinitions": [
+        "Ein besonders hochgewachsener, dorniger Weißdornstrauch an der Grenze alter Bauernhöfe.",
+        "Ein prunkvoll verzierter Zaunpfahl aus Eichenholz vor herrschaftlichen Gutshöfen.",
+        "Ein stolzer Jagdaufseher, der im Mittelalter das alleinige Recht zur Kontrolle der Hecken besaß.",
+        "Ein kräftiger Herbstwind, der die reifen Hagebutten von den Büschen schüttelt.",
+        "Ein steifer, hochgeschlossener Stehkragen aus gestärktem Leinen an Festtagsröcken.",
+        "Ein altertümliches Erbrecht, nach dem der älteste Sohn nur das eingezäunte Gartenland erhielt."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_04",
+      "word": "Brimborium",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/bʁɪmˈboːʁiʊm/",
+      "trueDefinition": "Übertriebenes Getue, unnötiger Aufwand oder Wichtigtuerei um eine eigentlich einfache Sache.",
+      "fakeDefinitions": [
+        "Ein altertümliches Messinginstrument mit tiefem, brummendem Klang in barocken Hofkapellen.",
+        "Ein feierliches Trinkgefäß mit Deckel, das bei akademischen Festessen herumgereicht wurde.",
+        "Ein künstlich hergestelltes Räucherharz aus Wacholder und Fichtenpech für Festräume.",
+        "Eine aufwendige, mehrstöckige Haube aus Spitzenstoff für festliche Anlässe.",
+        "Ein schweres, reich verziertes Pendelgewicht an historischen Standuhren.",
+        "Ein weitläufiger Vorraum in fürstlichen Schlössern, in dem Bittsteller warten mussten."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_05",
+      "word": "Fisimatenten",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/fizimaˈtɛntn̩/",
+      "trueDefinition": "Ausflüchte, unnötige Umstände, Flausen oder dumme Streiche.",
+      "fakeDefinitions": [
+        "Feine, kunstvoll geklöppelte Zierborten an den Ärmeln historischer Damenkleider.",
+        "Kleine, gedrechselte Holzfiguren, die man zur Dekoration an Wandregalen befestigte.",
+        "Ausgefallene, schnell gespielte Verzierungsnoten am Ende einer Geigenarie.",
+        "Kleine, knusprige Gebäckröllchen mit Zimtzucker aus alten Klosterbäckereien.",
+        "Witzige Randzeichnungen von Mönchen am Rande mittelalterlicher Handschriften.",
+        "Bunte Glassplitter, die in alten Kaleidoskopen symmetrische Muster erzeugten."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_06",
+      "word": "Schmonzette",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ʃmɔnˈt͡sɛtə/",
+      "trueDefinition": "Ein übertrieben rührseliges, kitschiges Theaterstück, ein sentimentaler Roman oder ein schnulziger Film.",
+      "fakeDefinitions": [
+        "Eine kleine, fettige Bratpfanne aus Kupfer zum langsamen Schmoren von Zwiebeln.",
+        "Eine kunstvoll gefaltete Stoffserviette in Form einer Blüte auf Festtafeln.",
+        "Ein leichtes, ärmelloses Hausjäckchen aus wattierter Seide aus dem 19. Jahrhundert.",
+        "Ein kurzes, neckisches Tanzstück im Dreivierteltakt für kleine Salonorchester.",
+        "Eine kleine, mit Schmalz gefüllte Tonkruke für die bäuerliche Vorratskammer.",
+        "Eine schmale, gepolsterte Fußbank vor dem Ohrensessel im Wohnzimmer."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_07",
+      "word": "Kalesche",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/kaˈlɛʃə/",
+      "trueDefinition": "Eine leichte, elegante, vierrädrige Kutsche mit zurückklappbarem Verdeck.",
+      "fakeDefinitions": [
+        "Eine tief eingeschnittene, mit Leder gefütterte Umhängetasche für berittene Boten.",
+        "Ein ausladender Damen-Sonnenhut mit weit nach vorn gezogenem Drahtgestell.",
+        "Ein langer, schmaler Schlitten ohne Seitenwände zum Transport von Brennholz.",
+        "Eine flache, ovale Kupferschüssel zum Abschrecken von heißem Gebäck.",
+        "Ein hölzerner Klappstuhl mit Segeltuchbespannung für Landschaftsmaler.",
+        "Ein reich bestickter Wandbehang zum Schutz vor kalter Zugluft in Schlafkammern."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_08",
+      "word": "Schlafittchen",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ʃlaˈfɪtçən/",
+      "trueDefinition": "Ursprünglich der Rockschoß eines Mantels oder der Flügel einer Gans; heute meist in der Wendung „jemanden am Schlafittchen packen“.",
+      "fakeDefinitions": [
+        "Ein schmales, weiches Nackenkissen aus Daunen für lange Reisen in der Postkutsche.",
+        "Eine kleine, gestickte Stoffschleife an der Nachtmütze wohlhabender Bürger.",
+        "Ein leichtes, ärmelloses Unterhemd aus feinem Flanell für kalte Winternächte.",
+        "Ein kleiner Holzriegel an Fensterläden, der das Klappern im Nachtwind verhindert.",
+        "Eine dünne Kerze mit sehr kurzem Docht, die nach dem Zubettgehen rasch erlischt.",
+        "Ein winziger Beutel mit getrocknetem Lavendel, der unter das Kopfkissen gelegt wird."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_09",
+      "word": "Pimperlinge",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈpɪmpɐlɪŋə/",
+      "trueDefinition": "Geringe Geldbeträge, Kleingeld oder kaum der Rede werte Münzen.",
+      "fakeDefinitions": [
+        "Kleine, wild wachsende Waldpilze mit leicht pfeffrigem Geschmack im Spätsommer.",
+        "Winzige Messingglöckchen, die früher an das Geschirr von Schlittenpferden genäht wurden.",
+        "Junge, noch kaum flügge Singvögel, die laut bettelnd am Nestrand sitzen.",
+        "Kleine, unreif abgefallene Äpfel, die man früher für Essig aufgesammelt hat.",
+        "Dünne, gekräuselte Holzspäne, die beim Hobeln als Anzündhilfe übrig bleiben.",
+        "Zarte, rötliche Knospen der Pimpernuss, die im Frühjahr eingelegt wurden."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_10",
+      "word": "Kaschemme",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/kaˈʃɛmə/",
+      "trueDefinition": "Eine heruntergekommene, zwielichtige Kneipe oder verrufene Spelunke.",
+      "fakeDefinitions": [
+        "Ein niedriges, feuchtes Kellergewölbe zur Lagerung von Fässern mit Sauerkraut.",
+        "Eine schwere, gefütterte Filzdecke, die Fuhrleute bei Frost über die Knie legten.",
+        "Ein schmales hölzernes Schöpfgefäß zum Abschöpfen von Schaum beim Bierbrauen.",
+        "Eine einfache, aus Brettern gezimmerte Schutzhütte für Schäfer im Gebirge.",
+        "Eine breite, mit Eisen beschlagene Holzkiste zum Transport von Keramikwaren.",
+        "Ein enger, überdachter Durchgang zwischen zwei alten Lagerhäusern am Hafen."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_11",
+      "word": "Treppenwitz",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈtʁɛpn̩ˌvɪt͡s/",
+      "trueDefinition": "Eine geistreiche, schlagfertige Erwiderung, die einem erst zu spät einfällt, wenn man das Gespräch bereits verlassen hat; auch eine groteske Ironie der Geschichte.",
+      "fakeDefinitions": [
+        "Eine absichtlich etwas höher gebaute Stufe in alten Burgtreppen, über die Eindringlinge stolpern sollten.",
+        "Ein kurzer, schnippischer Spruch, der früher in die hölzernen Setzstufen von Bauernhäusern geschnitzt wurde.",
+        "Ein geselliger Brauch bei Richtfesten, bei dem Gäste auf jeder Stufe ein kleines Rätsel lösen mussten.",
+        "Ein verstecktes Staufach unter der untersten Stufe einer hölzernen Innentreppe.",
+        "Ein schmaler, gewundener Dienstbotenaufgang, der unauffällig hinter der Haupttreppe verlief.",
+        "Ein übermütiger Streich von Lehrlingen, die Treppengeländer heimlich mit Seife einrieben."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_12",
+      "word": "Bückware",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈbʏkˌvaːʁə/",
+      "trueDefinition": "Knappe, stark begehrte Handelsware, die unter dem Ladentisch versteckt und nur an bevorzugte Kunden abgegeben wird.",
+      "fakeDefinitions": [
+        "Günstige Alltagsartikel im untersten Regal eines Krämerladens, nach denen man sich tief hinunterbeugen muss.",
+        "Leicht beschädigtes Obst und Gemüse, das nach dem Wochenmarkt auf dem Boden aufgesammelt wird.",
+        "Besonders niedrige Hocker und Fußschemel, die von Dorftischlern auf Vorrat gefertigt wurden.",
+        "Handgepflückte Waldbeeren und Kräuter, die nur in mühsamer gebückter Arbeit geerntet werden können.",
+        "Eingelegte Heringe aus kleinen Küstenräuchereien, die in flachen Holzkisten verschickt wurden.",
+        "Robuste Arbeitshosen aus dickem Drillich, die speziell für Feldarbeiter genäht wurden."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_13",
+      "word": "Schabracke",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ʃaˈbʁakə/",
+      "trueDefinition": "Ursprünglich eine prunkvoll bestickte Satteldecke für Pferde oder eine dekorative Fensterdrapierung; abwertend auch für eine ältere Frau.",
+      "fakeDefinitions": [
+        "Eine klapprige, windschiefe Bretterbude am Rande eines Jahrmarkts.",
+        "Ein schweres, gekrümmtes Schabeisen zum Entrinden frisch gefällter Baumstämme.",
+        "Ein buntes, grob gewebtes Halstuch, das fahrende Händler um die Schultern trugen.",
+        "Eine ausgeleierte, alte Ziehharmonika mit brüchigem Lederbalg.",
+        "Ein breiter, abgenutzter Filzhut, dessen Krempe ringsum schlaff herunterhängt.",
+        "Eine eiserne Klammer, mit der lose Dachschindeln bei starkem Wind gesichert wurden."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_14",
+      "word": "Tausendsassa",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˌtaʊ̯zn̩tˈzaza/",
+      "trueDefinition": "Ein außergewöhnlich vielseitiger, einfallsreicher Mensch, der nahezu alles mit Leichtigkeit meistert.",
+      "fakeDefinitions": [
+        "Ein altes Würfelspiel mit sechs Würfeln, bei dem man exakt tausend Punkte erreichen musste.",
+        "Eine prunkvolle, vielstimmige Fanfare, die bei fürstlichen Jagden geblasen wurde.",
+        "Ein riesiger Kupferkessel, in dem auf Volksfesten Suppe für große Menschenmengen gekocht wurde.",
+        "Ein alter Kräuterlikör aus angeblich tausend verschiedenen Bergblüten und Wurzeln.",
+        "Ein weit ausladender, kunstvoll gefalteter Fächer aus Seide und Elfenbein.",
+        "Ein übermütiger Rundtanz am Ende ländlicher Erntefeste mit ständigem Partnerwechsel."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_15",
+      "word": "Maulaffe",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈmaʊ̯lˌʔafə/",
+      "trueDefinition": "Ein gaffender, mit offenem Mund staunender Mensch; ursprünglich ein Halter für Kienspäne in Form eines weit geöffneten Kopfes.",
+      "fakeDefinitions": [
+        "Ein geschwätziger Marktverkäufer, der Passanten lautstark mit Spottversen an seinen Stand lockt.",
+        "Eine kleine, grotesk geschnitzte Holzmaske, die Kinder zur Fastnacht vor das Gesicht hielten.",
+        "Ein altertümliches Gebissstück am Pferdezaumzeug für besonders widerspenstige Tiere.",
+        "Ein großer, weit geöffneter Blasebalg, der an alten Dorfschmieden mit dem Fuß bedient wurde.",
+        "Eine seltene, laut schmatzende Krötenart, die in alten Naturbüchern beschrieben wurde.",
+        "Ein hölzerner Nussknacker in Form eines grinsenden Narrenkopfes."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_16",
+      "word": "Schlendrian",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈʃlɛndʁiaːn/",
+      "trueDefinition": "Gewohnheitsmäßige Nachlässigkeit, Bequemlichkeit und ein eingerissener, gleichgültiger Trott.",
+      "fakeDefinitions": [
+        "Ein langer, locker sitzender Hausmantel aus weicher Wolle ohne Gürtel.",
+        "Ein verschlammter, schmaler Trampelpfad, der sich durch ein sumpfiges Tal schlängelt.",
+        "Eine alte Sorte bittersüßer Pflaumen, die erst nach dem ersten Frost geerntet werden.",
+        "Ein langsamer, schleppender Gesellschaftstanz aus dem frühen 18. Jahrhundert.",
+        "Ein schwerer, unhandlicher Holzschlitten mit nur einer breiten Mittelkufe.",
+        "Ein wohlriechendes Heilkraut aus der Familie der Baldriangewächse."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_17",
+      "word": "Mumpitz",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈmʊmpɪt͡s/",
+      "trueDefinition": "Barer Unsinn, albernes Gerede oder wertloses, abwegiges Zeug.",
+      "fakeDefinitions": [
+        "Eine vermummte Schreckgestalt aus Stroh, die früher auf Kirschbäumen gegen Vögel befestigt wurde.",
+        "Ein kleines, kugelrundes Hefegebäck mit einer Füllung aus gewürztem Apfelmus.",
+        "Ein dicker, wolliger Ohrenschützer mit gestricktem Kinnband für strenge Winter.",
+        "Ein kleines Holzinstrument, mit dem Kinder früher quakende Geräusche nachahmten.",
+        "Eine alte Bezeichnung für den dumpfen Widerhall in leeren Weinfässern.",
+        "Ein winziger, runder Messingknopf an der Weste traditioneller Musikanten."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_18",
+      "word": "Firlefanz",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈfɪʁləfant͡s/",
+      "trueDefinition": "Unnötiger Zierrat, albernes Getue, nebensächliches Drumherum oder wertloser Kleinkram.",
+      "fakeDefinitions": [
+        "Ein munterer, wirbelnder Springtanz, bei dem die Tänzer bunte Bänder durch die Luft schwingen.",
+        "Ein zierlicher, aus dünnem Messingdraht gebogener Kerzenhalter für die Wand.",
+        "Ein leichter, spritziger Apfelwein, der bereits nach wenigen Tagen Gärung ausgeschenkt wird.",
+        "Ein geschickter Taschenspieler, der auf mittelalterlichen Märkten kleine Kunststücke zeigte.",
+        "Eine kunstvoll geknüpfte Quaste aus Seidenfäden am Ende eines Klingelzugs.",
+        "Ein farbenfroher, schnell flatternder Schmetterling, der an warmen Sommertagen über Wiesen tanzt."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_19",
+      "word": "Pappenheimer",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈpapn̩haɪ̯mɐ/",
+      "trueDefinition": "Jemand, dessen Eigenheiten, Gewohnheiten oder Schwächen man genau kennt (ursprünglich Soldaten eines Reiterregiments im Dreißigjährigen Krieg).",
+      "fakeDefinitions": [
+        "Ein einfacher, aus gepresster Pappe gefertigter Reisekoffer mit verleimten Ecken.",
+        "Ein besonders dickflüssiger Mehlbrei, der früher als preiswertes Frühstück gegessen wurde.",
+        "Ein traditioneller Buchbinder, der sich auf billige Einbände aus grauem Karton spezialisierte.",
+        "Ein schlichter, runder Bierdeckel aus saugfähigem Holzschliffkarton in alten Gaststätten.",
+        "Ein leichter, zusammenklappbarer Hut aus lackierter Pappe für sommerliche Ausflüge.",
+        "Ein bescheidener Kleingärtner, der seine Laube aus gesammelten Resten zusammenzimmert."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_20",
+      "word": "Schlawiner",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ʃlaˈviːnɐ/",
+      "trueDefinition": "Ein durchtriebener, listiger, aber oft charmant-pfiffiger Schelm oder kleiner Gauner.",
+      "fakeDefinitions": [
+        "Ein leichter, fruchtiger Weißwein aus steilen Weinbergen entlang der Donau.",
+        "Ein schmaler, schnell laufender Jagdhund mit seidigem, schwarz-weißem Fell.",
+        "Ein schmaler, hochwandiger Holzkahn zum Transport von Obst über flache Flüsse.",
+        "Ein fahrender Scherenschleifer, der im Sommer von Dorf zu Dorf zog.",
+        "Ein langgezogener, schmaler Schal aus leichter Wolle, der doppelt um den Hals geschlungen wird.",
+        "Ein flinkes, kleines Kartenspiel für zwei Personen mit verdeckten Trumpfkarten."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_21",
+      "word": "Klimbim",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/klɪmˈbɪm/",
+      "trueDefinition": "Unnötiger Tand, überladener Schmuck, wertloses Beiwerk oder übertriebenes Aufhebens.",
+      "fakeDefinitions": [
+        "Ein kleines Glockenspiel aus abgestimmten Porzellanschalen für bürgerliche Salons.",
+        "Ein schwerer Bund alter Schlüssel, den der Hausmeister sichtbar am Gürtel trug.",
+        "Ein klappernder Holzanhänger, der über der Ladentür das Eintreten eines Kunden ankündigt.",
+        "Ein kunstvolles Windspiel aus dünnen Blechstreifen für Obstgärten.",
+        "Ein rhythmisches Kinderspiel, bei dem kleine Kieselsteine auf dem Handrücken aufgefangen werden.",
+        "Eine leichte, scheppernde Handtrommel mit winzigen Metallplättchen am Rand."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_22",
+      "word": "Dreikäsehoch",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˌdʁaɪ̯ˈkɛːzəhoːx/",
+      "trueDefinition": "Ein kleiner, oft vorwitziger Junge, der sprichwörtlich kaum größer ist als drei übereinandergestapelte Käselaibe.",
+      "fakeDefinitions": [
+        "Ein schmales, dreistöckiges Holzregal zur Reifung kleiner Ziegenkäse in der Speisekammer.",
+        "Ein altes Hohlmaß der Milchbauern, das genau dem Gewicht dreier junger Käselaibe entsprach.",
+        "Ein niedriger, dreibeiniger Melkschemel aus massivem Buchenholz.",
+        "Eine üppige, dreilagige Käsetorte, die zu ländlichen Hochzeiten gebacken wurde.",
+        "Ein besonders kurzstieliger, gedrungener Speisepilz mit hellgelbem Hut auf Bergwiesen.",
+        "Ein kleiner, runder Turm aus gestapelten Steinen zur Markierung von Almwegen."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_23",
+      "word": "Tunichtgut",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈtuːnɪçtˌɡuːt/",
+      "trueDefinition": "Ein arbeitsscheuer Mensch oder kleiner Taugenichts, der nur Streiche oder Unfug im Kopf hat.",
+      "fakeDefinitions": [
+        "Ein bitteres, ungenießbares Wildkraut, das sich hartnäckig in gepflegten Gemüsebeeten ausbreitet.",
+        "Ein alter Aberglaube, nach dem man am Freitag keine neuen Schuhe anziehen sollte.",
+        "Ein spröder, rissiger Holzstamm, der sich weder zum Schnitzen noch zum Bauen eignet.",
+        "Ein scherzhafter Name für einen stark gewürzten Kräuterschnaps aus alten Apotheken.",
+        "Eine alte Regel im Kartenspiel, nach der ein bestimmter Stich unbedingt vermieden werden muss.",
+        "Ein abgenutztes Werkzeug, das man aus Gewohnheit trotzdem nicht wegwirft."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_24",
+      "word": "Miesepeter",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈmiːzəˌpeːtɐ/",
+      "trueDefinition": "Ein chronisch schlecht gelaunter, nörgelnder Mensch, der anderen mit seiner düsteren Miene die Stimmung verdirbt.",
+      "fakeDefinitions": [
+        "Ein grauer, verregneter Spätherbsttag, an dem sich der Nebel bis zum Abend nicht lichtet.",
+        "Ein altes Kartenspiel, bei dem der Verlierer die letzte übrige Karte behalten muss.",
+        "Ein kleiner, scheuer Singvogel mit schlichtem graubraunem Gefieder und klagendem Ruf.",
+        "Ein spärlich wachsender, kümmerlicher Petersilienstrauch im schattigen Hinterhof.",
+        "Ein altertümlicher Spitzname für das kleinste, schiefste Brot eines Backdurchgangs.",
+        "Ein leicht säuerlicher Nachgeschmack bei zu lange gelagertem Apfelmost."
+      ],
+      "deckId": "builtin_de_curiosities"
+    },
+    {
+      "id": "de_cur_25",
+      "word": "Habenichts",
+      "partOfSpeech": "Substantiv",
+      "pronunciation": "/ˈhaːbənɪçt͡s/",
+      "trueDefinition": "Ein mittelloser, armer Mensch, der kaum Eigentum oder Vermögen besitzt.",
+      "fakeDefinitions": [
+        "Ein schlichtes, ungesalzenes Fladenbrot, das in Zeiten knapper Ernten gebacken wurde.",
+        "Ein leeres, kleines Nebenfach in alten Reisesekretären zur Ablenkung von Dieben.",
+        "Eine Spielkarte ohne Punktewert, die in historischen Stichspielen nur zum Abwerfen dient.",
+        "Ein kleiner, unscheinbarer Korb ohne Henkel zum Sammeln von Fallholz.",
+        "Ein alter juristischer Vermerk auf Rechnungen, die wegen Geringfügigkeit erlassen wurden.",
+        "Ein karger, steiniger Ackerstreifen, auf dem kaum noch Getreide gedeiht."
+      ],
+      "deckId": "builtin_de_curiosities"
+    }
+  ]
+}

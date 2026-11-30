@@ -1,0 +1,413 @@
+{
+  "id": "builtin_en_everyday",
+  "name": "Everyday Obscurities",
+  "description": "Real names for oddly specific everyday objects and quirks you never knew had words.",
+  "emoji": "🔍",
+  "accentColorIndex": 0,
+  "isBuiltIn": true,
+  "languageCode": "en",
+  "source": "BUILT_IN",
+  "packVersion": 1,
+  "words": [
+    {
+      "id": "en_ev_01",
+      "word": "Zarf",
+      "partOfSpeech": "noun",
+      "pronunciation": "/zɑːrf/",
+      "trueDefinition": "A decorative holder or insulating sleeve placed around a hot, handleless coffee cup to protect the drinker's fingers.",
+      "fakeDefinitions": [
+        "The thin papery skin that flakes off a roasted hazelnut when rubbed between the palms.",
+        "A brass shoehorn fitted with a hooked tip for fastening tall leather boots.",
+        "The narrow wooden rail nailed beneath a chalkboard to catch falling chalk dust.",
+        "A weighted cloth ribbon sewn into the hem of a theater curtain to keep it hanging straight.",
+        "The serrated metal strip on a cardboard box used to tear off sheets of waxed paper.",
+        "A shallow ceramic dish kept beside a front door specifically for holding pocket change."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_02",
+      "word": "Ferrule",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈfɛr.əl/",
+      "trueDefinition": "A metal ring or cap fitted tightly around the end of a pencil, cane, or tool handle to reinforce it or hold an attachment in place.",
+      "fakeDefinitions": [
+        "The spring-loaded metal latch that keeps an umbrella locked open in strong wind.",
+        "A small groove carved around the rim of a wooden cutting board to catch meat juices.",
+        "The curved wire hook at the base of a coat hanger that prevents pants from sliding off.",
+        "A tapered wooden peg hammered into the bunghole of an aging cider barrel.",
+        "The stiff cardboard insert placed inside a new dress shirt collar to preserve its shape.",
+        "A notched brass dial on a vintage sewing machine that adjusts stitch spacing."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_03",
+      "word": "Glabella",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ɡləˈbɛl.ə/",
+      "trueDefinition": "The smooth, slightly raised area of skin and bone on the forehead directly between the eyebrows.",
+      "fakeDefinitions": [
+        "The delicate transparent membrane lining the inside of a freshly boiled eggshell.",
+        "A small glass bell jar placed over a single wedge of cheese on a breakfast sideboard.",
+        "The fleshy pad at the outer edge of the palm directly beneath the little finger.",
+        "A glossy glaze painted over ceramic tiles to make them resistant to kitchen steam.",
+        "The soft patch of fuzz that forms on the inside of a ripe peach pit.",
+        "A miniature decorative finial screwed onto the top of a brass bedside lampshade."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_04",
+      "word": "Tittle",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈtɪt.əl/",
+      "trueDefinition": "The tiny dot or distinguishing mark placed directly above a lowercase letter 'i' or 'j'.",
+      "fakeDefinitions": [
+        "The narrow ridge of leftover dough trimmed from the edge of a pie crust before baking.",
+        "A short wooden toggle sewn onto a duffel coat in place of a traditional button.",
+        "The faint clicking sound made by a cooling car engine after a long uphill drive.",
+        "A tiny notch filed into the spine of a key to help identify it by touch in the dark.",
+        "The loose loop of thread left intentionally at the end of a machine-stitched hem.",
+        "A miniature cork stopper fitted into the spout of a vinegar cruet."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_05",
+      "word": "Phosphene",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈfɒs.fiːn/",
+      "trueDefinition": "A luminous ring, star, or swirling pattern of light perceived when rubbing closed eyes or pressing gently on the eyelids.",
+      "fakeDefinitions": [
+        "The faint greenish sheen that develops on tarnished copper pipes in damp basements.",
+        "A thin oily film left on the surface of hot black tea brewed with hard tap water.",
+        "The brief spark of static electricity produced when peeling apart wool socks from a dryer.",
+        "A pearlescent coating applied to the face of an analog wristwatch to improve night reading.",
+        "The pale dust that collects along the underside of a fluorescent ceiling fixture.",
+        "A transparent glass bead sewn onto evening gloves to catch candlelight."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_06",
+      "word": "Punt",
+      "partOfSpeech": "noun",
+      "pronunciation": "/pʌnt/",
+      "trueDefinition": "The dome-shaped indentation molded into the base of a glass wine or champagne bottle.",
+      "fakeDefinitions": [
+        "The padded leather bumper nailed beneath a rocking chair to keep it from tipping backward.",
+        "A hollow brass tube used by bakers to core apples cleanly in a single push.",
+        "The small rubber nub molded onto the heel of a shoe sole to show tread wear.",
+        "A narrow gutter pressed into the top of a tin roof to channel rainwater toward a downspout.",
+        "The rounded plastic cap snapped over an exposed bolt head on playground equipment.",
+        "A short wooden wedge driven beneath a wobbly table leg in a tavern."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_07",
+      "word": "Griffonage",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˌɡrɪf.əˈnɑːʒ/",
+      "trueDefinition": "Careless, hastily scribbled, or nearly illegible handwriting.",
+      "fakeDefinitions": [
+        "The ornate iron scrollwork bolted along the peak of a Victorian conservatory roof.",
+        "A decorative rubbing made by pressing crayon over paper laid atop an engraved coin.",
+        "The tangled mat of lint and stray threads trapped beneath a sewing machine bobbin.",
+        "A quick preliminary chalk sketch drawn on wool cloth before a tailor cuts a suit.",
+        "The faint crisscross scratching left on polished silverware by decades of stacking.",
+        "A patterned border stamped into the leather spine of an antique ledger book."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_08",
+      "word": "Nudiustertian",
+      "partOfSpeech": "adjective",
+      "pronunciation": "/ˌnjuː.di.əsˈtɜːr.ʃən/",
+      "trueDefinition": "Of, relating to, or occurring on the day before yesterday.",
+      "fakeDefinitions": [
+        "Stripped of bark and seasoned outdoors for exactly three winters before carving.",
+        "Worn smooth on one side from being carried loosely in a waistcoat pocket.",
+        "Relating to a staircase landing that turns abruptly at a right angle.",
+        "Arranged in alternating rows of three light tiles and one dark border tile.",
+        "Left unglazed on the underside so pottery will not fuse to the kiln shelf.",
+        "Pertaining to the brief third chime sounded by a grandfather clock before the hour."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_09",
+      "word": "Rasceta",
+      "partOfSpeech": "noun",
+      "pronunciation": "/rəˈsiː.tə/",
+      "trueDefinition": "The natural horizontal crease lines running across the skin on the inside of the human wrist.",
+      "fakeDefinitions": [
+        "The tiny raised bumps stamped around the edge of a coin to deter clipping.",
+        "A small wooden rake used to level coffee beans evenly across a drying tray.",
+        "The shallow grooves cut into the underside of a ceramic saucer to keep a teacup centered.",
+        "A delicate lace edging stitched along the inner brim of a summer sun hat.",
+        "The fine parallel ridges left in fresh plaster by a notched finishing trowel.",
+        "A narrow shelf mounted inside a spice cabinet specifically for glass vials."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_10",
+      "word": "Vagitus",
+      "partOfSpeech": "noun",
+      "pronunciation": "/vəˈdʒaɪ.təs/",
+      "trueDefinition": "The first wailing cry uttered by a newborn infant immediately upon entering the world.",
+      "fakeDefinitions": [
+        "The sharp intake of breath a person makes when stepping unexpectedly into cold water.",
+        "A low creaking vibration produced by dry floorboards settling overnight.",
+        "The involuntary hiccuping spasm triggered by swallowing overly spicy food too fast.",
+        "A muffled whistling draft heard through a keyhole during a winter gale.",
+        "The brief ringing echo in one's ears after slamming a heavy wooden door.",
+        "A sudden yawn prompted solely by watching someone across the room yawn first."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_11",
+      "word": "Mondegreen",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈmɒn.dɪ.ɡriːn/",
+      "trueDefinition": "A misheard song lyric or spoken phrase that is reinterpreted into a new, unintended meaning.",
+      "fakeDefinitions": [
+        "A muted shade of sage paint traditionally used on garden gates and park benches.",
+        "The pale halo of condensation left on a varnished table by a chilled drinking glass.",
+        "A single mismatched button sewn onto a cuff after the original one goes missing.",
+        "The first tender shoot of grass that pushes up through a crack in a brick walkway.",
+        "A small folding mirror kept on a dressing table to inspect the back of one's hairstyle.",
+        "The faint greenish tint visible along the thick cut edge of ordinary window glass."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_12",
+      "word": "Quire",
+      "partOfSpeech": "noun",
+      "pronunciation": "/kwaɪər/",
+      "trueDefinition": "A standard unit of twenty-four or twenty-five sheets of paper of the same size, often folded together for bookbinding.",
+      "fakeDefinitions": [
+        "A curved brass clip fastened to a desk blotter to hold outgoing envelopes upright.",
+        "The braided cloth cord used to tie back heavy velvet drapery beside a parlor window.",
+        "A shallow wooden drawer divided into square slots for sorting sewing buttons by color.",
+        "The tapered metal pin that secures a wooden wheel onto a wheelbarrow axle.",
+        "A pair of hinged metal tongs designed to lift hot toast without crushing the crust.",
+        "The ridged rubber strip glued along the edge of a stair tread to prevent slipping."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_13",
+      "word": "Philtrum",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈfɪl.trəm/",
+      "trueDefinition": "The vertical indentation in the middle of the upper lip directly beneath the nose.",
+      "fakeDefinitions": [
+        "The fine wire mesh cone fitted inside a stovetop espresso pot to hold ground coffee.",
+        "A small glass stopper designed to meter perfume out one drop at a time.",
+        "The soft cartilage ridge curling along the outermost rim of the human ear.",
+        "A porous charcoal disk tucked inside a kitchen compost bin to trap odors.",
+        "The narrow bevel ground along the cutting edge of a kitchen paring knife.",
+        "A felt washer slipped onto a lamp rod to keep the glass shade from rattling."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_14",
+      "word": "Interrobang",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ɪnˈtɛr.ə.bæŋ/",
+      "trueDefinition": "A nonstandard punctuation mark combining a question mark and an exclamation point into a single glyph to express excited disbelief.",
+      "fakeDefinitions": [
+        "The loud metallic clatter made when two shopping carts lock bumpers in a parking lot.",
+        "A double-headed mallet used by upholsterers to tap brass tacks without marring wood.",
+        "The sudden jolting shudder felt in household water pipes when a faucet is shut off abruptly.",
+        "A brass door knocker shaped like a clenched fist striking a raised anvil plate.",
+        "The echoing snap of a heavy hardcover dictionary slapped shut on a library table.",
+        "A spring-loaded punch tool that embosses raised serial numbers onto luggage tags."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_15",
+      "word": "Aglet",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈæɡ.lət/",
+      "trueDefinition": "The small plastic or metal sheath crimped onto the end of a shoelace or drawstring to prevent fraying and ease threading.",
+      "fakeDefinitions": [
+        "The tiny triangular pocket stitched inside the right front pocket of a pair of blue jeans.",
+        "A miniature brass hinge used to attach the lid of a wooden jewelry box.",
+        "The curved metal tab on the back of a picture frame that bends down to hold the backing.",
+        "A small decorative tassel hanging from the pull chain of a vintage ceiling fan.",
+        "The raised plastic bump molded onto the 'F' and 'J' keys of a computer keyboard.",
+        "A narrow leather loop on a belt that holds the loose tongue flat against the waist."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_16",
+      "word": "Nurdle",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈnɜːr.dəl/",
+      "trueDefinition": "A tiny, lentil-sized pellet of raw plastic resin melted down to manufacture molded plastic goods, or colloquially the wave-shaped dab of toothpaste squeezed onto a brush.",
+      "fakeDefinitions": [
+        "The knotted twist of wire used to seal a plastic loaf of supermarket bread.",
+        "A stubborn pill of tangled fabric fuzz that forms on the cuff of a wool sweater.",
+        "The small rubber bumper glued to the inside corner of a kitchen cabinet door.",
+        "A coiled spiral of orange peel dropped into a hot spiced cider mug.",
+        "The tiny plastic collar left around the neck of a bottle after unscrewing the cap.",
+        "A lumpy knot of dried glue that seals the nozzle of a household craft bottle."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_17",
+      "word": "Lunula",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈluː.njʊ.lə/",
+      "trueDefinition": "The pale, crescent-shaped area visible at the base of a human fingernail or toenail.",
+      "fakeDefinitions": [
+        "The curved semicircular transom window built directly above a front doorway.",
+        "A small curved blade on a pocketknife designed specifically for peeling citrus fruit.",
+        "The pale ring of foam that clings to the inside of an empty latte mug.",
+        "A crescent-shaped brass weight hung beneath a wall clock to regulate its pendulum.",
+        "The arched rubber strip that seals the bottom edge of a shower glass door.",
+        "A half-moon scoop carved from horn for measuring loose-leaf tea."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_18",
+      "word": "Muntin",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈmʌn.tɪn/",
+      "trueDefinition": "A slender bar or strip of wood or metal that divides and supports individual panes of glass within a window sash or door.",
+      "fakeDefinitions": [
+        "The wooden dowel rod inside a closet on which coat hangers are suspended.",
+        "A small triangular corner brace screwed beneath a sagging wooden bookshelf.",
+        "The notched metal bar that holds a propped-open casement window at a fixed angle.",
+        "A narrow strip of felt nailed around a doorframe to block winter drafts.",
+        "The raised wooden sill at the bottom of a doorway that divides two rooms' flooring.",
+        "A recessed brass cup set into a sliding pocket door to serve as a finger pull."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_19",
+      "word": "Pawl",
+      "partOfSpeech": "noun",
+      "pronunciation": "/pɔːl/",
+      "trueDefinition": "A pivoted lever or catch that drops into the teeth of a ratcheting wheel to allow rotation in only one direction.",
+      "fakeDefinitions": [
+        "The rubberized knob screwed onto the end of a metal doorstop to protect baseboards.",
+        "A wide wooden paddle used to lift flatbread smoothly out of a brick oven.",
+        "The spring-loaded metal clip inside a toaster that grips thin slices of bread upright.",
+        "A weighted canvas cover draped over a parlor birdcage at bedtime.",
+        "The forked brass hook mounted beside a fireplace for resting pokers and tongs.",
+        "A slotted plastic wedge slipped under a radiator foot to stop it from rattling."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_20",
+      "word": "Clevis",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈklɛv.ɪs/",
+      "trueDefinition": "A U-shaped metal shackle with holes at both tips for a bolt or pin, used to connect chains, rods, or towing hitches.",
+      "fakeDefinitions": [
+        "The narrow V-shaped notch stamped into the top of a tin can opener for prying lids.",
+        "A carved wooden peg rack mounted in a hallway for hanging umbrellas and scarves.",
+        "The curved ridge of bone running along the outer side of the human ankle.",
+        "A small brass funnel attached to a pocket flask so it cannot be misplaced.",
+        "The hinged metal clasp that fastens the two halves of a vintage leather suitcase.",
+        "A split wooden clothespin carved from a single piece of birch without a spring."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_21",
+      "word": "Gusset",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈɡʌs.ɪt/",
+      "trueDefinition": "A triangular or diamond-shaped insert of fabric sewn into a seam of a garment or bag to add strength, width, or freedom of movement.",
+      "fakeDefinitions": [
+        "The stiff wire frame sewn into the brim of a wide sun hat to keep it from drooping.",
+        "A short iron spout bolted onto the corner of a roof gutter to deflect overflowing rain.",
+        "The extra strip of heavy cardboard glued to the bottom of a paper grocery bag.",
+        "A curved leather shield stitched onto an archer's glove to protect the knuckles.",
+        "The pleated paper liner pressed into a metal tin before baking a muffin.",
+        "A small wooden wedge tapped behind a loose stair riser to silence squeaking."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_22",
+      "word": "Purlicue",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈpɜːr.lɪ.kjuː/",
+      "trueDefinition": "The distance or space measured between the tip of an outstretched thumb and the tip of the extended index finger.",
+      "fakeDefinitions": [
+        "An elaborate decorative flourish added beneath a handwritten signature with a fountain pen.",
+        "The tight spiral curl of wood shaving produced by a freshly sharpened hand plane.",
+        "A knotted silk cord draped around a graduation cap before the tassel is moved.",
+        "The brief, polite lingering conversation guests hold on a host's front porch before leaving.",
+        "A tiny brass spoon with a twisted handle used for stirring sugar into espresso.",
+        "The coiled metal spring hidden inside a retractable tape measure."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_23",
+      "word": "Armscye",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈɑːrm.saɪ/",
+      "trueDefinition": "The curved armhole opening cut into the bodice of a shirt, dress, or jacket to which a sleeve is sewn.",
+      "fakeDefinitions": [
+        "A padded wooden rest clamped to a tailor's table for pressing suit sleeves without creases.",
+        "The strap sewn inside an overcoat shoulder to keep a handbag from sliding off.",
+        "A semicircular brass guard bolted around the handle of a heavy pruning shear.",
+        "The faint crease that forms across the elbow of a freshly starched linen jacket.",
+        "A leather cuff buckled around a blacksmith's forearm to block flying sparks.",
+        "The wooden crossbar connecting the two armrests of a folding director's chair."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_24",
+      "word": "Boustrophedon",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˌbuː.strəˈfiː.dən/",
+      "trueDefinition": "An ancient style of writing in which alternate lines read left-to-right and then right-to-left, turning like an ox plowing a field.",
+      "fakeDefinitions": [
+        "A zigzag pattern of bricklaying designed to keep garden walls from bowing under soil pressure.",
+        "The rhythmic back-and-forth rocking motion of a mechanical metronome set to its slowest tempo.",
+        "A double-bladed rocking knife rocked side to side on a wooden board to mince fresh herbs.",
+        "The alternating fold technique used to collapse a large paper road map back into a neat rectangle.",
+        "A braided leather whip handle woven in reversing spirals to prevent slipping in rain.",
+        "The crisscrossed lacing pattern favored by mountaineers to lock heavy hiking boots tightly."
+      ],
+      "deckId": "builtin_en_everyday"
+    },
+    {
+      "id": "en_ev_25",
+      "word": "Grommet",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈɡrɒm.ɪt/",
+      "trueDefinition": "A reinforcing eyelet or ring of metal, rubber, or plastic set into a hole to strengthen the edge and protect cords or fabric from chafing.",
+      "fakeDefinitions": [
+        "A short stubby screwdriver with a bulbous handle designed for tight cabinet corners.",
+        "The small serrated wheel at the end of a pasta cutter that crimps ravioli edges.",
+        "A weighted lead disk stitched into the corner of a shower curtain to keep it from billowing.",
+        "The removable metal basket inside a kitchen sink drain that catches food scraps.",
+        "A grooved wooden peg used to wind excess blind cord neatly against a window frame.",
+        "The snap-on plastic guard that shields the blade of a pocket utility knife."
+      ],
+      "deckId": "builtin_en_everyday"
+    }
+  ]
+}

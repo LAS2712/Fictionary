@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_nature",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_nature",
+    "name": "Wilde Natur, Wetter & Tiere",
+    "description": "Seltene deutsche Wörter für Wetterphänomene, Pflanzen, Tiere und Landschaften.",
+    "emoji": "🌿",
+    "accentColorIndex": 2,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_nat_01",
+        "word": "Graupel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʁaʊ̯pl̩/",
+        "trueDefinition": "Niederschlag aus kleinen, undurchsichtigen, weißen Eiskügelchen, die beim Aufprall auf dem Boden oft abspringen.",
+        "fakeDefinitions": [
+          "Ein grauer, dichter Bodennebel, der im Spätherbst frühmorgens über abgeernteten Äckern hängt.",
+          "Ein kleiner, graubrauner Singvogel, der sich im Winter bevorzugt in Parkanlagen aufhält.",
+          "Eine krümelige, feuchte Schicht aus verwittertem Granit am Fuß hoher Felswände.",
+          "Ein hartnäckiges, silbergraues Moos, das auf der Nordseite alter Buchenstämme wächst.",
+          "Ein plötzlicher, kalter Fallwind, der im Frühling über noch schneebedeckte Höhenzüge fegt.",
+          "Eine flache, steinige Uferstelle an schnell fließenden Gebirgsbächen."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_02",
+        "word": "Firn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/fɪʁn/",
+        "trueDefinition": "Mindestens ein Jahr alter, durch wiederholtes Antauen und Gefrieren körnig verdichteter Gebirgsschnee — die Vorstufe zum Gletschereis.",
+        "fakeDefinitions": [
+          "Ein schmaler, steiler Grat zwischen zwei gegenüberliegenden Bergtälern.",
+          "Ein durchsichtiger Harztropfen, der im Hochsommer aus der Rinde alter Bergkiefern austritt.",
+          "Ein seltener, weiß blühender Farn, der nur oberhalb der Waldgrenze in Felsspalten gedeiht.",
+          "Ein schwacher, kaum sichtbarer Mondhof bei eisiger, klarer Winternacht.",
+          "Ein feiner, trockener Gesteinsstaub, den der Wind von kahlen Gipfeln ins Tal trägt.",
+          "Ein alter, ausgehöhlter Baumstamm, der als natürliche Tränke für Wildtiere dient."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_03",
+        "word": "Elmsfeuer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɛlmsˌfɔɪ̯ɐ/",
+        "trueDefinition": "Eine bläulich leuchtende, knisternde Lichterscheinung durch elektrische Entladungen an spitzen Gegenständen wie Schiffsmasten oder Berggipfeln bei Gewitter.",
+        "fakeDefinitions": [
+          "Ein seltenes, rötliches Alpenglühen, das nur bei starkem Saharastaub in der Atmosphäre auftritt.",
+          "Ein selbstentzündeter Schwelbrand in tiefen, ausgetrockneten Torfschichten eines Hochmoores.",
+          "Ein leuchtend orangefarbener Baumpilz, der nachts an feuchtem Ulmenholz schwach schimmert.",
+          "Ein alter Volksname für die leuchtend roten Beeren des Pfaffenhütchens im späten Oktober.",
+          "Ein kurzer, heißer Sommerwind, der in Flusstälern plötzlich aufkommt und Blätter aufwirbelt.",
+          "Ein schwärmendes Aufleuchten tausender Glühwürmchen an warmen Juniabenden am Waldrand."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_04",
+        "word": "Nebensonne",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈneːbn̩ˌzɔnə/",
+        "trueDefinition": "Eine leuchtende, oft regenbogenfarbene Lichterscheinung rechts oder links der Sonne, erzeugt durch Lichtbrechung an Eiskristallen in hohen Wolken.",
+        "fakeDefinitions": [
+          "Eine gelb blühende Wiesenpflanze, deren Blütenköpfe sich erst am späten Nachmittag öffnen.",
+          "Ein besonders warmer, windgeschützter Hang, der abends noch lange von der Sonne beschienen wird.",
+          "Ein kurzes Aufklaren des Himmels kurz vor einem heraufziehenden Gewittersturm.",
+          "Das helle Spiegelbild der tief stehenden Sonne auf einer spiegelglatten Wasseroberfläche.",
+          "Eine flache, goldgelbe Flechte, die auf sonnenbeschienenen Kalkfelsen kreisförmig wächst.",
+          "Ein heller, runder Fleck auf der Unterseite dünner Schichtwolken zur Mittagszeit."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_05",
+        "word": "Wetterleuchten",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvɛtɐˌlɔɪ̯çtn̩/",
+        "trueDefinition": "Das sichtbare, flächenhafte Aufblitzen eines weit entfernten Gewitters am nächtlichen Horizont, dessen Donner nicht mehr zu hören ist.",
+        "fakeDefinitions": [
+          "Ein fahles, silbriges Aufhellen des Himmels kurz vor dem Einsetzen von schwerem Schneefall.",
+          "Das plötzliche Aufleuchten feuchter Spinnweben, wenn nach einem Schauer die Sonne durchbricht.",
+          "Eine grüne Lichterscheinung über Bergkämmen, die durch feuchte Luftströmungen entsteht.",
+          "Ein kurzzeitiges Glitzern von feinem Eisstaub in der Luft bei extremem Winterfrost.",
+          "Ein nächtliches Aufblitzen von Meeresalgen an der Küste vor einem starken Herbststurm.",
+          "Ein schmaler, goldener Lichtstreifen zwischen schweren Regenwolken und der Horizontlinie."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_06",
+        "word": "Schafskälte",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃaːfsˌkɛltə/",
+        "trueDefinition": "Ein wiederkehrender Kälteeinbruch in Mitteleuropa Mitte Juni, der besonders frisch geschorenen Schafen gefährlich werden kann.",
+        "fakeDefinitions": [
+          "Ein kalter, feuchter Morgennebel, der in flachen Tälern genau auf Höhe von Weidezäunen schwebt.",
+          "Eine dichte, weiß-graue Schicht aus Schäfchenwolken, die einen plötzlichen Temperatursturz ankündigt.",
+          "Der erste leichte Bodenfrost im Herbst, nach dem die Herden von den Almen getrieben werden.",
+          "Ein schneidender Nordwind auf Hochflächen, gegen den sich Weidetiere eng aneinanderdrängen.",
+          "Eine winterharte, wollig behaarte Gebirgspflanze, die noch bei strengem Frost grün bleibt.",
+          "Eine kurze, eisige Regenschauer-Phase zwischen zwei sonnigen Frühlingstagen im März."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_07",
+        "word": "Altweibersommer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/altˈvaɪ̯bɐˌzɔmɐ/",
+        "trueDefinition": "Eine beständige, spätsommerlich warme Schönwetterperiode im Herbst, benannt nach den silbrig glänzenden Flugfäden junger Spinnen.",
+        "fakeDefinitions": [
+          "Eine spät blühende, weiß behaarte Waldrebe, deren Samenstände wie graue Haarbüschel wirken.",
+          "Ein ungewöhnlich milder Tag mitten im Februar, an dem erste Insekten aus ihren Verstecken kriechen.",
+          "Ein ruhiger, windstiller Abend im Juli, an dem die Luft besonders lange warm bleibt.",
+          "Eine alte Bauernbezeichnung für den letzten warmen Südwind vor dem ersten Oktobersturm.",
+          "Ein zarter, silbriger Tau, der an sonnigen Septembermorgen das gesamte Gras überzieht.",
+          "Eine seltene, spät reifende Apfelsorte, die erst nach den ersten kühlen Nächten süß wird."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_08",
+        "word": "Raureif",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁaʊ̯ʁaɪ̯f/",
+        "trueDefinition": "Ein weißer, kristalliner, oft nadelartiger Eisbelag, der entsteht, wenn unterkühlter Nebel bei Frost direkt an Zweigen und Oberflächen gefriert.",
+        "fakeDefinitions": [
+          "Eine besonders grobe, raue Baumrinde an der Wetterseite alter Gebirgslärchen.",
+          "Ein trockener, schneidender Ostwind im Januar, der den Schnee zu harten Wellen verweht.",
+          "Eine dünne, knirschende Eiskruste auf gefrorenen Feldwegen nach leichtem Tauwetter.",
+          "Ein spätreifer, leicht säuerlicher Wildapfel, der erst nach dem ersten Frost genießbar ist.",
+          "Feiner, kalkhaltiger Gesteinsabrieb, der sich an Steinen in kalten Bergbächen ablagert.",
+          "Eine grauweiße Flechtenart, die abgestorbene Nadelholzzweige wie ein Pelz überzieht."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_09",
+        "word": "Föhn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/føːn/",
+        "trueDefinition": "Ein warmer, trockener, oft böiger Fallwind auf der windabgewandten Seite eines Gebirges, besonders im Alpenraum.",
+        "fakeDefinitions": [
+          "Ein kreisender Aufwind über sonnenbeschienenen Felswänden, den Greifvögel zum Gleiten nutzen.",
+          "Ein feuchter, milder Seewind, der im Frühjahr plötzlich den letzten Küstenschnee schmelzen lässt.",
+          "Eine langgestreckte, linsenförmige Wolke, die stundenlang unbeweglich über einem Berggipfel steht.",
+          "Ein leises, tiefes Rauschen in dichten Nadelwäldern kurz vor einem Wetterumschwung.",
+          "Ein schmaler, sonniger Talabschnitt, in dem wärmeliebende Pflanzen deutlich früher blühen.",
+          "Ein plötzliches Absinken kalter Luftmassen in tiefe Bergkessel nach Sonnenuntergang."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_10",
+        "word": "Eisheilige",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaɪ̯sˌhaɪ̯lɪɡə/",
+        "trueDefinition": "Eine mehrtägige Wetterperiode Mitte Mai, in der nach alter Bauernregel noch einmal empfindlicher Nachtfrost auftreten kann.",
+        "fakeDefinitions": [
+          "Bizarre, säulenförmige Eiszapfen, die im Winter an schattigen Wasserfällen emporwachsen.",
+          "Extrem widerstandsfähige Moospolster, die selbst unter meterdickem Gletschereis überdauern.",
+          "Die ersten drei völlig wolkenlosen, bitterkalten Tage nach dem Jahreswechsel.",
+          "Selten vorkommende, glasklare Eiskristalle in Form kleiner Sterne auf zugefrorenen Seen.",
+          "Zierliche, weiße Frühlingsblumen, die ihre Blüten noch durch die letzte Schneedecke schieben.",
+          "Kleine, von Eis umschlossene Luftblasen in klaren Bergseen während des Frühwinters."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_11",
+        "word": "Moräne",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/moˈʁɛːnə/",
+        "trueDefinition": "Die Gesamtheit des von einem Gletscher mitgeführten und an seinen Rändern oder am Ende als Wall abgelagerten Gesteinsschutts.",
+        "fakeDefinitions": [
+          "Ein dunkler, schlangenartiger Süßwasserfisch, der sich tagsüber unter Uferwurzeln verbirgt.",
+          "Eine flache, sumpfige Mulde in einem Hochmoor, in der sich Regenwasser sammelt.",
+          "Eine rötlich blühende Heidepflanze, die auf nährstoffarmen Sandböden ganze Teppiche bildet.",
+          "Ein steiler, brüchiger Küstenabschnitt aus weichem Mergel und Kreidegestein.",
+          "Ein langsam fließender Nebenarm eines Flusses, der allmählich mit Schilf zuwächst.",
+          "Eine dunkle, eisenhaltige Bodenschicht direkt unter dem Wurzelwerk alter Kiefernwälder."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_12",
+        "word": "Karst",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kaʁst/",
+        "trueDefinition": "Eine durch chemische Lösung von Kalk- oder Gipsgestein geprägte Landschaft mit Höhlen, unterirdischen Flüssen und Trichtern.",
+        "fakeDefinitions": [
+          "Eine karge, vom Wind glatt geschliffene Hochfläche oberhalb der alpinen Baumgrenze.",
+          "Ein steinharter, verkalkter Baumstumpf, der jahrhundertelang in einem Moor konserviert wurde.",
+          "Ein grobkörniges, rötliches Vulkangestein mit vielen kleinen eingeschlossenen Gasblasen.",
+          "Eine tief gefurchte, ausgetrocknete Lehmschicht am Grund eines verschwundenen Sees.",
+          "Ein scharfkantiger Geröllhang aus zerbrochenem Schiefer unterhalb steiler Felswände.",
+          "Eine dünne, knochenharte Kruste aus gefrorenem Boden nach wochenlangem Kahlfrost."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_13",
+        "word": "Doline",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/doˈliːnə/",
+        "trueDefinition": "Eine trichter- oder kesselförmige Senke in einer Kalksteinlandschaft, entstanden durch Auswaschung oder Einsturz unterirdischer Hohlräume.",
+        "fakeDefinitions": [
+          "Ein kleiner, blaugrauer Rabenvogel, der bevorzugt in alten Kirchtürmen und Felsspalten brütet.",
+          "Eine zarte, hellblaue Gebirgsblume, die nur auf feuchten Kalkschutthalden wächst.",
+          "Eine geschwungene, flache Sandbank, die sich an der Innenseite einer Flussbiegung bildet.",
+          "Ein schmaler, gewundener Wasserfall, der über mehrere stufenförmige Felsabsätze fällt.",
+          "Eine dünne, glänzende Kristallschicht aus Kalkspat an den Wänden feuchter Tropfsteinhöhlen.",
+          "Ein ruhiger, kreisrunder Strudel in tiefen, langsam fließenden Waldflüssen."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_14",
+        "word": "Findling",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfɪntlɪŋ/",
+        "trueDefinition": "Ein einzeln in der Landschaft liegender, großer Felsblock, der während der Eiszeit von Gletschern über weite Strecken transportiert wurde.",
+        "fakeDefinitions": [
+          "Ein seltener, einzeln stehender Baum einer fremden Art mitten in einem reinen Nadelwald.",
+          "Ein junger Singvogel, der sein Nest zu früh verlassen hat und am Waldboden nach Futter sucht.",
+          "Ein kleiner, runder Bernstein, der nach schweren Herbststürmen an den Ostseestrand gespült wird.",
+          "Ein plötzlich hervorsprudelnder Quellbach, der nach starkem Regen mitten auf einer Wiese entsteht.",
+          "Ein unscheinbarer, essbarer Waldpilz, der fast vollständig unter einer dicken Laubschicht wächst.",
+          "Ein einzelner Zugvogel, der im Herbst den Anschluss an seinen Schwarm verloren hat."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_15",
+        "word": "Klamm",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/klam/",
+        "trueDefinition": "Eine besonders enge, tief eingeschnittene Felsenschlucht im Gebirge mit steilen, oft überhängenden Wänden und reißendem Wasser.",
+        "fakeDefinitions": [
+          "Eine feuchte, modrige Bodenmulde im tiefen Schatten dichter Fichtenwälder.",
+          "Eine enge, natürliche Baumgabel, in der Greifvögel bevorzugt ihre schweren Horste bauen.",
+          "Eine scharfe, windgeschützte Biegung eines Gebirgsbaches mit besonders kaltem Wasser.",
+          "Eine harte, klamme Lehmschicht unter Wiesen, durch die Regenwasser kaum versickern kann.",
+          "Ein kleiner, felsiger Vorsprung, an dem sich im Winter mächtige Schneewächten bilden.",
+          "Eine dichte, undurchdringliche Hecke aus wildem Schlehdorn am Rand einer Bergweide."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_16",
+        "word": "Tobel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtoːbl̩/",
+        "trueDefinition": "Im Alpenraum und Süddeutschland die Bezeichnung für eine enge, steile, meist bewaldete Schlucht mit einem Wildbach.",
+        "fakeDefinitions": [
+          "Ein kräftiger, polternder Gebirgsbach, der nach Gewittern große Steine mit sich reißt.",
+          "Ein runder, kahler Berggipfel aus verwittertem Sandstein im Voralpenland.",
+          "Ein kleines, gedrungenes Murmeltier, das seinen Bau besonders hoch am Hang anlegt.",
+          "Eine dicke, filzige Moosschicht auf alten, umgestürzten Tannenstämmen.",
+          "Ein plötzlicher, tosender Steinschlag nach dem Auftauen des Schnees im Frühjahr.",
+          "Ein tiefes, kreisrundes Wasserbecken direkt am Fuß eines steilen Wasserfalls."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_17",
+        "word": "Knick",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/knɪk/",
+        "trueDefinition": "Norddeutsche Bezeichnung für einen bewachsenen Erdwall mit dichter Strauchhecke, der Felder gegen Wind und Erosion schützt.",
+        "fakeDefinitions": [
+          "Ein scharfer, rechtwinkliger Richtungswechsel eines Tieflandflusses in einer sandigen Ebene.",
+          "Eine niedrige, vom beständigen Seewind dauerhaft schräg gewachsene Küstenkiefer.",
+          "Ein kurzer, trockener Knacklaut, den bestimmte Laufkäfer zur Abschreckung von Feinden erzeugen.",
+          "Ein plötzlicher, steiler Abfall des Meeresbodens unmittelbar hinter einer flachen Sandbank.",
+          "Ein schmaler, trockener Graben, der im Sommer vollständig mit Schilf überwuchert ist.",
+          "Ein kleines, schnell flatterndes Insekt, das an schwülen Abenden in Schwärmen über Teichen tanzt."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_18",
+        "word": "Geest",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡeːst/",
+        "trueDefinition": "Eine höher gelegene, trockene und sandige Landschaftsform in Norddeutschland, geformt durch eiszeitliche Ablagerungen.",
+        "fakeDefinitions": [
+          "Ein feiner, salziger Sprühnebel, der bei Sturmfluten weit ins Küstenhinterland getragen wird.",
+          "Eine flache, fruchtbare Schwemmlandwiese, die regelmäßig von Flusswasser überflutet wird.",
+          "Ein zähes, graugrünes Dünengras mit tief reichenden Wurzeln an der Nordseeküste.",
+          "Ein plötzlich aufkommender, kalter Windstoß vor einer herannahenden Gewitterfront.",
+          "Eine dunkle, lehmige Schlammschicht, die bei starker Ebbe an Flussmündungen freiliegt.",
+          "Ein altes Wort für die erste, helle Schaumkrone einer sich brechenden Meereswelle."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_19",
+        "word": "Priel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/pʁiːl/",
+        "trueDefinition": "Ein dauerhaft wasserführender, gewundener Graben im Wattenmeer, durch den das Wasser bei Ebbe und Flut ab- und zufließt.",
+        "fakeDefinitions": [
+          "Ein flinker, langbeiniger Strandläufer, der mit dünnem Schnabel im nassen Sand stochert.",
+          "Ein scharfer, spitzer Muschelsplitter, der an steinigen Stränden zwischen Tang liegt.",
+          "Ein schmaler, glitzernder Streifen aus Schaum und Seegras am höchsten Punkt der Flut.",
+          "Ein kleines, rundes Loch im feuchten Wattboden, in dem Wattwürmer leben.",
+          "Ein plötzlicher, kurzer Regenschauer mit grellem Sonnenschein an der Küste.",
+          "Ein schmaler Durchbruch in einer jungen Sanddüne nach einer starken Sturmflut."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_20",
+        "word": "Hallig",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhalɪç/",
+        "trueDefinition": "Eine kleine, nicht oder nur flach eingedeichte Marschinsel im Wattenmeer, die bei schweren Sturmfluten bis auf die Wohnhügel überschwemmt wird.",
+        "fakeDefinitions": [
+          "Ein weiter, offener Schilfgürtel am Ufer großer norddeutscher Binnenseen.",
+          "Ein salzliebendes, fleischiges Küstenkraut, das im Herbst leuchtend purpurrot wird.",
+          "Ein weithin hörbares, hohles Rauschen der Brandung bei nahendem Wetterwechsel.",
+          "Eine flache, bei jeder Flut vollständig verschwindende Sandbank weit vor der Küste.",
+          "Eine niedrige, salzverkrustete Felsspalte an der Steilküste, in der Seevögel brüten.",
+          "Ein klarer, spiegelglatter Streifen Meerwasser im Windschatten einer großen Insel."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_21",
+        "word": "Nehrung",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈneːʁʊŋ/",
+        "trueDefinition": "Eine schmale, langgestreckte Sandlandzunge, die eine flache Meeresbucht fast vollständig vom offenen Meer abtrennt.",
+        "fakeDefinitions": [
+          "Eine besonders nährstoffreiche Schlammschicht im Mündungsbereich großer Tieflandflüsse.",
+          "Ein schmaler, natürlicher Damm aus angeschwemmtem Treibholz an einem Wildfluss.",
+          "Die allmähliche Verlandung eines flachen Waldsees durch hineinwachsende Torfmoose.",
+          "Ein windgeschützter Küstenwald aus gedrungenen Kiefern direkt hinter den Dünen.",
+          "Eine tiefe, strömungsreiche Fahrrinne zwischen zwei benachbarten Nordseeinseln.",
+          "Ein fruchtbarer Wiesenstreifen zwischen einem Flussdeich und dem eigentlichen Wasserlauf."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_22",
+        "word": "Haff",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/haf/",
+        "trueDefinition": "Ein flaches, brackiges Küstengewässer an der Ostsee, das durch eine schmale Landzunge weitgehend vom offenen Meer getrennt ist.",
+        "fakeDefinitions": [
+          "Ein steil abfallender Sandhang an der Steilküste, der regelmäßig ins Meer abrutscht.",
+          "Ein fester, dichter Teppich aus trockenem Seegras, der nach Stürmen am Ufer liegt.",
+          "Ein schwerer, feuchter Seenebel, der im Frühjahr tagelang nicht über die Küste hinauszieht.",
+          "Ein kleines, abgeschnittenes Altwasser in der Flussschleife eines norddeutschen Stroms.",
+          "Ein seichter, steiniger Küstenabschnitt mit besonders kräftigem Wellenschlag.",
+          "Ein schmaler, mit Binsen bewachsener Durchgang zwischen zwei benachbarten Küstenseen."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_23",
+        "word": "Bodden",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɔdn̩/",
+        "trueDefinition": "Eine flache, stark gegliederte Lagunen- und Buchtenlandschaft an der südlichen Ostseeküste, entstanden durch nacheiszeitliche Überflutung.",
+        "fakeDefinitions": [
+          "Ein schwerer, dunkler Lehmboden, der sich nach Regen kaum noch begehen lässt.",
+          "Eine kleine, rundliche Bodenwelle aus eiszeitlichem Kies mitten in einer flachen Wiese.",
+          "Ein breiter, flacher Süßwasserfisch, der sich bevorzugt direkt über dem Seegrund aufhält.",
+          "Ein tiefes, rundes Wasserloch in einem langsam fließenden Flachlandbach.",
+          "Eine dicke, federnde Schicht aus verrottetem Laub und Tannennadeln im Urwald.",
+          "Ein vom Wind glatt geschliffener, flacher Kieselstein an der Ostseeküste."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_24",
+        "word": "Siel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ziːl/",
+        "trueDefinition": "Ein verschließbarer Wasserdurchlass in einem Deich, durch den angesammeltes Binnenwasser bei Ebbe ins Meer abfließen kann.",
+        "fakeDefinitions": [
+          "Ein schmaler, schnell fließender Seitenarm eines Flusses durch ein sumpfiges Delta.",
+          "Eine silbrig schimmernde Wasseroberfläche bei völliger Windstille in der Dämmerung.",
+          "Ein schlanker, silberfarbener Kleinfisch, der in großen Schwärmen nahe der Küste lebt.",
+          "Eine feuchte, salzige Senke hinter dem Deich, in der sich Regenwasser sammelt.",
+          "Ein zähes, tief wurzelndes Schilfgras zur natürlichen Befestigung von Uferböschungen.",
+          "Ein schmaler, kaum sichtbarer Wasserlauf, der unter einer dicken Moosschicht entlangrieselt."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_25",
+        "word": "Ried",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʁiːt/",
+        "trueDefinition": "Ein sumpfiges, oft mit Schilf, Seggen und Röhricht bewachsenes Feuchtgebiet oder Niedermoor.",
+        "fakeDefinitions": [
+          "Ein schmaler, steiniger Gebirgskamm zwischen zwei parallelen Alpentälern.",
+          "Eine rötliche, eisenhaltige Quelle, deren Wasser die umliegenden Steine rostbraun färbt.",
+          "Ein dürrer, sandiger Landstrich mit vereinzelten Wacholderbüschen und Heidekraut.",
+          "Ein langer, gerader Waldstreifen, der durch einen schweren Sturm wie eine Schneise gerissen wurde.",
+          "Eine raue, scharfkantige Grasart, die ausschließlich auf trockenen Kalkhängen gedeiht.",
+          "Ein flaches, mit feinem Kies bedecktes Flussbett, das im Hochsommer vollständig austrocknet."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_26",
+        "word": "Windbruch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvɪntˌbʁʊx/",
+        "trueDefinition": "Durch schweren Sturm in mittlerer Höhe abgeknickte oder zerbrochene Baumstämme in einem Waldgebiet.",
+        "fakeDefinitions": [
+          "Ein plötzlicher, scharfer Richtungswechsel des Windes unmittelbar nach Durchzug einer Kaltfront.",
+          "Ein schmaler Durchlass zwischen zwei Felsen, durch den der Wind mit heulendem Geräusch pfeift.",
+          "Das abrupte Abflauen eines starken Sturms zu völliger Windstille für wenige Minuten.",
+          "Ein flacher, vom Wind aufgeworfener Sandwall am Rand einer offenen Küstendüne.",
+          "Eine tiefe, rissige Verwitterungsspalte an der windzugewandten Seite alter Sandsteinfelsen.",
+          "Ein schmaler Streifen niedergelegten Getreides mitten in einem sonst aufrechten Feld."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_27",
+        "word": "Wiedehopf",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈviːdəˌhɔpf/",
+        "trueDefinition": "Ein auffälliger Zugvogel mit schwarz-weiß gebänderten Flügeln, langem gebogenem Schnabel und einer aufrichtbaren Federhaube.",
+        "fakeDefinitions": [
+          "Ein großer, bunt gefleckter Grashüpfer, der auf warmen Trockenwiesen weite Sprünge macht.",
+          "Eine wild wachsende Hopfenart, die sich an feuchten Weidenbäumen entlang von Bächen emporrankt.",
+          "Ein kleiner, graubrauner Feldhase mit besonders langen, dunkel gespitzten Ohren.",
+          "Ein schwerfälliger, nachtaktiver Waldkäfer mit gekrümmten Fühlern.",
+          "Eine seltene, kugelig wachsende Wiesenblume, deren Blütenköpfe bei Wind lebhaft wippen.",
+          "Ein winziger, brauner Wasserfloh, der ruckartig durch stehende Waldteiche hüpft."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_28",
+        "word": "Kleiber",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈklaɪ̯bɐ/",
+        "trueDefinition": "Ein kleiner, gedrungener Singvogel, der als einziger heimischer Vogel mühelos kopfüber an Baumstämmen entlangklettern kann.",
+        "fakeDefinitions": [
+          "Ein zähes, klebriges Unkraut mit winzigen Häkchen, das beim Vorbeigehen sofort am Fell haftet.",
+          "Ein kleiner, lehmbauender Laufkäfer, der seine Bruthöhlen mit feuchter Erde verschließt.",
+          "Ein harziger, hellgelber Baumpilz, der fest an der Rinde alter Kirschbäume klebt.",
+          "Ein flinker, dunkelbrauner Frosch mit kleinen Haftscheiben an den Zehen für feuchte Felsen.",
+          "Eine wilde Bienenart, die ihre Nester aus feinem Lehm an sonnige Hauswände baut.",
+          "Ein klebriger, süßlicher Pflanzensaft, der im Frühjahr aus verletzten Ahornzweigen tropft."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_29",
+        "word": "Wendehals",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvɛndəˌhals/",
+        "trueDefinition": "Ein scheuer, rindenfarben gemusterter Spechtvogel, der bei Gefahr zischt und seinen Hals wie eine Schlange verdreht.",
+        "fakeDefinitions": [
+          "Eine ungiftige, sehr gelenkige Waldschlange, die beim Jagen plötzlich die Richtung wechseln kann.",
+          "Ein kleiner, langhalsiger Laufkäfer, dessen Kopf auffallend beweglich am Brustschild sitzt.",
+          "Eine hochwachsende Kletterpflanze, deren Stängel sich je nach Sonnenstand mal links, mal rechts winden.",
+          "Eine seltene, besonders wendige Eulenart der offenen Parklandschaften.",
+          "Ein flinker Süßwasserfisch, der in engen Bachwindungen blitzschnell auf der Stelle dreht.",
+          "Ein großer, silbergrauer Kranichvogel mit auffallend geschwungenem Hals im Flug."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_30",
+        "word": "Pirol",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/piˈʁoːl/",
+        "trueDefinition": "Ein leuchtend gelb-schwarzer Singvogel der hohen Baumkronen, dessen flötender Ruf melodisch wie „didelio“ klingt.",
+        "fakeDefinitions": [
+          "Ein feiner, wirbelnder Staubtrichter, der an heißen Sommertagen über trockene Äcker zieht.",
+          "Ein leuchtend grüner, seltener Laufkäfer mit metallisch schimmerndem Rückenpanzer.",
+          "Eine zarte, weiß blühende Waldpflanze mit leicht nach Wintergrün duftenden Blättern.",
+          "Ein schmaler, schnell schwimmender Raubfisch klarer, tiefer Voralpenseen.",
+          "Ein kleiner, nachtaktiver Falter mit leuchtend gelben Augenflecken auf den Hinterflügeln.",
+          "Ein klarer, glitzernder Quarzstein, der in alpinen Bachbetten gefunden wird."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_31",
+        "word": "Neuntöter",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈnɔɪ̯nˌtøːtɐ/",
+        "trueDefinition": "Ein kleiner Singvogel aus der Familie der Würger, der erbeutete Großinsekten und kleine Mäuse als Vorrat auf Dornen aufspießt.",
+        "fakeDefinitions": [
+          "Eine stark giftige, neunblättrige Waldpflanze mit dunklen, glänzenden Beeren.",
+          "Ein großer, schwarz-gelb gestreifter Raubkäfer, der nachts Jagd auf Schnecken macht.",
+          "Eine seltene, besonders stachelige Distelart auf trockenen, steinigen Schafweiden.",
+          "Ein flinker, schlanker Raubfisch mit neun dunklen Querbinden entlang der Flanken.",
+          "Ein bitteres, scharf riechendes Sumpfgewächs, das Weidetiere instinktiv meiden.",
+          "Ein nachtaktiver, schwerer Greifvogel der dichten Mittelgebirgswälder."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_32",
+        "word": "Dompfaff",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdoːmˌpfaf/",
+        "trueDefinition": "Ein rundlicher Singvogel aus der Finkenfamilie mit tiefschwarzer Kopfkappe und beim Männchen leuchtend roter Brust (auch Gimpel genannt).",
+        "fakeDefinitions": [
+          "Ein großer, kugelrunder Bovist-Pilz, der auf feuchten Herbstwiesen wächst und bei Druck staubt.",
+          "Eine hoch aufragende, dunkle Felsnadel mitten in einem steilen Dolomitental.",
+          "Ein großer, pelziger Nachtfalter mit grauer, kapuzenartiger Zeichnung am Rücken.",
+          "Ein dunkler, glänzender Mistkäfer mit hochgewölbtem, runden Panzer.",
+          "Eine stattliche, glockenförmige Wildblume mit dunkelvioletten, hängenden Blüten.",
+          "Ein kräftiger, scheuer Waldkauz, der bevorzugt in hohlen alten Kircheneichen brütet."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_33",
+        "word": "Kiebitz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkiːbɪt͡s/",
+        "trueDefinition": "Ein bodenbrütender Watvogel feuchter Wiesen mit metallisch schillerndem Gefieder, langer Federholle und akrobatischem Balzflug.",
+        "fakeDefinitions": [
+          "Ein kleines, violett kariertes Zwiebelgewächs, das im Frühjahr auf nassen Flusswiesen blüht.",
+          "Ein spitzer, rasch vorbeiziehender Graupelschauer im unbeständigen Aprilwetter.",
+          "Ein neugieriger, kleiner Waldnager, der bei Gefahr schrille Warnpfiffe ausstößt.",
+          "Ein schmaler, schnell fließender Wiesenbach mit vielen kiesigen Untiefen.",
+          "Ein langbeiniger, dunkel gefleckter Wasserläufer auf stillen Moortümpeln.",
+          "Ein kleiner, grauer Raubvogel, der im Rüttelflug über abgeernteten Feldern steht."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_34",
+        "word": "Rohrdommel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁoːɐ̯ˌdɔml̩/",
+        "trueDefinition": "Ein meisterhaft getarnter Reihervogel des Schilfgürtels, dessen tiefer, dumpfer Paarungsruf kilometerweit wie das Blasen über eine Flasche hallt.",
+        "fakeDefinitions": [
+          "Eine dicke, braune Schilfpflanze mit samtigen, kolbenartigen Samenständen am Seeufer.",
+          "Ein großer, brummender Wasserkäfer, der seine Eier an hohle Schilfstängel heftet.",
+          "Ein hohles, gurgelndes Geräusch, wenn starker Wind durch trockene Röhrichtfelder streicht.",
+          "Ein kleiner, braun gestreifter Frosch, der sich geschickt an senkrechten Schilfhalmen festklammert.",
+          "Ein rundes, kugeliges Vogelnest aus verflochtenen Schilfblättern direkt über dem Wasser.",
+          "Ein dunkler, bodennah lebender Raubfisch in dicht bewachsenen Altarmen von Flüssen."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_35",
+        "word": "Brachvogel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbʁaːxˌfoːɡl̩/",
+        "trueDefinition": "Ein großer, braun gemusterter Watvogel offener Feuchtwiesen und Moore mit auffallend langem, sichelförmig nach unten gebogenem Schnabel.",
+        "fakeDefinitions": [
+          "Ein kleiner, sandfarbener Singvogel, der ausschließlich auf ungepflügten Stoppelfeldern nistet.",
+          "Ein großer, schwerfälliger Nachtfalter mit brüchig wirkenden, rindenfarbenen Flügeln.",
+          "Ein seltener, früh ziehender Greifvogel, der im Spätsommer über kahle Ackerflächen streift.",
+          "Ein kräftiger, kurzschwänziger Feldvogel, der bei Gefahr mit lautem Flügelschlag auffliegt.",
+          "Ein schmaler, wendiger Schwalbenvogel, der seine Nester in steilen Lehmbrüchen gräbt.",
+          "Ein unscheinbarer, grau gefiederter Bodenbrüter der trockenen Sandheiden."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_36",
+        "word": "Bilch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/bɪlç/",
+        "trueDefinition": "Ein nachtaktives, klettergewandtes kleines Nagetier mit buschigem Schwanz, berühmt für seinen außergewöhnlich langen Winterschlaf.",
+        "fakeDefinitions": [
+          "Ein kleiner, grauer Süßwasserfisch mit bartelartigem Maul aus kühlen Mittelgebirgsbächen.",
+          "Ein weißlicher, bitter schmeckender Milchsaft in den Stängeln bestimmter Wiesenkräuter.",
+          "Ein schwammiger, blassgelber Baumpilz an morschen Buchenstämmen im Spätherbst.",
+          "Ein scheuer, langsamer Molch mit gedrungenem Körper aus dunklen Waldtümpeln.",
+          "Eine flache, sumpfige Waldwiese, auf der im Frühjahr dichter Nebel stehen bleibt.",
+          "Ein kleiner, runder Kieselstein mit eingewachsenem weißem Quarzring."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_37",
+        "word": "Hermelin",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/hɛʁməˈliːn/",
+        "trueDefinition": "Ein flinkes, sehr schlankes Raubtier aus der Marderfamilie, dessen Fell im Winter bis auf die tiefschwarze Schwanzspitze schneeweiß wird.",
+        "fakeDefinitions": [
+          "Ein zierlicher, weiß gefiederter Gebirgsvogel, der im Winter in tiefere Täler zieht.",
+          "Ein weißer, stark duftender Nachtfalter mit feinen schwarzen Punkten am Flügelrand.",
+          "Eine seltene, schneeweiß blühende Orchidee der feuchten Kalkwiesen.",
+          "Ein kleiner, silbrig glänzender Bergbachfisch mit dunklem Fleck an der Schwanzflosse.",
+          "Ein pelziger, grauweißer Flechtenbart, der lang von alten Hochgebirgsfichten herabhängt.",
+          "Eine schlanke, hellgraue Waldmaus mit außergewöhnlich langem, weißem Schwanz."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_38",
+        "word": "Wisent",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈviːzɛnt/",
+        "trueDefinition": "Das größte noch lebende europäische Landsäugetier — ein mächtiges, zottiges Wildrind der lichten Wälder.",
+        "fakeDefinitions": [
+          "Ein weiter, unberührter Wiesengrund mitten in einem dichten, alten Eichenwald.",
+          "Ein kräftiger, kühler Westwind, der im Spätsommer über offene Hochflächen streicht.",
+          "Ein großer, tiefbrauner Hirschkäfer mit besonders ausladendem, geweihartigem Kiefer.",
+          "Eine seltene, hochwachsende Wiesenlilie mit dunklen, nach unten gebogenen Blüten.",
+          "Ein alter, hochbeiniger Wildschaf-Bock mit weit geschwungenen Hörnern aus den Mittelgebirgen.",
+          "Ein schwerer, bodennah jagender Greifvogel großer, unzerschnittener Moorlandschaften."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_39",
+        "word": "Auerhahn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaʊ̯ɐˌhaːn/",
+        "trueDefinition": "Ein großer, sehr scheuer Hühnervogel der Nadelwälder, der während der Frühjahrsbalz mit aufgefächertem Schwanz eigenartige Knack- und Schleiflaute von sich gibt.",
+        "fakeDefinitions": [
+          "Ein farbenprächtiger, langschnäbeliger Wasservogel der überschwemmten Flussauen.",
+          "Eine rot blühende, wilde Lilienart, die auf feuchten Auwiesen im Frühsommer wächst.",
+          "Ein großer, dunkel gefiederter Greifvogel mit auffallend aufgerichtetem Kopfschopf.",
+          "Ein seltener, großer Laufkäfer mit kupferfarben glänzendem Panzer in alten Buchenwäldern.",
+          "Ein schwerfälliger, kammtragender Molch, der im Frühjahr in flachen Auengräben laicht.",
+          "Ein kräftiger, kurzflügeliger Singvogel, der frühmorgens im Schilf lautstark ruft."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_40",
+        "word": "Birkhuhn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɪʁkˌhuːn/",
+        "trueDefinition": "Ein mittelgroßer Raufußhuhn-Vogel der Moore und Heiden, dessen blauschwarze Männchen leierförmig gebogene Schwanzfedern tragen.",
+        "fakeDefinitions": [
+          "Ein kleiner, weiß-schwarz gesprenkelter Specht, der fast ausschließlich in Birkenwäldern brütet.",
+          "Ein großer, weißlicher Baumpilz mit rundem Hut, der nur an abgestorbenen Birken wächst.",
+          "Ein rundlicher, bodenlebender Singvogel mit hellem Bauch und leisem, gackerndem Warnruf.",
+          "Ein zierlicher, früh fliegender Schmetterling mit weiß-brauner Rindenzeichnung.",
+          "Ein scheuer, langbeiniger Sumpfvogel, der zwischen niedrigen Moorbirken nach Insekten sucht.",
+          "Ein kleiner, gedrungener Waldnager, der im Winter vor allem zarte Birkenknospen frisst."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_41",
+        "word": "Giersch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡɪʁʃ/",
+        "trueDefinition": "Ein rasch wucherndes Wildkraut mit dreiteiligen Blättern und weißen Doldenblüten, bei Gärtnern gefürchtet und in der Küche als würziges Wildgemüse geschätzt.",
+        "fakeDefinitions": [
+          "Ein kleines, gierig schnappendes Raubinsekt, das an sonnigen Bachufern auf Mücken lauert.",
+          "Ein scharfer, sandiger Bodenabrieb, der nach Starkregen aus steilen Weinbergen geschwemmt wird.",
+          "Ein spitzer, trockener Grashalm mit winzigen Widerhaken am Rand schattiger Waldwege.",
+          "Ein dunkler, schleimiger Belag aus Algen auf sonnenbeschienenen Bachsteinen.",
+          "Ein schriller, klagender Lockruf junger Greifvögel kurz nach dem Verlassen des Horstes.",
+          "Ein kleines, silbrig glänzendes Schwarmfischchen in langsam fließenden Wiesengräben."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_42",
+        "word": "Gundermann",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʊndɐman/",
+        "trueDefinition": "Ein kriechendes, aromatisch duftendes Kraut aus der Familie der Lippenblütler mit kleinen blauvioletten Blüten und rundlich-herzförmigen Blättern.",
+        "fakeDefinitions": [
+          "Ein alter, besonders knorriger Wacholderbusch auf kargen Heidelandschaften.",
+          "Ein seltener, braun-schwarz gefleckter Waldfalter, der nur an schattigen Bachufern fliegt.",
+          "Ein stämmiger, essbarer Röhrenpilz mit dunkelbraunem Hut in alten Eichenwäldern.",
+          "Ein großer, metallisch grün schimmernder Laufkäfer unter morschen Baumstümpfen.",
+          "Ein kleiner, grauer Höhlenbrüter, der sein Nest in alten Steinmauern auspolstert.",
+          "Ein runder, stark zerklüfteter Kalkfelsen mitten auf einer trockenen Wacholderheide."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_43",
+        "word": "Beifuß",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbaɪ̯fuːs/",
+        "trueDefinition": "Eine hochwachsende, silbrig schimmernde Gewürz- und Heilpflanze mit herb-bitterem Aroma, traditionell zum Würzen fetter Braten genutzt.",
+        "fakeDefinitions": [
+          "Ein kleiner, seitlicher Wurzelausläufer, mit dem flach wurzelnde Bäume an steilen Hängen Halt finden.",
+          "Ein zierliches, weiß blühendes Moospolster unmittelbar am Stammfuß alter Buchen.",
+          "Ein kleiner, sechszehiger Laufkäfer, der besonders flink über losen Dünensand rennt.",
+          "Ein schmaler, bewachsener Landstreifen direkt am unteren Rand einer steilen Flussböschung.",
+          "Ein seltener, kurzbeiniger Waldvogel, der fast geräuschlos über trockenes Herbstlaub huscht.",
+          "Eine flache, bodennahe Wolkenschicht, die sich eng an den Fuß hoher Bergketten schmiegt."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_44",
+        "word": "Schafgarbe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃaːfˌɡaʁbə/",
+        "trueDefinition": "Eine ausdauernde Wiesenpflanze mit fein gefiederten, weichen Blättern und flachen, weißen bis zart rosafarbenen Blütendolden.",
+        "fakeDefinitions": [
+          "Ein dichtes Büschel weißer, wolliger Samenhaare, das im Spätsommer über Moorwiesen weht.",
+          "Eine hochwachsende, borstige Grasart, die auf mageren Bergweiden in dichten Horsten steht.",
+          "Ein kleines, weiß behaartes Gebirgsmoos, das wie ein feines Vlies über Felsblöcke wächst.",
+          "Eine alte, stark verzweigte Wildrose mit blassrosa Blüten an steinigen Weidezäunen.",
+          "Ein flacher, grauer Flechtenring auf alten, sonnengegerbten Holzpfosten.",
+          "Eine zarte, frühsommerliche Kleeart mit besonders langen, seidig behaarten Blütenköpfen."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_45",
+        "word": "Huflattich",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhuːfˌlatɪç/",
+        "trueDefinition": "Eine sehr früh im Jahr blühende Heilpflanze, deren leuchtend gelbe Blüten noch vor den großen, hufförmigen Blättern erscheinen.",
+        "fakeDefinitions": [
+          "Ein breiter, zäher Baumpilz mit harter, grau gebänderter Oberseite an alten Birkenstämmen.",
+          "Eine flache, lehmige Pfütze auf Waldwegen, in der sich im Frühjahr Amphibien sammeln.",
+          "Ein großes, fleischiges Ufergewächs mit tief eingeschnittenen, glänzend dunklen Blättern.",
+          "Ein graubrauner, flacher Käfer, der sich bevorzugt in trockenem Pferdemist auf Weiden aufhält.",
+          "Eine raue, stark gerippte Baumrinde am unteren Stammabschnitt alter Feldulmen.",
+          "Ein winterhartes, blaugrünes Sumpfgras mit breiten, scharfkantigen Blättern."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_46",
+        "word": "Augentrost",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaʊ̯ɡn̩ˌtʁoːst/",
+        "trueDefinition": "Ein zierliches, halbparasitisches Wiesenblümchen mit weiß-violett gezeichneten, gelb gefleckten Blüten, früher als Heilmittel bei Augenreizungen genutzt.",
+        "fakeDefinitions": [
+          "Ein kleiner, samtbrauner Tagfalter mit auffallend leuchtenden, blau umrandeten Augenflecken.",
+          "Eine klare, kühle Waldquelle mit besonders mineralarmem Wasser aus tiefem Sandstein.",
+          "Ein zarter, himmelblauer Waldvogel, der im Frühjahr in lichten Buchenwäldern singt.",
+          "Ein sanfter, grüner Schimmer auf der Wasseroberfläche stiller Waldseen bei Sonnenaufgang.",
+          "Eine seltene, kugelrunde Waldfrucht mit heller, kreisförmiger Zeichnung an der Spitze.",
+          "Ein kleiner, goldgelb glänzender Käfer, der bei Sonnenlicht auf Blütenblättern ruht."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_47",
+        "word": "Ehrenpreis",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈeːʁənˌpʁaɪ̯s/",
+        "trueDefinition": "Eine zarte Wiesen- und Waldpflanze mit leuchtend himmelblauen, vierzipfeligen Blüten, die bei Berührung leicht abfallen.",
+        "fakeDefinitions": [
+          "Eine seltene, hoch aufragende Alpenorchidee mit goldgelber, kronenförmiger Blüte.",
+          "Ein stattlicher, langschwänziger Schmetterling, der nur an sonnigen Felsabhängen vorkommt.",
+          "Ein besonders großer, gleichmäßig gewachsener Steinpilz aus unberührten Nadelwäldern.",
+          "Ein leuchtend roter, kugelrunder Waldbeerenstrauch an lichten Gebirgswegen.",
+          "Ein klangvoller, vielstrophiger Morgengesang der Singdrossel zu Beginn des Frühlings.",
+          "Ein alter, freistehender Eichenbaum, der alle umliegenden Bäume deutlich überragt."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_48",
+        "word": "Bilsenkraut",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɪlzn̩ˌkʁaʊ̯t/",
+        "trueDefinition": "Ein stark giftiges, klebrig behaartes Nachtschattengewächs mit schmutzig-gelben, fein violett geäderten Blüten und unangenehmem Geruch.",
+        "fakeDefinitions": [
+          "Ein mild würziges, petersilienähnliches Küchenkraut, das früher in Bauerngärten angebaut wurde.",
+          "Ein zartes, weiß blühendes Sumpfkraut mit schmalen, grasartigen Blättern an Teichufern.",
+          "Eine silbrig behaarte Dünenpflanze, deren Samen sich bei Trockenheit knackend öffnen.",
+          "Ein niedriges, aromatisch nach Kampfer riechendes Gebirgskraut auf sonnigen Kalkfelsen.",
+          "Ein schnell wachsendes Kletterkraut mit herzförmigen Blättern an alten Steinmauern.",
+          "Ein rötlich überlaufenes Herbstkraut auf abgeernteten Getreidefeldern."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_49",
+        "word": "Stechapfel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃtɛçˌʔapfl̩/",
+        "trueDefinition": "Eine stark giftige Pflanze aus der Familie der Nachtschattengewächse mit großen weißen Trompetenblüten und stacheligen, eiförmigen Kapselfrüchten.",
+        "fakeDefinitions": [
+          "Eine wilde, besonders saure Holzapfelsorte an dornigen Sträuchern alter Waldränder.",
+          "Ein runder, von winzigen Stacheln bedeckter Gallapfel an den Blättern alter Stieleichen.",
+          "Ein seltener, kugeliger Kaktusverwandter, der an sehr trockenen, steinigen Südhängen wächst.",
+          "Eine stachelige, grüne Kapsel der Rosskastanie, bevor sie im Herbst zu Boden fällt.",
+          "Ein kleiner, igelförmiger Meeresbewohner mit purpurfarbenen Stacheln an felsigen Küsten.",
+          "Eine derbe, stachelige Distelart mit apfelgroßen, violetten Blütenköpfen."
+        ],
+        "deckId": "pack_de_nature"
+      },
+      {
+        "id": "de_nat_50",
+        "word": "Herbstzeitlose",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhɛʁpstˌt͡saɪ̯tloːzə/",
+        "trueDefinition": "Eine hochgiftige Wiesenpflanze, deren krokusähnliche, blasslila Blüten erst im Herbst ganz ohne Blätter erscheinen, während die Blätter erst im nächsten Frühjahr austreiben.",
+        "fakeDefinitions": [
+          "Ein seltener, spät fliegender Tagfalter, der noch an den letzten milden Novembertagen aktiv ist.",
+          "Eine immergrüne, lederblättrige Waldpflanze, die ihr Laub auch im strengsten Winter nicht verliert.",
+          "Eine lange, ruhige Schönwetterperiode zwischen Ende Oktober und dem ersten Schneefall.",
+          "Eine zarte, weiß blühende Moorblume, die zweimal im Jahr — im Frühling und im Herbst — blüht.",
+          "Ein später, essbarer Wiesenpilz mit violettem Stiel, der erst nach den ersten kühlen Nächten erscheint.",
+          "Eine ungewöhnlich spät reifende Wildbirne, die oft bis in den Dezember hinein am Baum hängt."
+        ],
+        "deckId": "pack_de_nature"
+      }
+    ]
+  }
+}

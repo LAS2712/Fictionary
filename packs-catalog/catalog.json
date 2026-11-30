@@ -1,0 +1,492 @@
+{
+  "catalogVersion": 2,
+  "updatedAt": "2026-11-23",
+  "packs": [
+    {
+      "id": "pack_en_nature",
+      "name": "Weird Nature & Wild Skies",
+      "description": "Strange weather phenomena, odd animal traits, geology, and botanical mysteries.",
+      "emoji": "🌿",
+      "accentColorIndex": 2,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_nature.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_en_vintage",
+      "name": "Victorian & Vintage Parlors",
+      "description": "Delightfully eccentric old-fashioned words from dusty parlors, coaches, and antique dictionaries.",
+      "emoji": "🎩",
+      "accentColorIndex": 6,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_vintage.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_en_science",
+      "name": "Bizarre Science & Medicine",
+      "description": "Real scientific, anatomical, astronomical, and physics terms for weird sensations and quirks.",
+      "emoji": "🔬",
+      "accentColorIndex": 4,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_science.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_en_food",
+      "name": "Forgotten Feasts & Kitchen Lore",
+      "description": "Antique beverages, historic dishes, strange ingredients, and peculiar culinary techniques.",
+      "emoji": "🍳",
+      "accentColorIndex": 3,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_food.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_en_arts",
+      "name": "Arts, Rare Books & Castles",
+      "description": "Secret terms from medieval libraries, painters' studios, typography, and castle architecture.",
+      "emoji": "🏛️",
+      "accentColorIndex": 5,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_arts.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_en_global",
+      "name": "Worldly Loanwords & Travel",
+      "description": "Untranslatable feelings, cultural rituals, and unexpected loanwords borrowed from around the globe.",
+      "emoji": "🌍",
+      "accentColorIndex": 6,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_global.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_en_mythology",
+      "name": "Myths, Monsters & Folklore",
+      "description": "Strange legendary creatures, ancient talismans, folk beliefs, and arcane lore from every continent.",
+      "emoji": "🐉",
+      "accentColorIndex": 0,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_mythology.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_en_nautical",
+      "name": "Pirate & Nautical Lore",
+      "description": "Salty sea-captain jargon, obscure ship parts, rigging terms, and high-seas superstitions.",
+      "emoji": "⚓",
+      "accentColorIndex": 4,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_nautical.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_en_language",
+      "name": "Rhetoric, Music & Law",
+      "description": "Clever linguistic devices, obscure musical terms, legal oddities, and scholarly jargon.",
+      "emoji": "🎻",
+      "accentColorIndex": 7,
+      "languageCode": "en",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_en_language.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "English",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_archaic",
+      "name": "מסע בזמן: מילים נשכחות",
+      "description": "חבילת הרחבה עם מילים נדירות מתקופת המקרא, המשנה והתלמוד.",
+      "emoji": "🏺",
+      "accentColorIndex": 2,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_archaic.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_nature",
+      "name": "טבע, בעלי חיים וצומח",
+      "description": "שמות עבריים מפתיעים לציפורים, חרקים, צמחים, תופעות מזג אוויר ונוף.",
+      "emoji": "🌿",
+      "accentColorIndex": 2,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_nature.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_food",
+      "name": "מטבח, מאכלים וכלים",
+      "description": "מילים עבריות נדירות למאכלים עתיקים, תבלינים, כלי בישול ומשקאות.",
+      "emoji": "🍳",
+      "accentColorIndex": 3,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_food.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_crafts",
+      "name": "בעלי מלאכה ובניין",
+      "description": "כלים מסורתיים, מונחי אדריכלות, נגרות, אריגה ובנייה בעברית צחה.",
+      "emoji": "🔨",
+      "accentColorIndex": 6,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_crafts.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_literature",
+      "name": "ספרות, שירה ומליצה",
+      "description": "מונחי כתיבה, רטוריקה, דקדוק, עיתונות וביטויים ספרותיים נדירים.",
+      "emoji": "✒️",
+      "accentColorIndex": 1,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_literature.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_clothing",
+      "name": "לבוש, תכשיטים ובית",
+      "description": "בגדים עתיקים, אריגים, תכשיטים ופריטי בית מפתיעים בשפה העברית.",
+      "emoji": "👘",
+      "accentColorIndex": 5,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_clothing.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_science",
+      "name": "מדע, גוף ורפואה",
+      "description": "איברים נסתרים, תופעות פיזיקליות, אסטרונומיה ומונחי רפואה בעברית.",
+      "emoji": "🔬",
+      "accentColorIndex": 4,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_science.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_idioms",
+      "name": "מילים מן הביטויים",
+      "description": "המילים המוזרות והמסתוריות שמסתתרות בתוך פתגמים וביטויים עבריים מוכרים!",
+      "emoji": "💬",
+      "accentColorIndex": 1,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_idioms.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_he_law_music",
+      "name": "משפט, נגינה ומסעות",
+      "description": "מונחי משפט עתיק ומודרני, כלי נגינה, ספנות, ימאות ומסעות בעברית.",
+      "emoji": "⚖️",
+      "accentColorIndex": 7,
+      "languageCode": "he",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_he_law_music.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "עברית",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_dialekte",
+      "name": "Dialekte & Mundart-Schätze",
+      "description": "Herrliche regionale Raritäten aus Bayern, Österreich, der Schweiz und dem Norden.",
+      "emoji": "🥨",
+      "accentColorIndex": 3,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_dialekte.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_nature",
+      "name": "Wilde Natur, Wetter & Tiere",
+      "description": "Seltene deutsche Wörter für Wetterphänomene, Pflanzen, Tiere und Landschaften.",
+      "emoji": "🌿",
+      "accentColorIndex": 2,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_nature.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_vintage",
+      "name": "Veraltete Perlen & Salonwörter",
+      "description": "Vergessene, charmante Wörter aus dem 18. und 19. Jahrhundert, die ein Comeback verdienen.",
+      "emoji": "🎩",
+      "accentColorIndex": 6,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_vintage.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_food",
+      "name": "Küche, Tafel & Wirtshaus",
+      "description": "Vergessene Gerichte, alte Küchengeräte, Zutaten und urige Wirtshausbegriffe.",
+      "emoji": "🍳",
+      "accentColorIndex": 3,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_food.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_crafts",
+      "name": "Zunft, Handwerk & Baukunst",
+      "description": "Alte Berufe, seltsame Werkzeuge, Zunftbräuche und geheimnisvolle Bauteile.",
+      "emoji": "🔨",
+      "accentColorIndex": 0,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_crafts.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_science",
+      "name": "Wissenschaft, Körper & Medizin",
+      "description": "Verblüffende Fachbegriffe aus Anatomie, Physik, Astronomie und Heilkunde.",
+      "emoji": "🔬",
+      "accentColorIndex": 4,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_science.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_nautical",
+      "name": "Seefahrt, Recht & Abenteuer",
+      "description": "Seemannsgarn, Schiffsteile, alte Rechtsbegriffe und abenteuerliche Fachsprache.",
+      "emoji": "⚓",
+      "accentColorIndex": 5,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_nautical.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_compounds",
+      "name": "Wortmonster & Sprachwitz",
+      "description": "Geniale deutsche Zusammensetzungen, skurrile Gefühlsbegriffe und ironische Wortschöpfungen.",
+      "emoji": "🧩",
+      "accentColorIndex": 1,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_compounds.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    },
+    {
+      "id": "pack_de_arts",
+      "name": "Kunst, Musik & Theater",
+      "description": "Geheimnisvolle Begriffe aus Oper, Bühne, Malerei, Buchdruck und Musikgeschichte.",
+      "emoji": "🎻",
+      "accentColorIndex": 7,
+      "languageCode": "de",
+      "version": 1,
+      "wordCount": 50,
+      "downloadUrl": "asset://packs/pack_de_arts.fictpack.json",
+      "priceModel": {
+        "type": "free"
+      },
+      "tags": [
+        "Deutsch",
+        "50 words"
+      ]
+    }
+  ]
+}

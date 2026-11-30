@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_nature",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_nature",
+    "name": "Weird Nature & Wild Skies",
+    "description": "Strange weather phenomena, odd animal traits, geology, and botanical mysteries.",
+    "emoji": "🌿",
+    "accentColorIndex": 2,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_nat_01",
+        "word": "Apricity",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˈprɪs.ɪ.ti/",
+        "trueDefinition": "The pleasant warmth of the sun felt on a cold winter day.",
+        "fakeDefinitions": [
+          "The pale golden bloom that coats the skin of wild mountain apricots before frost.",
+          "A brief midday stillness when migrating seabirds rest together on calm ocean swells.",
+          "The tendency of alpine mosses to sprout exclusively on the south-facing side of granite boulders.",
+          "A sharp drop in barometric pressure that precedes an early spring hailstorm.",
+          "The faint sweet scent emitted by birch sap when bark cracks during a thaw.",
+          "A seasonal change in coat thickness observed among high-altitude marmots."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_02",
+        "word": "Psithurism",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsɪθ.jʊə.rɪz.əm/",
+        "trueDefinition": "The soft rustling or whispering sound of wind blowing through trees and leaves.",
+        "fakeDefinitions": [
+          "The slow spiral twisting of desert juniper trunks caused by relentless canyon winds.",
+          "A symbiotic behavior in which small reef fish pluck parasites from sea turtle shells.",
+          "The faint crackling sound produced by glacial ice shifting beneath heavy winter snow.",
+          "A rare mineral veining pattern found inside volcanic obsidian deposits.",
+          "The nocturnal buzzing chorus created by male cicadas vibrating hollow tree bark.",
+          "The delicate silvery haze that hovers over salt marshes immediately before dawn."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_03",
+        "word": "Virga",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈvɜːr.ɡə/",
+        "trueDefinition": "Wispy streaks of rain or snow falling from a cloud that evaporate completely before reaching the ground.",
+        "fakeDefinitions": [
+          "A slender, whip-like root shoot sent upward by swamp cypress trees to anchor muddy banks.",
+          "The narrow band of bright green algae that marks the high-tide line along rocky cliffs.",
+          "A sudden gust of dry mountain air that flattens tall prairie grass in long parallel lanes.",
+          "The curved barbed spine along the dorsal fin of certain deep-sea scorpionfish.",
+          "A pale vertical halo sometimes seen flanking the moon during bitter subzero nights.",
+          "The fine, threadlike volcanic glass spun naturally from erupting basalt lava fountains."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_04",
+        "word": "Sastrugi",
+        "partOfSpeech": "noun",
+        "pronunciation": "/sæˈstruː.ɡi/",
+        "trueDefinition": "Sharp, irregular, wave-like ridges and grooves sculpted in wind-packed snow across polar or alpine plains.",
+        "fakeDefinitions": [
+          "Tiny translucent crustaceans that thrive inside brine pockets beneath Antarctic sea ice.",
+          "The knotted woody burls that grow along the lower trunks of ancient subarctic larches.",
+          "A migratory flock of sandpipers that feeds exclusively along glacial river deltas.",
+          "Interlocking hexagonal slabs of basalt exposed along wave-battered northern coastlines.",
+          "The hollow mud chimneys constructed by burrowing crayfish across flooded river meadows.",
+          "A bitter steppe wind that carries fine limestone dust southward each autumn."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_05",
+        "word": "Ecdysis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɛk.dɪ.sɪs/",
+        "trueDefinition": "The periodic shedding or molting of an outer cuticle or skin by arthropods, snakes, and other reptiles.",
+        "fakeDefinitions": [
+          "The abrupt reversal of a coastal river current triggered by an incoming spring tidal bore.",
+          "A botanical mechanism by which ripe seed pods burst open violently in hot sunlight.",
+          "The rhythmic upward swelling of warm nutrient-rich water from the deep ocean floor.",
+          "A defensive posture in which owls flatten their feathers to mimic broken tree branches.",
+          "The gradual splitting of layered sandstone cliffs caused by repeated freezing and thawing.",
+          "The brief dormant rest taken by queen bumblebees immediately after emerging from winter nests."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_06",
+        "word": "Nictitate",
+        "partOfSpeech": "verb",
+        "pronunciation": "/ˈnɪk.tɪ.teɪt/",
+        "trueDefinition": "To wink or blink rapidly, especially using the translucent third eyelid found in birds, reptiles, and some mammals.",
+        "fakeDefinitions": [
+          "To deposit clusters of sticky eggs along the underside of submerged river reeds.",
+          "To unfurl tightly coiled fern fronds in response to rising morning humidity.",
+          "To emit short, high-pitched clicks used to locate beetles beneath loose tree bark.",
+          "To crystallize into delicate feathery needles along the edges of freezing puddles.",
+          "To shed outer bark plates in thin papery strips during a prolonged summer drought.",
+          "To hover motionless against a coastal updraft while scanning tide pools for prey."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_07",
+        "word": "Zygodactyl",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌzaɪ.ɡəˈdæk.tɪl/",
+        "trueDefinition": "Having toes arranged in pairs with two pointing forward and two pointing backward, as seen in parrots, cuckoos, and woodpeckers.",
+        "fakeDefinitions": [
+          "Bearing paired seed leaves that stay tightly clasped together until the first rainfall.",
+          "Having symmetrical dark eye-spots printed along the hind edges of moth wings.",
+          "Characterized by twin volcanic cones that share a single subterranean magma chamber.",
+          "Possessing double-jointed hind legs adapted for launching across open desert sand.",
+          "Forming twin parallel cloud streets aligned cleanly with upper-level jet streams.",
+          "Having forked, feathery antennae sensitive to faint humidity changes in rainforest air."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_08",
+        "word": "Geosmin",
+        "partOfSpeech": "noun",
+        "pronunciation": "/dʒiˈɒz.mɪn/",
+        "trueDefinition": "An organic chemical compound produced by soil microbes that gives fresh earth, beets, and rain-soaked ground their distinctive scent.",
+        "fakeDefinitions": [
+          "A pale, chalky mineral crust left behind when seasonal desert playas evaporate.",
+          "A nocturnal burrowing beetle that navigates by sensing faint shifts in Earth's magnetic field.",
+          "The glossy greenish silt carried downstream by rapidly melting alpine glaciers.",
+          "A tiny spore-bearing moss that colonizes freshly cooled volcanic basalt flows.",
+          "A heat-trapping air layer that settles inside deep limestone sinkholes overnight.",
+          "The sticky amber resin exuded by damaged cedar roots to seal out soil fungi."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_09",
+        "word": "Alpenglow",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈæl.pən.ɡloʊ/",
+        "trueDefinition": "A rosy, reddish, or golden light illuminating high mountain peaks just before sunrise or shortly after sunset.",
+        "fakeDefinitions": [
+          "A faint bioluminescent sheen emitted by snow-dwelling lichens during polar twilight.",
+          "The shimmering mirage that makes distant glacier ridges appear suspended above the horizon.",
+          "A dense carpet of scarlet alpine wildflowers that blooms for only ten days each July.",
+          "The pale phosphorescent sparkle seen in glacial meltwater rich in powdered quartz.",
+          "A warm Chinook breeze that melts mountain snowpack rapidly under a cloudless night sky.",
+          "The iridescent sheen on the throat feathers of high-altitude hummingbirds."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_10",
+        "word": "Estivation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɛs.tɪˈveɪ.ʃən/",
+        "trueDefinition": "A state of prolonged dormancy or sluggish torpor entered by certain animals to survive intense summer heat and drought.",
+        "fakeDefinitions": [
+          "The seasonal upward migration of mountain goats toward snow-free summit pastures.",
+          "The natural arching of tree branches over a forest stream to form a shaded canopy tunnel.",
+          "A breeding ritual in which male bowerbirds decorate twigs with bleached snail shells.",
+          "The gradual rounding of sharp river cobbles tumbled downstream during spring floods.",
+          "The sudden mass blooming of desert cacti triggered by a single heavy monsoon storm.",
+          "The slow accumulation of windblown silt along the sheltered leeward side of coastal dunes."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_11",
+        "word": "Urtication",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɜːr.tɪˈkeɪ.ʃən/",
+        "trueDefinition": "A stinging, itching, or burning skin reaction caused by contact with nettles or specialized barbed hairs on caterpillars and tarantulas.",
+        "fakeDefinitions": [
+          "The spiral coiling of climbing bean tendrils around neighboring sapling trunks.",
+          "A swirling vortex of dry autumn leaves lifted abruptly inside a forest clearing.",
+          "The corrosive pitting of coastal limestone cliffs by acidic sea spray.",
+          "A mating call made by male tree frogs inflating dual vocal sacs beside ponds.",
+          "The branching web of frost crystals that spreads rapidly across still pond water.",
+          "A periodic shedding of velvet skin from the newly grown antlers of woodland deer."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_12",
+        "word": "Crepuscular",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/krɪˈpʌs.kjʊ.lər/",
+        "trueDefinition": "Active primarily during the dim twilight hours of dawn and dusk.",
+        "fakeDefinitions": [
+          "Covered in fine crinkled scales that trap morning dew along a desert lizard's back.",
+          "Growing exclusively within narrow crevices between vertically fractured granite slabs.",
+          "Forming rippled, overlapping layers of compressed ash around a volcanic crater.",
+          "Capable of curling into a tight armored sphere when startled by predators.",
+          "Producing fragile, papery seed husks that rattle softly in dry autumn breezes.",
+          "Inhabiting the murky brackish zone where freshwater rivers meet ocean tides."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_13",
+        "word": "Petrichor",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɛt.rɪ.kɔːr/",
+        "trueDefinition": "The pleasant, earthy scent produced when rain falls on dry soil and stone after a warm, dry period.",
+        "fakeDefinitions": [
+          "A glassy mineral film that glazes desert boulders after centuries of wind polishing.",
+          "The hollow resonance heard when footsteps cross thin limestone above a cavern.",
+          "A pale fossilized resin washed ashore along Baltic beaches after winter gales.",
+          "The salty orange crust that rings geothermal springs in volcanic highlands.",
+          "A tiny rock-clinging fern whose roots secrete mild acids to dissolve slate.",
+          "The swirling iridescent slick of natural plant oils seen on calm woodland ponds."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_14",
+        "word": "Murmuration",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌmɜːr.məˈreɪ.ʃən/",
+        "trueDefinition": "The fluid, synchronized aerial swooping and wheeling of a vast flock of starlings across the evening sky.",
+        "fakeDefinitions": [
+          "The low, rolling rumble of submerged river boulders colliding during a flash flood.",
+          "A continuous soft clicking sound produced by snapping shrimp across a coral reef.",
+          "The trembling ripple pattern stirred across a mountain tarn by descending evening breezes.",
+          "A collective winter huddling behavior used by honeybees to warm the center of their hive.",
+          "The gentle burbling of trapped methane bubbles rising through a thawing northern peat bog.",
+          "A faint drumming sound emitted by spawning catfish along muddy riverbed banks."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_15",
+        "word": "Brinicle",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbrɪn.ɪ.kəl/",
+        "trueDefinition": "A hollow stalactite of sea ice formed underwater when dense, supercooled salty brine sinks downward from freezing pack ice.",
+        "fakeDefinitions": [
+          "A tiny barnacle-like crustacean that attaches itself exclusively to floating kelp bulbs.",
+          "The razor-sharp crust of crystallized salt that forms along arid desert lakebeds.",
+          "A conical mound of wet sand pushed up by burrowing lugworms along tidal mudflats.",
+          "A frost-rimmed icicle stained pale amber by tannins dripping from coastal redwoods.",
+          "A hardy coastal herb whose fleshy leaves excrete tiny beads of ocean salt.",
+          "The jagged ridge of rafted sea ice forced upward when two floes collide."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_16",
+        "word": "Guttation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɡʌˈteɪ.ʃən/",
+        "trueDefinition": "The exudation of tiny drops of watery sap from specialized pores along the tips or margins of plant leaves.",
+        "fakeDefinitions": [
+          "The carving of steep, narrow drainage channels into loose volcanic soil by heavy rain.",
+          "A gulping behavior in which pelicans scoop and strain schools of minnows in shallow bays.",
+          "The slow dripping of sticky pine pitch down a trunk scarred by a lightning strike.",
+          "A seasonal swelling of riverbanks caused by underground snowmelt seeping through gravel.",
+          "The hollow rattling call emitted by male grouse during springtime courtship displays.",
+          "The compaction of fallen forest leaves into dense, water-retaining mats over winter."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_17",
+        "word": "Nival",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈnaɪ.vəl/",
+        "trueDefinition": "Relating to, growing in, or inhabiting regions covered by snow.",
+        "fakeDefinitions": [
+          "Shaped like a shallow riverbed winding gently across a broad alluvial floodplain.",
+          "Exclusively active on moonless nights when nocturnal predators have poor visibility.",
+          "Anchored directly to bare cliff faces by fine, hair-like rootlets rather than soil.",
+          "Producing pale, waxy berries that remain intact on bare branches throughout autumn.",
+          "Characterized by steady onshore coastal breezes that peak in late afternoon.",
+          "Nested inside abandoned burrows dug originally by prairie rodents."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_18",
+        "word": "Graben",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɡrɑː.bən/",
+        "trueDefinition": "An elongated sunken block of the Earth's crust bounded on both sides by parallel faults, forming a rift valley.",
+        "fakeDefinitions": [
+          "A solitary mountain raven known for caching shiny quartz pebbles inside cliff crevices.",
+          "A dense tangle of fallen driftwood wedged across a narrow bend in a logging river.",
+          "A flat shelf of wave-cut bedrock exposed only during the lowest equinox tides.",
+          "The rough, grooved bark that develops on mature oak trees above sixty years of age.",
+          "A steep semicircular amphitheater carved into a mountainside by a vanished glacier.",
+          "A heavy wet snowstorm that snaps evergreen branches under sudden frozen weight."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_19",
+        "word": "Drumlin",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdrʌm.lɪn/",
+        "trueDefinition": "An elongated, teardrop-shaped hill of compacted glacial till streamlined beneath a moving ice sheet.",
+        "fakeDefinitions": [
+          "A plump coastal shorebird that probes wet estuary mud with a slightly curved bill.",
+          "The hollow, booming echo produced when lake ice cracks cleanly across a frozen bay.",
+          "A round cushion-like clump of alpine heather sculpted tightly by summit gales.",
+          "A small volcanic cinder mound formed beside a larger erupting fissure vent.",
+          "The rhythmic wing-beating display performed by ruffed grouse atop mossy fallen logs.",
+          "A submerged sandbar that shifts slowly downshore with prevailing autumn currents."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_20",
+        "word": "Esker",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɛs.kər/",
+        "trueDefinition": "A long, winding ridge of layered sand and gravel deposited by meltwater streams flowing inside or beneath a glacier.",
+        "fakeDefinitions": [
+          "A slender, fork-tailed hawk that patrols treeless tundra valleys for lemmings.",
+          "The sharp lip of wind-packed snow that overhangs the leeward crest of a mountain ridge.",
+          "A brittle silvery lichen that hangs in tangled curtains from misty coastal spruces.",
+          "A narrow tidal channel cut through dense salt-marsh cordgrass.",
+          "The pale ring of dead bark girdling a tree chewed by hungry winter porcupines.",
+          "A sudden swirling dust devil that forms over sun-baked clay flats at noon."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_21",
+        "word": "Nunatak",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈnuː.nə.tæk/",
+        "trueDefinition": "An exposed rocky peak, crag, or ridge protruding above a surrounding glacier or continental ice sheet.",
+        "fakeDefinitions": [
+          "A thick-furred Arctic fox den hollowed beneath an overhanging bank of frozen peat.",
+          "A small migratory whale that gathers in shallow gravel estuaries each summer to molt.",
+          "The sudden cracking thunder of a towering iceberg calving off a tidewater glacier.",
+          "A low-growing tundra willow whose woody stems creep horizontally to escape icy winds.",
+          "A swirling eddy of slush ice trapped permanently in the backwater of a fjord.",
+          "A translucent crystal of hoarfrost that grows feather-like plumes in bitter dry air."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_22",
+        "word": "Thalweg",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɑːl.vɛɡ/",
+        "trueDefinition": "The line connecting the lowest points along the entire length of a valley floor or riverbed.",
+        "fakeDefinitions": [
+          "A narrow game trail worn deep into alpine heather by generations of migrating ibex.",
+          "The sudden afternoon melting of thin snow crusts along steep sun-warmed ravines.",
+          "A shelving ledge of soft shale that causes a mountain stream to split into twin cascades.",
+          "A persistent corridor of cold valley fog that lingers until midday in late autumn.",
+          "The stony belt of shattered granite boulders deposited along the snout of a retreating glacier.",
+          "A high mountain saddle connecting two parallel forested ridges."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_23",
+        "word": "Fumarole",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfjuː.mə.roʊl/",
+        "trueDefinition": "An opening or vent in the Earth's crust, usually near a volcano, that emits jets of steam and sulfurous gases.",
+        "fakeDefinitions": [
+          "A wispy low-hanging band of sea mist that drifts through coastal redwood canyons.",
+          "A nocturnal moth whose smoky gray wings blend seamlessly into charred pine bark.",
+          "A smoky cloud of fine golden pollen shaken loose from wind-pollinated cedar groves.",
+          "A hollow chimney of hardened mud built by swamp crabs around their tidal burrows.",
+          "The dark plume of fine mineral silt kicked up by bottom-feeding river sturgeons.",
+          "A fragrant wild prairie herb whose crushed leaves smell faintly of woodsmoke."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_24",
+        "word": "Lahar",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈlɑː.hɑːr/",
+        "trueDefinition": "A fast-moving, destructive mudflow of volcanic ash, rocky debris, and water rushing down the flanks of a volcano.",
+        "fakeDefinitions": [
+          "A dense tropical mist forest that shrouds high island peaks in constant drizzle.",
+          "The broad, flat fan of coral sand built up behind a protective ocean barrier reef.",
+          "A nocturnal rainforest frog whose resonant call carries over two kilometers.",
+          "A hot, dry monsoon wind that parches inland savanna grasslands before seasonal rains.",
+          "The tangled mat of floating water hyacinths that chokes slow-moving equatorial rivers.",
+          "A layered mound of red clay built by tropical termites around fallen tree trunks."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_25",
+        "word": "Krummholz",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkrʊm.hɒlts/",
+        "trueDefinition": "Stunted, gnarled, and wind-twisted trees and shrubs growing along the harsh subarctic or alpine treeline.",
+        "fakeDefinitions": [
+          "A crumbly layer of decayed cedar needles that forms acidic mats beneath old-growth canopies.",
+          "A crooked, jagged flash of dry lightning that leaps horizontally between storm clouds.",
+          "The driftwood-choked curve of a mountain creek where spring snowmelt piles up broken timber.",
+          "A burrowing woodland beetle that carves winding galleries beneath fallen beech bark.",
+          "A jagged ridge of frost-shattered dolomite spires crowning an alpine massif.",
+          "The crooked, zig-zagging burrow dug by European badgers beneath tangled oak roots."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_26",
+        "word": "Allelopathy",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌæl.ɪˈlɒp.ə.θi/",
+        "trueDefinition": "The chemical inhibition of one plant's growth by biochemical compounds released into the soil by a neighboring plant.",
+        "fakeDefinitions": [
+          "The simultaneous blooming of distant bamboo groves across entire mountain ranges once a century.",
+          "A shared warning call adopted by unrelated bird species foraging in the same winter flock.",
+          "The tendency of twin coastal rivers to mirror each other's meandering bends across clay plains.",
+          "A parasitic relationship in which woodland orchids draw sugars directly from birch sap.",
+          "The mirroring of leaf shapes between harmless vines and toxic shrubs growing nearby.",
+          "A gradual darkening of moth wing pigments in soot-stained industrial valleys."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_27",
+        "word": "Nyctinasty",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌnɪk.tɪˈnæs.ti/",
+        "trueDefinition": "The rhythmic closing, folding, or drooping of plant leaves and flower petals in response to nightfall and darkness.",
+        "fakeDefinitions": [
+          "A sudden swarm of luminous fireflies synchronizing their flashes over humid summer meadows.",
+          "The frantic midnight feeding frenzy of coastal crabs scavenging exposed tide flats.",
+          "A sudden temperature plunge that freezes mountain dew into sparkling grass spikes overnight.",
+          "The nocturnal shedding of iridescent scales by certain tropical hawk moths.",
+          "A defensive foul odor secreted by desert beetles only when disturbed after sunset.",
+          "The slow downward drift of dense chilled air from forest canopies into valley floors."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_28",
+        "word": "Mycorrhiza",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌmaɪ.kəˈraɪ.zə/",
+        "trueDefinition": "A mutually beneficial symbiotic association between soil fungi and the roots of a vascular plant.",
+        "fakeDefinitions": [
+          "A fine velvety layer of crimson algae that colors melting high-mountain snowbanks pink.",
+          "A branching underground tunnel network excavated by colonial leafcutter ants.",
+          "The papery inner sheath that protects newly emerging bamboo shoots from frost.",
+          "A microscopic river diatom that builds intricate glass-like geometric shells.",
+          "The spiral whorl of stiff bristles encircling the mouth of certain carnivorous pitcher plants.",
+          "A chalky white lichen crust that thrives exclusively on wind-scoured marble outcrops."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_29",
+        "word": "Pneumatophore",
+        "partOfSpeech": "noun",
+        "pronunciation": "/njuːˈmæt.ə.fɔːr/",
+        "trueDefinition": "A specialized upright aerial root that projects above muddy or waterlogged soil to absorb oxygen, as in mangrove trees.",
+        "fakeDefinitions": [
+          "A hollow air-filled bladder along giant kelp fronds that buoys the blades toward sunlight.",
+          "A wind-blown cloud spore capable of drifting across oceans in the upper jet stream.",
+          "The expandable throat pouch inflated by male frigatebirds during island courtship displays.",
+          "A porous volcanic pumice stone light enough to float across open seas for months.",
+          "A natural blowhole in coastal basalt cliffs that blasts sea spray skyward with each swell.",
+          "The hollow acoustic chamber inside a cicada's abdomen that amplifies its summer song."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_30",
+        "word": "Lenticel",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈlɛn.tɪ.sɛl/",
+        "trueDefinition": "A tiny corky pore or raised slit on woody stems, bark, or fruit skins that allows gases to exchange between internal tissues and the air.",
+        "fakeDefinitions": [
+          "A miniature lens-shaped hailstone flattened slightly during a turbulent updraft.",
+          "A translucent freshwater flatworm that glides across the undersides of floating lily pads.",
+          "The smooth oval pebble swallowed by shorebirds to aid in grinding hard shells.",
+          "A small clear droplet of sticky dew suspended at the tip of a sundew leaf.",
+          "A saucer-shaped cloud cap hovering motionless above a solitary coastal peak.",
+          "A tiny pocket of clear quartz crystals sealed inside a weathered basalt nodule."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_31",
+        "word": "Samara",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsæm.ə.rə/",
+        "trueDefinition": "A dry, winged fruit—such as a maple or ash seed—shaped to spin or glide on the wind away from the parent tree.",
+        "fakeDefinitions": [
+          "A warm, dust-laden Saharan breeze that coats Mediterranean olive groves in fine ochre grit.",
+          "A slender freshwater salamander that inhabits cold, shaded mountain springs.",
+          "The broad, flat salt marsh formed where two sluggish coastal rivers merge before the sea.",
+          "A glossy reddish beetle that pollinates night-blooming desert agave stalks.",
+          "The papery outer casing abandoned by a dragonfly nymph after emerging onto a reed.",
+          "A bright coral-colored mushroom that grows in concentric rings across mossy oak floors."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_32",
+        "word": "Graupel",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɡraʊ.pəl/",
+        "trueDefinition": "Soft, crumbly pellets of snow formed when supercooled water droplets freeze onto falling snowflakes.",
+        "fakeDefinitions": [
+          "A coarse, angular gravel washed down steep alpine gullies after cloudbursts.",
+          "The rough scaly skin along the underside of a mountain lizard's tail.",
+          "A low, grumbling throat call made by bull elk before locking antlers in autumn.",
+          "A tangled mat of waterlogged spruce needles swept into eddy pools along forest brooks.",
+          "A mottled gray wading bird that hunts stonefly larvae in icy mountain streams.",
+          "The crusty layer of refrozen slush left along shaded forest tracks after a winter thaw."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_33",
+        "word": "Derecho",
+        "partOfSpeech": "noun",
+        "pronunciation": "/dəˈreɪ.tʃoʊ/",
+        "trueDefinition": "A widespread, long-lived, straight-line windstorm associated with a fast-moving band of severe thunderstorms.",
+        "fakeDefinitions": [
+          "A razor-straight geological fault line visible for miles across arid desert mesas.",
+          "A steep dry canyon carved exclusively by sudden summer flash floods.",
+          "The straight, undeviating flight corridor followed by migrating monarch butterflies.",
+          "A steady trade wind that blows unerringly parallel to tropical coral coastlines.",
+          "A tall columnar cactus that always leans slightly toward the southern midday sun.",
+          "A crisp, straight demarcation line where muddy river water meets clear ocean currents."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_34",
+        "word": "Haboob",
+        "partOfSpeech": "noun",
+        "pronunciation": "/həˈbuːb/",
+        "trueDefinition": "A towering, dense wall of dust and sand driven across arid plains by the downdraft of a collapsing thunderstorm.",
+        "fakeDefinitions": [
+          "A bulbous desert gourd whose hollow shell rattles loudly when rolled by night winds.",
+          "A noisy colony of ground squirrels that bark in relay across arid scrubland.",
+          "A sudden boiling swell of warm brackish water rising inside a coastal mangrove lagoon.",
+          "A spiny acacia shrub that drops all its leaves within days of a dry spell.",
+          "The echoing boom produced when tall dry sand dunes avalanche down their slip faces.",
+          "A burrowing desert toad that emerges for only two nights a year after heavy rain."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_35",
+        "word": "Katabatic",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌkæt.əˈbæt.ɪk/",
+        "trueDefinition": "Describing a cold, dense wind that rushes downward from high mountain plateaus or ice sheets under the pull of gravity.",
+        "fakeDefinitions": [
+          "Migrating slowly downriver from mountain spawning beds toward salty coastal estuaries.",
+          "Fracturing along sharp, step-like horizontal planes when exposed to sudden frost.",
+          "Relating to nocturnal desert bats that glean scorpions directly off canyon walls.",
+          "Diving steeply from high altitudes with folded wings to strike airborne prey.",
+          "Characterized by rapid seasonal leaf drop triggered by shortening autumn daylight.",
+          "Formed by layers of fallen volcanic pumice settling smoothly onto a lakebed."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_36",
+        "word": "Asperitas",
+        "partOfSpeech": "noun",
+        "pronunciation": "/æˈspɛr.ɪ.tæs/",
+        "trueDefinition": "A dramatic cloud formation whose underside churns with dark, wave-like undulations resembling a rough sea viewed from below.",
+        "fakeDefinitions": [
+          "The coarse, sandpaper-like bark found on mature desert ironwood trees.",
+          "A jagged field of razor-sharp cooled basalt lava that is nearly impassable on foot.",
+          "A spiny coastal sea urchin that carves circular resting hollows into sandstone reefs.",
+          "The gritty mist of pulverized glacial flour swept off dry riverbeds by afternoon gales.",
+          "A prickly alpine grass whose stiff blades slice through careless grazing animals' noses.",
+          "The harsh, rasping territorial hiss emitted by startled burrowing owls."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_37",
+        "word": "Penitentes",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌpɛn.ɪˈtɛn.teɪz/",
+        "trueDefinition": "Tall, slender, blade-like spires of hardened snow or ice leaning toward the sun across high-altitude arid mountains.",
+        "fakeDefinitions": [
+          "Narrow white-barked birches bent permanently into deep bows by heavy winter snowloads.",
+          "A solemn row of tall sandstone hoodoos eroded along the rim of a desert canyon.",
+          "Slender drooping wildflowers whose hooded purple blossoms always face downward.",
+          "Nocturnal desert beetles that stand head-down on dune crests to harvest morning fog.",
+          "Steep, narrow ledges of weathered limestone where mountain condors roost overnight.",
+          "Delicate vertical curtains of frozen spray clinging to rocky waterfall alcoves."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_38",
+        "word": "Pingo",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɪŋ.ɡoʊ/",
+        "trueDefinition": "A dome-shaped mound of earth-covered ice pushed upward over years in Arctic permafrost regions.",
+        "fakeDefinitions": [
+          "A small flightless seabird that nests in rocky burrows along subantarctic headlands.",
+          "The sharp metallic ping heard when supercooled freezing rain strikes bare granite.",
+          "A round, glossy black river pebble polished smooth inside a bedrock pothole.",
+          "A bouncy tussock of spongy bog moss that tilts underfoot in wet northern fens.",
+          "A quick darting freshwater minnow found in chilly glacial outlet streams.",
+          "A dome-like papery nest woven among low willow branches by northern harvest mice."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_39",
+        "word": "Cryoconite",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkraɪ.əˈkɒn.aɪt/",
+        "trueDefinition": "Dark, windblown dust, soot, and microbes that collect on glaciers, absorbing sunlight and melting deep vertical holes into the ice.",
+        "fakeDefinitions": [
+          "A glassy blue mineral formed only when lightning strikes frozen tundra soil.",
+          "A hardy microscopic tardigrade capable of surviving decades locked inside polar ice.",
+          "The brittle crust of frost needles that lifts loose gravel off winter mountain trails.",
+          "A fossilized conifer cone preserved intact beneath ancient permafrost silt.",
+          "The milky turquoise tint of alpine lakes fed continuously by melting icefields.",
+          "A dense ball of compacted hailstones welded together inside a severe winter squall."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_40",
+        "word": "Ventifact",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈvɛn.tɪ.fækt/",
+        "trueDefinition": "A rock or boulder whose surfaces have been smoothed, faceted, and pitted over centuries by wind-driven sand.",
+        "fakeDefinitions": [
+          "A mineral chimney formed around a deep-sea hydrothermal vent on the ocean floor.",
+          "A tiny airborne spiderling carried hundreds of miles aloft on trailing silk threads.",
+          "A fossilized imprint of ancient ocean wave ripples preserved in fine sandstone.",
+          "The hollowed-out cavity carved inside a limestone cliff by pressurized tidal air.",
+          "A swirling funnel of pale mist sucked upward through a volcanic lava tube.",
+          "A wind-dispersed orchid seed light enough to remain airborne for several days."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_41",
+        "word": "Yardang",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈjɑːr.dæŋ/",
+        "trueDefinition": "A streamlined, keel-shaped ridge of compacted desert rock or clay sculpted by relentless prevailing winds.",
+        "fakeDefinitions": [
+          "A wild Central Asian steppe horse famous for its thick, shaggy winter mane.",
+          "A deep, sun-cracked clay depression that briefly becomes a shallow lake after monsoons.",
+          "A sprawling desert thornbush whose tangled roots anchor shifting dune fields.",
+          "A resonant booming wind that howls across high Tibetan gravel plateaus at dusk.",
+          "A banded agate stone streaked with iron-red layers found in dry riverbeds.",
+          "A migratory vulture that rides warm desert thermals without flapping for hours."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_42",
+        "word": "Helictite",
+        "partOfSpeech": "noun",
+        "pronunciation": "/hɪˈlɪk.taɪt/",
+        "trueDefinition": "A delicate cave mineral formation that twists, curves, or branches sideways in apparent defiance of gravity.",
+        "fakeDefinitions": [
+          "A spiral-shelled deep-sea snail that feeds on bacterial mats near ocean trenches.",
+          "A coiled fern fossil commonly uncovered inside split coal-seam shale.",
+          "A corkscrew-shaped swirl of sunlit dust drifting through a narrow canyon slot.",
+          "A sun-loving alpine flower whose blossoms rotate slowly to track daylight.",
+          "The twisted, rope-like crust formed on the surface of slow-moving Hawaiian lava.",
+          "A spinning waterspout that touches down briefly across warm coastal bays."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_43",
+        "word": "Polje",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɒl.jə/",
+        "trueDefinition": "A large, flat-bottomed enclosed depression in limestone karst terrain, often drained by underground sinkholes.",
+        "fakeDefinitions": [
+          "A treeless band of frozen peat hummocks ringing a subarctic freshwater lake.",
+          "The glossy yellow coating of pine pollen that drifts onto forest ponds each May.",
+          "A solitary meadowlark native to high Balkan limestone plateaus.",
+          "A narrow strip of fertile alluvial silt stranded inside a horseshoe river bend.",
+          "The crisp morning frost line separating shadowed valley floors from sunlit slopes.",
+          "A dense hedge of wind-sheared blackthorn bushes bordering coastal chalk cliffs."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_44",
+        "word": "Muskeg",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmʌs.kɛɡ/",
+        "trueDefinition": "A vast northern bog or peatland made of spongy sphagnum moss, decayed vegetation, and waterlogged soil over permafrost.",
+        "fakeDefinitions": [
+          "The pungent amber scent gland used by woodland martens to mark mossy territories.",
+          "A stubborn, thick-coated mountain ox adapted to grazing windblown Arctic sedge.",
+          "A dense thicket of aromatic wild sage thriving along dry foothill canyons.",
+          "A stagnant oxbow pool stained dark tea-brown by submerged cedar roots.",
+          "A clumsy, heavy-antlered moose calf still unsteady on muddy spring ground.",
+          "The damp, earthy haze that rises over birch forests after an autumn cloudburst."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_45",
+        "word": "Bosky",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈbɒs.ki/",
+        "trueDefinition": "Thickly covered with trees, bushes, or shady woodland undergrowth.",
+        "fakeDefinitions": [
+          "Strewn with smooth, rounded river cobbles polished pale gray by spring floods.",
+          "Fragrant with the resinous tang of crushed juniper berries and warm pine bark.",
+          "Veiled in a damp, clinging sea fog that obscures coastal headlands until noon.",
+          "Pocked with shallow mineral springs bubbling faintly through mossy limestone.",
+          "Crisp and brittle underfoot after the first hard frost of late October.",
+          "Sheltered from fierce prevailing gales by an amphitheater of steep granite cliffs."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_46",
+        "word": "Troglobite",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtrɒɡ.lə.baɪt/",
+        "trueDefinition": "An animal species strictly adapted to permanent life in the total darkness of caves, often lacking functional eyes and pigment.",
+        "fakeDefinitions": [
+          "A fossilized marine arthropod frequently preserved in ancient limestone seafloors.",
+          "A luminous subterranean fungus that sprouts along damp timber in abandoned mines.",
+          "A heavy, rounded granite boulder carried far from its origin by Pleistocene ice.",
+          "A burrowing desert tortoise that seals its tunnel entrance with clay during heat waves.",
+          "A small cliff-dwelling swallow that glues mud cups beneath sandstone overhangs.",
+          "A sharp splinter of volcanic glass flaked naturally by sudden thermal shock."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_47",
+        "word": "Fossorial",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/fɒˈsɔːr.i.əl/",
+        "trueDefinition": "Adapted for digging and living primarily underground in burrows, as moles, badgers, and pocket gophers are.",
+        "fakeDefinitions": [
+          "Preserved in mineral-rich shale strata formed along ancient shallow inland seas.",
+          "Emitting a faint greenish glow when disturbed in warm nocturnal ocean surf.",
+          "Clinging tightly to wave-swept intertidal boulders using a muscular suction foot.",
+          "Thriving exclusively inside narrow, sunlit clearings left by fallen forest giants.",
+          "Capable of gliding silently between tall rainforest trunks on stretched skin flaps.",
+          "Feeding solely on floating pollen grains skimmed off the surface of still ponds."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_48",
+        "word": "Altricial",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ælˈtrɪʃ.əl/",
+        "trueDefinition": "Hatched or born in a helpless, blind, or underdeveloped state requiring prolonged parental feeding and care.",
+        "fakeDefinitions": [
+          "Growing exclusively along high-altitude ridges where oxygen levels remain thin.",
+          "Shedding brightly colored breeding plumage immediately after autumn migration.",
+          "Sharing a single communal nest mound with dozens of unrelated breeding pairs.",
+          "Capable of shifting skin coloration within seconds to match surrounding tree bark.",
+          "Sprouting from dormant wildflower seeds only after a wildfire clears the canopy.",
+          "Navigating vast ocean crossings by sensing subtle gradients in water salinity."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_49",
+        "word": "Brumation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/bruːˈmeɪ.ʃən/",
+        "trueDefinition": "A winter period of sluggish dormancy entered by cold-blooded reptiles and amphibians during chilly weather.",
+        "fakeDefinitions": [
+          "The thick blanket of icy river mist that forms when frigid air sweeps over unfrozen rapids.",
+          "A slow bubbling fermentation of submerged peat leaves beneath frozen northern marshes.",
+          "The darkening of evergreen needles to a muted bronze tint during subzero winters.",
+          "A low, booming territorial grunt exchanged by male bullfrogs at spring thaw.",
+          "The gradual crumbling of coastal chalk cliffs saturated by relentless winter storms.",
+          "A dense morning hoarfrost that coats leafless orchard branches in feathery white rime."
+        ],
+        "deckId": "pack_en_nature"
+      },
+      {
+        "id": "en_nat_50",
+        "word": "Stridulation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌstrɪd.jʊˈleɪ.ʃən/",
+        "trueDefinition": "The production of chirping, rasping, or buzzing sounds by rubbing serrated body parts together, as in crickets and grasshoppers.",
+        "fakeDefinitions": [
+          "The rhythmic striding gait used by long-legged wading herons stalking shallow flats.",
+          "A series of fine parallel scratches carved into bedrock by debris dragged beneath glaciers.",
+          "The rapid vibration of hummingbird wingtips that produces a sharp whistle during dives.",
+          "A layered streaking of contrasting cloud colors across a windy autumn sunset.",
+          "The pulsing jet propulsion used by deep-water squids to dart away from sharks.",
+          "The gradual splitting of thin willow bark strips along a frost-cracked trunk."
+        ],
+        "deckId": "pack_en_nature"
+      }
+    ]
+  }
+}

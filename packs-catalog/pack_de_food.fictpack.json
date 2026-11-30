@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_food",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_food",
+    "name": "Küche, Tafel & Wirtshaus",
+    "description": "Vergessene Gerichte, alte Küchengeräte, Zutaten und urige Wirtshausbegriffe.",
+    "emoji": "🍳",
+    "accentColorIndex": 3,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_fd_01",
+        "word": "Labskaus",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈlapskaʊ̯s/",
+        "trueDefinition": "Ein traditionelles norddeutsches Seemannsgericht aus gepökeltem Rindfleisch, Kartoffeln, Zwiebeln und Roter Bete.",
+        "fakeDefinitions": [
+          "Ein schwerer gusseiserner Kochtopf mit drei kurzen Beinen für offene Feuerstellen.",
+          "Ein kräftiger Kräuteressig aus Apfelschalen, der auf Handelsschiffen gegen Skorbut gereicht wurde.",
+          "Ein dicker, ungesäuerter Schiffszwieback aus dunklem Gerstenmehl und Kümmel.",
+          "Ein süßes Gebäck aus gekochten Äpfeln und gerösteten Haferflocken von der Ostseeküste.",
+          "Ein hölzerner Schöpflöffel mit langem Stiel zum Abschöpfen von Fett aus großen Kesseln.",
+          "Eine würzige Fischmarinade aus Senfkörnern, Lorbeer und dunklem Malzbier."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_02",
+        "word": "Grützwurst",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʁʏt͡sˌvʊʁst/",
+        "trueDefinition": "Eine deftige Kochwurst aus Fleisch, oft Schweineblut und gequollener Getreidegrütze wie Gerste oder Hafer.",
+        "fakeDefinitions": [
+          "Eine grob gehackte Zwiebelsoße, die traditionell über gebratene Leber gegeben wird.",
+          "Ein längliches Roggenbrot, das in einer runden Blechform im Holzofen gebacken wird.",
+          "Eine dünne Bratwurst aus gewürztem Kalbfleisch, die über Buchenspänen getrocknet wird.",
+          "Ein einfacher Abendbrei aus geschrotetem Buchweizen mit ausgelassener Butter.",
+          "Ein kleiner Tontopf mit Löchern im Deckel zum Aufbewahren von geräuchertem Speck.",
+          "Eine süße Füllung aus gekochtem Grieß und Rosinen für festliche Strudel."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_03",
+        "word": "Sülze",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzʏlt͡sə/",
+        "trueDefinition": "Kaltes Gericht aus in würziger, erstarrter Gelatine eingelegtem Fleisch, Fisch oder Gemüse.",
+        "fakeDefinitions": [
+          "Eine dicke, leicht säuerliche Buttermilchsuppe mit Kümmel und geröstetem Brot.",
+          "Die salzige Kruste, die sich beim langen Pökeln von Schinken im Rauchfang bildet.",
+          "Ein flacher Holztrog, in dem früher in Bauernküchen Kraut eingesalzen wurde.",
+          "Ein dickflüssiger Sirup aus eingekochten Zuckerrüben und fein geriebenem Apfel.",
+          "Eine scharfe Würzpaste aus zerstoßenen Wacholderbeeren, Salz und Weißwein.",
+          "Ein großer kupferner Seiher zum Absieben von heißem Fett nach dem Schlachten."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_04",
+        "word": "Kochkäse",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkɔxˌkɛːzə/",
+        "trueDefinition": "Eine hessische und süddeutsche Spezialität aus geschmolzenem Sauermilchkäse, Butter, Natron und oft Kümmel.",
+        "fakeDefinitions": [
+          "Ein besonders harter Bergkäse, der ausschließlich zum Reiben über heiße Suppen verwendet wird.",
+          "Ein kleines Steingutgefäß, in dem früher Milch auf dem warmen Herd dickgelegt wurde.",
+          "Ein deftiger Kartoffelauflauf mit geräuchertem Speck und einer Kruste aus Semmelbröseln.",
+          "Eine dünne Molkesuppe, die auf Almen als einfaches Mittagessen der Senner diente.",
+          "Ein feines Leinentuch, durch das frisch erhitzte Dickmilch abgepresst wird.",
+          "Ein süßer Quarkkuchen ohne Boden, der direkt im Wasserbad gegart wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_05",
+        "word": "Obatzda",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/oˈbat͡sdɐ/",
+        "trueDefinition": "Ein würziger bayerischer Brotaufstrich aus zerdrücktem reifem Camembert, Butter, Paprika, Zwiebeln und etwas Bier.",
+        "fakeDefinitions": [
+          "Ein herzhafter Kartoffelkloß mit einem Kern aus gerösteten Weißbrotwürfeln.",
+          "Ein bayerischer Biergarten-Tisch, der fest um den Stamm einer alten Kastanie gebaut ist.",
+          "Ein dunkles Festbier, das im Herbst unmittelbar nach dem ersten Frost angestochen wird.",
+          "Ein flacher Fladen aus Roggenmehl und Speck, der auf heißen Steinen gebacken wird.",
+          "Eine große hölzerne Servierplatte für kalte Wurst- und Käsespezialitäten.",
+          "Ein sämiger Apfelkompott mit Zimt und Nelken zu bayerischen Mehlspeisen."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_06",
+        "word": "Spundekäs",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃpʊndəˌkɛːs/",
+        "trueDefinition": "Eine rheinhessische Creme aus Frischkäse, Quark, Butter und Paprika, klassisch zu Laugenbrezeln und Wein serviert.",
+        "fakeDefinitions": [
+          "Ein runder Hartkäse, der monatelang direkt neben alten Weinfässern im Keller reift.",
+          "Eine hölzerne Käsepresse mit schwerem Stein zum Auspressen von Ziegenmilch.",
+          "Ein kräftiger Brotaufstrich aus gehackten Walnüssen, Knoblauch und Traubenkernöl.",
+          "Die oberste, besonders würzige Rinde eines im Stroh gereiften Bauernkäses.",
+          "Ein gebackenes Käsegebäck in Ringform, das Winzer während der Weinlese essen.",
+          "Eine leichte Weinschaumsoße, die in Rheinhessen über Dampfnudeln gegossen wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_07",
+        "word": "Grieben",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʁiːbn̩/",
+        "trueDefinition": "Kleine, knusprig ausgebratene Rückstandswürfel aus Schweine- oder Gänsespeck nach dem Auslassen von Schmalz.",
+        "fakeDefinitions": [
+          "Fein geriebene Kartoffelraspel, die vor dem Braten in einem Tuch ausgedrückt werden.",
+          "Kleine, dunkelbraune Körner aus geröstetem Malz zum Färben von Bratensoßen.",
+          "Knusprige Teigkrümel aus Butter und Mehl, die über süße Obstkuchen gestreut werden.",
+          "Getrocknete Kerne von sauren Kirschen, mit denen früher Obstbrände aromatisiert wurden.",
+          "Dünne Scheiben getrockneter Selleriewurzel als Wintervorrat für klare Brühen.",
+          "Die dunklen, karamellisierten Ränder am Boden einer gusseisernen Bratpfanne."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_08",
+        "word": "Verhackert",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/fɛɐ̯ˈhakɐt/",
+        "trueDefinition": "Ein steirischer Brotaufstrich aus sehr fein gehacktem, geräuchertem Schweinespeck, Knoblauch und Gewürzen.",
+        "fakeDefinitions": [
+          "Ein deftiges Schmorgericht aus grob gewürfeltem Rindfleisch, Wurzelgemüse und Rotwein.",
+          "Ein in kleine Stücke gerissener Eierpfannkuchen, der mit Schnittlauch in Brühe serviert wird.",
+          "Ein schweres Wiegemesser mit zwei Griffen zum Zerkleinern von Kräutern auf Holzbrettern.",
+          "Ein einfacher Bauernsalat aus fein gehacktem Weißkraut, Kümmel und heißem Essig.",
+          "Ein kräftiger Obstschnaps aus zerstoßenen wilden Holzäpfeln und Birnen.",
+          "Ein geröstetes Brot aus verschiedenen übrig gebliebenen Brotsorten vom Vortag."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_09",
+        "word": "Presssack",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpʁɛsˌzak/",
+        "trueDefinition": "Eine süddeutsche Kochwurst aus zerkleinertem Schweinefleisch und Schwarte, die nach dem Garen beschwert und gepresst wird.",
+        "fakeDefinitions": [
+          "Ein grob gewebter Leinensack, in dem zerstoßene Äpfel für Apfelmost ausgepresst werden.",
+          "Ein runder Brotlaib, der beim Backen zwischen zwei heißen Eisenplatten flach gedrückt wird.",
+          "Ein dicht gepackter Reisevorrat aus getrocknetem Speck, Nüssen und Hartkäse.",
+          "Ein traditionelles Gerät aus Buchenholz zum Ausdrücken von gekochten Kartoffeln.",
+          "Ein kleiner Beutel aus Mull, in dem ganze Gewürze in der Suppe mitgekocht werden.",
+          "Ein süßer, dicht gefüllter Mohnstollen aus Schlesien mit besonders schwerem Teig."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_10",
+        "word": "Pinkel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpɪŋkl̩/",
+        "trueDefinition": "Eine norddeutsche, geräucherte Grützwurst aus Speck, Hafergrütze, Zwiebeln und Gewürzen, die klassisch mit Grünkohl gegessen wird.",
+        "fakeDefinitions": [
+          "Ein kleines, bauchiges Schnapsglas aus dickem grünem Waldglas für klaren Korn.",
+          "Ein besonders kleines, festes Weißbrot, das an der Küste zu Krabbensuppe gereicht wird.",
+          "Ein scharfer Kräuteressig aus estragonhaltigem Weißwein für norddeutsche Fischgerichte.",
+          "Ein eiserner Haken zum Aufhängen von Würsten in der häuslichen Räucherkammer.",
+          "Ein süßer, in Fett gebackener Krapfen mit einer Füllung aus eingekochten Pflaumen.",
+          "Ein kurzes, kräftiges Anstoßen der Bierkrüge vor dem ersten Schluck am Stammtisch."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_11",
+        "word": "Topinambur",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/topinamˈbuːɐ̯/",
+        "trueDefinition": "Eine essbare Wurzelknolle aus der Familie der Korbblütler mit feinem, leicht süßlich-nussigem Geschmack.",
+        "fakeDefinitions": [
+          "Ein hoher, turmförmiger Backaufsatz aus Kupfer zum Warmhalten von Fleischpasteten.",
+          "Ein süßlicher Kräuterlikör aus Alpenblüten, der nach schweren Mahlzeiten gereicht wird.",
+          "Eine alte Rebsorte aus dem Rheintal mit besonders kleinen, dunkelblauen Beeren.",
+          "Ein schwerer Mörser aus hellem Marmor zum Zermahlen von Zuckerhüten.",
+          "Ein luftiges Soufflé aus Maronenpüree und Eischnee aus der süddeutschen Hofküche.",
+          "Ein scharfes, gekrümmtes Gemüsemesser zum kunstvollen Ausstechen von Rüben."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_12",
+        "word": "Portulak",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpɔʁtulak/",
+        "trueDefinition": "Ein saftiges, fleischiges Salat- und Küchenkraut mit leicht säuerlich-salzigem, nussigem Geschmack.",
+        "fakeDefinitions": [
+          "Ein dunkler, glänzender Zuckerguss aus Kakao und Rum für festliche Torten.",
+          "Ein kleiner steinerner Weinkühler, der direkt neben den Tisch des Gastwirts gestellt wurde.",
+          "Ein gewürzter Fischrogen aus der Ostsee, der auf gebuttertem Schwarzbrot gegessen wird.",
+          "Ein schwerer, roter Portwein-Essig, der jahrelang in kleinen Eichenfässern reift.",
+          "Eine runde Backform aus gebranntem Ton für traditionelle Weihnachtsstollen.",
+          "Ein getrocknetes Harzgewürz, das in kleinen Mengen zu Wildbraten gegeben wurde."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_13",
+        "word": "Kerbel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkɛʁbl̩/",
+        "trueDefinition": "Ein zartes, farnähnliches Küchenkraut mit feinem, leicht anisartigem Aroma, besonders für Suppen und Kräutersoßen.",
+        "fakeDefinitions": [
+          "Ein kleines, gezacktes Küchenrad aus Messing zum Ausschneiden von Maultaschenteig.",
+          "Eine flache, geflochtene Korbschale zum Servieren von frisch gebackenen Semmeln.",
+          "Ein fester, gekerbter Holzstempel, mit dem Bauernbutter auf dem Markt verziert wurde.",
+          "Ein süßer Hefezopf mit eingekerbter Kruste, der zu Ostern gebacken wird.",
+          "Ein gedrechselter Holzgriff zum sicheren Anheben heißer gusseiserner Pfannen.",
+          "Ein milder, nussiger Hartkäse aus Ziegenmilch mit dunkler Naturrinde."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_14",
+        "word": "Liebstöckel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈliːpˌʃtœkl̩/",
+        "trueDefinition": "Ein kräftiges, hoch wachsendes Würzkraut mit intensivem Suppenaroma, im Volksmund auch Maggikraut genannt.",
+        "fakeDefinitions": [
+          "Ein geschnitzter Holzlöffel mit Herzmotiv, der jungen Paaren zur Hochzeit geschenkt wurde.",
+          "Ein kleiner, süßer Honigkuchen in Stockform, der auf Kirchweihen verkauft wurde.",
+          "Ein feines Glasröhrchen zum Probieren von jungem Wein direkt aus dem Fass.",
+          "Ein hohes, schlankes Tischgestell für Essig- und Ölfläschchen in alten Gasthöfen.",
+          "Ein mildes Würzsalz aus gerösteten Kürbiskernen und getrockneten Apfelblüten.",
+          "Ein kleiner hölzerner Rührstab zum Aufschäumen von heißem Eierpunsch."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_15",
+        "word": "Borretsch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɔʁɛt͡ʃ/",
+        "trueDefinition": "Ein rauhaariges Küchenkraut mit sternförmigen blauen Blüten, dessen Blätter erfrischend nach Gurke schmecken.",
+        "fakeDefinitions": [
+          "Ein kräftiger Eintopf aus roten Rüben, Weißkohl und geräuchertem Bauchspeck.",
+          "Ein breites, kurzes Fleischermesser zum Ablösen von Bratenfleisch vom Knochen.",
+          "Ein grobes, rötliches Meersalz aus dem Mittelmeer zum Einreiben von Braten.",
+          "Ein steinerner Gärtopf mit Wasserrinne im Deckel zum Einlegen von Gurken.",
+          "Ein herbes Biermischgetränk aus dunklem Bockbier und einem Schuss Kräuterbitter.",
+          "Eine dicke, rustikale Pfannkuchenart aus Buchweizenmehl und geriebenen Äpfeln."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_16",
+        "word": "Macis",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmaːt͡sɪs/",
+        "trueDefinition": "Der getrocknete, rötlich-gelbe Samenmantel der Muskatnuss, bekannt als Muskatblüte mit besonders feinem Aroma.",
+        "fakeDefinitions": [
+          "Ein sehr dünnes, ungesäuertes Knusperbrot aus Weizenmehl und Wasser.",
+          "Eine dunkle, eingekochte Fleischbrühe als Grundlage für feine Wildsoßen.",
+          "Ein feiner goldgelber Maisgrieß aus Südtirol zum Kochen von cremiger Polenta.",
+          "Ein kleiner silberner Trichter zum Abfüllen von edlen Obstbränden in Karaffen.",
+          "Eine zarte Mandeltorte ohne Mehl, die mit Orangenblütenwasser verfeinert wird.",
+          "Ein trockener, kräftiger Weißwein aus dem Elsass mit leicht rauchiger Note."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_17",
+        "word": "Kren",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kʁeːn/",
+        "trueDefinition": "Die österreichische, bayerische und fränkische Bezeichnung für die scharfe Wurzel des Meerrettichs.",
+        "fakeDefinitions": [
+          "Eine knusprig geröstete Brotkruste, die fein zerstoßen zum Panieren dient.",
+          "Ein kräftiger, klarer Branntwein aus wilden Schlehenbeeren.",
+          "Eine kleine, scharfe Sichel zum Ernten von frischen Küchenkräutern im Garten.",
+          "Ein runder Kranzkuchen aus schwerem Hefeteig mit gehackten Walnüssen.",
+          "Die oberste Fettschicht, die auf einer langsam gekochten Rinderbrühe schwimmt.",
+          "Ein herber Frischkäse aus Schafsmilch, der in Weinblätter eingeschlagen wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_18",
+        "word": "Mostrich",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmɔstʁɪç/",
+        "trueDefinition": "Eine traditionelle, besonders in Nord- und Mitteldeutschland verbreitete Bezeichnung für Tafelsenf.",
+        "fakeDefinitions": [
+          "Ein dick eingekochter, süßer Sirup aus frisch gepresstem Birnen- und Apfelmost.",
+          "Ein vergorener, stark alkoholischer Obstwein vom Vorjahr mit kräftiger Säure.",
+          "Ein altes Kellergewölbe, in dem ausschließlich Obstweine in Holzfässern lagerten.",
+          "Ein herzhafter Kuchen aus Roggenmehl, Speckwürfeln und jungen Zwiebeln.",
+          "Ein eiserner Fassheber, mit dem Wirte schwere Mostfässer auf Holzgestelle wuchteten.",
+          "Eine würzige Bratensoße, die mit dunklem Obstessig und Wacholder verfeinert wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_19",
+        "word": "Verjus",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/vɛʁˈʒyː/",
+        "trueDefinition": "Der angenehm milde, säuerliche Saft aus unreif geernteten Weintrauben, verwendet wie feiner Essig oder Zitronensaft.",
+        "fakeDefinitions": [
+          "Ein klarer, grüner Kräuterschnaps aus Wermut, Fenchel und Pfefferminze.",
+          "Ein kräftiger Fleischsaft, der beim Ruhen eines rosa gebratenen Rinderfilets austritt.",
+          "Ein besonders junger Rotwein, der bereits sechs Wochen nach der Lese ausgeschenkt wird.",
+          "Eine kalte, grüne Kräutersuppe aus Kerbel, Spinat und Sahne für heiße Sommertage.",
+          "Ein kleiner Kupferlöffel mit Ausguss zum gleichmäßigen Beträufeln von Braten.",
+          "Eine dünne Glasur aus grünem Apfelgelee für französische Obsttörtchen."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_20",
+        "word": "Federweißer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfeːdɐˌvaɪ̯sɐ/",
+        "trueDefinition": "Frisch gepresster, noch aktiv gärender weißer Traubenmost mit prickelnder Kohlensäure und fruchtiger Süße.",
+        "fakeDefinitions": [
+          "Ein federleichtes Baisergebäck aus geschlagenem Eiweiß und feinem Puderzucker.",
+          "Ein besonders zartes Stück Geflügelbrust, das in heller Weißweinsoße pochiert wird.",
+          "Ein feiner weißer Pinsel aus Gänsefedern zum Bestreichen von Gebäck mit Eigelb.",
+          "Ein trockener, sehr leichter Weißwein, der im Sommer mit kaltem Quellwasser gemischt wird.",
+          "Eine weiße Mehlsoße mit Muskatnuss für gedünsteten Blumenkohl und Spargel.",
+          "Ein altes Porzellankännchen in Schwanenform für geschlagene Sahne auf der Kaffeetafel."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_21",
+        "word": "Gose",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡoːzə/",
+        "trueDefinition": "Eine historische, obergärige Bierspezialität aus Goslar und Leipzig, leicht säuerlich und mit Koriander sowie Salz gebraut.",
+        "fakeDefinitions": [
+          "Ein dünner, süßlicher Teig für feine Waffeln, der durch einen Trichter gegossen wird.",
+          "Eine dicke, würzige Bratensoße aus Gänsefett, Äpfeln und Majoran.",
+          "Ein schwerer Gussbräter aus Eisen, in dem Sonntagsbraten langsam geschmort werden.",
+          "Ein kleiner kupferner Zapfhahn mit langem Auslauf für alte Holzfässer.",
+          "Ein traditioneller Eintopf aus weißen Bohnen, geräucherter Gänsebrust und Thymian.",
+          "Ein hohes, nach oben schmaler werdendes Glas für warmen Apfelwein im Winter."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_22",
+        "word": "Zwickelbier",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡svɪkl̩ˌbiːɐ̯/",
+        "trueDefinition": "Ein unfiltriertes, naturtrübes Bier, das ursprünglich vom Braumeister direkt am Probierhahn des Lagertanks gezapft wurde.",
+        "fakeDefinitions": [
+          "Ein besonders stark eingebrautes Winterbier mit einem Schuss dunklem Rübensirup.",
+          "Ein kleines Freibier, das Handwerker nach Abschluss einer Reparatur im Wirtshaus erhielten.",
+          "Ein leicht säuerliches Mischbier aus zwei verschiedenen Malzsorten der selben Ernte.",
+          "Ein frisch gezapftes Bier, bei dem der Schaum mit einem Holzspatel glatt abgestrichen wird.",
+          "Ein historisches Bier aus Franken, das mit gerösteten Zwiebelschalen gefärbt wurde.",
+          "Ein alkoholarmer Haustrunk für Erntehelfer aus dem zweiten Aufguss des Braumalzes."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_23",
+        "word": "Pharisäer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/faʁiˈzɛːɐ̯/",
+        "trueDefinition": "Ein nordfriesisches Heißgetränk aus starkem Kaffee, braunem Rum, Zucker und einer dicken, den Duft verbergenden Sahnehaube.",
+        "fakeDefinitions": [
+          "Ein Gast im Wirtshaus, der lautstark die kleinste Portion bestellt, aber am längsten sitzen bleibt.",
+          "Ein süßes Hefegebäck mit zwei verschiedenen Füllungen aus Mohn und Apfelmus.",
+          "Ein würziger Punsch aus heißem Rotwein, schwarzen Johannisbeeren und Zimt.",
+          "Eine doppelwandige Kaffeekanne aus Zinn, die Getränke stundenlang heiß hält.",
+          "Ein deftiges Fischgericht aus geräuchertem Aal, das unter einer dicken Kartoffelkruste verborgen ist.",
+          "Ein altes Kartenspiel am Wirtshaustisch, bei dem der Verlierer die nächste Runde zahlt."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_24",
+        "word": "Bärenfang",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɛːʁənˌfaŋ/",
+        "trueDefinition": "Ein traditioneller ostpreußischer Honiglikör aus hochprozentigem Alkohol, echtem Bienenhonig und feinen Gewürzen.",
+        "fakeDefinitions": [
+          "Ein gewaltiger Sonntagsbraten aus Rind, Schwein und Wild, geschmort in dunklem Bier.",
+          "Ein schwerer, gezackter Fleischwolf aus Gusseisen zum Kurbeln am Küchentisch.",
+          "Ein klebriger Brotaufstrich aus dunklem Pflaumenmus, Walnüssen und Wacholder.",
+          "Ein sehr großer, tief ausgehöhlter Brotlaib, der mit heißer Gulaschsuppe gefüllt wird.",
+          "Ein altes Wirtshausmaß für einen besonders großen Bierkrug von anderthalb Litern.",
+          "Ein herzhafter Waldbeereneintopf mit Hirschfleisch und gerösteten Semmelknödeln."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_25",
+        "word": "Trester",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʁɛstɐ/",
+        "trueDefinition": "Die nach dem Auspressen von Weintrauben oder Obst zurückbleibenden Schalen, Kerne und Stiele, oft zu Schnaps gebrannt.",
+        "fakeDefinitions": [
+          "Ein kräftiger Sud aus ausgekochten Rinderknochen und geröstetem Wurzelgemüse.",
+          "Ein großer hölzerner Löffel mit Schlitzen zum Rühren dicker Obstkonfitüren.",
+          "Eine feine Kruste aus zerstoßenen Zwiebackkrümeln auf überbackenem Gemüse.",
+          "Ein milder, cremiger Frischkäse aus Buttermilch mit frischem Schnittlauch.",
+          "Ein schmaler steinerner Trog in alten Brennereien zum Abkühlen von Destillat.",
+          "Ein herber Kräutertee aus getrockneten Weinblättern und wildem Thymian."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_26",
+        "word": "Rohrnudel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁoːɐ̯ˌnuːdl̩/",
+        "trueDefinition": "Ein süßes, lockeres Hefeteiggebäck, oft mit Pflaumenmus gefüllt, das dicht nebeneinander in einer Form im Ofen gebacken wird.",
+        "fakeDefinitions": [
+          "Eine sehr lange, hohle Eiernudel, die über einen dünnen Holzstab geformt wird.",
+          "Ein knuspriges Gebäckröllchen aus Waffelteig, gefüllt mit geschlagener Vanillesahne.",
+          "Ein herzhafter Nudelauflauf mit geräuchertem Schinken, der im Holzofen überbacken wird.",
+          "Ein einfaches Metallrohr mit Griff zum Ausstechen runder Teigkreise für Krapfen.",
+          "Eine dünne Teigrolle aus Kartoffelteig, die in heißer Rinderbrühe gegart wird.",
+          "Ein langes, schmales Weißbrot mit sehr knuspriger Kruste aus dem oberbayerischen Backhaus."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_27",
+        "word": "Sterz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʃtɛʁt͡s/",
+        "trueDefinition": "Ein altes, bäuerliches Gericht aus Österreich aus in Schmalz oder Butter geröstetem Buchweizen-, Mais- oder Kartoffelmehl.",
+        "fakeDefinitions": [
+          "Das knusprig gebratene Endstück eines festlichen Schweine- oder Kalbsbratens.",
+          "Ein kurzer, gebogener Holzgriff an großen kupfernen Milchkesseln.",
+          "Ein herber Apfelwein, der besonders lange auf der Hefe im Fass gelagert wurde.",
+          "Eine dicke, dunkle Mehlsoße mit gerösteten Zwiebeln zu gekochtem Rindfleisch.",
+          "Ein hohes, zylindrisches Zinngefäß zum Abmessen von Mehl in der Backstube.",
+          "Ein flacher, ungesäuerter Kümmelfladen, der direkt auf heißen Herdplatten gebacken wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_28",
+        "word": "Schupfnudel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃʊpfˌnuːdl̩/",
+        "trueDefinition": "Eine süddeutsche, mit der Hand länglich und an den Enden spitz gerollte Nudel aus Kartoffel- oder Mehlteig.",
+        "fakeDefinitions": [
+          "Eine breite Bandnudel, die direkt vom Holzbrett mit einem Messer ins Kochwasser geschabt wird.",
+          "Ein kleines, kugelrundes Suppeneinlage-Klößchen aus gebrühtem Brandteig.",
+          "Eine süße, in Butter geschwenkte Nudel mit gerösteten Haselnüssen und Honig.",
+          "Eine grobe, gedrehte Roggennudel, die traditionell in dunklem Bier gekocht wird.",
+          "Eine flache, gefüllte Teigtasche mit einer Mischung aus Sauerkraut und Speck.",
+          "Ein gezackter Teigschaber aus Buchenholz zum Portionieren von weichem Kartoffelteig."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_29",
+        "word": "Panhas",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpanhaːs/",
+        "trueDefinition": "Eine westfälische und rheinische Spezialität aus Buchweizenmehl und würziger Wurstbrühe, die abgekühlt in Scheiben gebraten wird.",
+        "fakeDefinitions": [
+          "Ein im geschlossenen Bräter langsam geschmorter Feldhase in dunkler Wacholdersoße.",
+          "Eine besonders große, flache Eisenpfanne mit zwei seitlichen Griffen für Bauernfrühstück.",
+          "Ein dicker, in der Pfanne gebackener Kartoffelkuchen mit Apfelscheiben und Speck.",
+          "Ein würziger Eintopf aus weißen Bohnen, Steckrüben und geräuchertem Bauchfleisch.",
+          "Ein kleiner, runder Brotlaib aus dunklem Malzmehl, der in einer Pfanne gebacken wird.",
+          "Eine herzhafte Pastete aus gehackter Geflügelleber, Butter und grünem Pfeffer."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_30",
+        "word": "Möpkenbrot",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmœpkənˌbʁoːt/",
+        "trueDefinition": "Eine westfälische Kochwurst aus Schweineblut, Speck, Roggenschrot und oft Rosinen, meist in Scheiben gebraten serviert.",
+        "fakeDefinitions": [
+          "Ein kleines, sehr dunkles Vollkornbrot mit Kruste aus gerösteten Sonnenblumenkernen.",
+          "Ein süßes Rosinenbrot aus der Münsterländer Bäckerei, das nur zu Nikolaus gebacken wird.",
+          "Ein flaches, hartes Knäckebrot aus Buchweizen, das in Milchsuppe gebrockt wird.",
+          "Ein runder Brotkasten aus glasiertem Steingut mit hölzernem Schneidedeckel.",
+          "Ein würziger Brotauflauf aus altem Pumpernickel, Äpfeln und braunem Zucker.",
+          "Ein kleines, rundes Kümmelbrötchen, das im Wirtshaus zu Mettwurst gereicht wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_31",
+        "word": "Knust",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/knuːst/",
+        "trueDefinition": "Die norddeutsche Bezeichnung für das kräftige, besonders knusprige Endstück eines Brotlaibs.",
+        "fakeDefinitions": [
+          "Ein kleiner, verbrannter Teigklumpen, der beim Brotbacken am Ofenboden haften bleibt.",
+          "Ein grobes, ungefiltertes Rapsöl aus alten norddeutschen Ölmühlen.",
+          "Ein knusprig gebratener Speckwürfel, der über heiße Kartoffelsuppe gestreut wird.",
+          "Ein alter, klobiger Holzkasten zum Aufbewahren von trockenem Brot in der Speisekammer.",
+          "Ein deftiger Eintopf aus Steckrüben, Kartoffeln und gepökeltem Schweinefleisch.",
+          "Ein kurzes, dickes Brotmesser mit leicht gebogener Klinge aus Kohlenstoffstahl."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_32",
+        "word": "Scherzel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃɛʁt͡sl̩/",
+        "trueDefinition": "Österreichischer Ausdruck sowohl für das knusprige Endstück eines Brotes als auch für ein bestimmtes Stück vom Rindfleisch.",
+        "fakeDefinitions": [
+          "Ein kleines, witziges Trinklied, das im Heurigen nach dem dritten Viertel gesungen wird.",
+          "Ein hauchdünn gehobeltes Stück Hartkäse zum Bestreuen von heißen Käsespätzle.",
+          "Ein winziges Schnapsglas aus dünnem Glas für besonders edle Marillenbrände.",
+          "Ein knuspriges Gebäckstück in Halbmondform mit grobem Salz und Kümmel.",
+          "Ein kleines Schälchen aus weißem Porzellan für frisch geriebenen Meerrettich.",
+          "Eine dünne Scheibe geräucherter Speck, die vor dem Braten eingeschnitten wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_33",
+        "word": "Mutzenmandeln",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmʊt͡sn̩ˌmandl̩n/",
+        "trueDefinition": "Ein rheinisches Schmalzgebäck in spitzer Mandelform aus festem Mürbe- oder Hefeteig, bestäubt mit Puderzucker.",
+        "fakeDefinitions": [
+          "In dunklem Bienenhonig und Zimt geröstete ganze Mandeln von historischen Weihnachtsmärkten.",
+          "Kleine, ungefüllte Marzipankartoffeln, die in bitterem Kakaopulver gewälzt werden.",
+          "Ein dünner, knuspriger Mandelkeks, der in Bäckereien aus Teigresten ausgestochen wird.",
+          "Geschälte Mandeln, die über Nacht in kräftigem Rum und Vanille eingelegt wurden.",
+          "Ein süßer Brotaufstrich aus fein gemahlenen Mandeln, Butter und Rosenwasser.",
+          "Kleine Teigbeutel aus Blätterteig, gefüllt mit einer Paste aus bitteren Mandeln."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_34",
+        "word": "Schneeballen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃneːˌbalən/",
+        "trueDefinition": "Ein fränkisches Traditionsgebäck aus zu einer lockeren Kugel verschlungenen Mürbeteigstreifen, in heißem Fett ausgebacken.",
+        "fakeDefinitions": [
+          "Ein luftiges Dessert aus in heißer Vanillemilch pochierten Eischnee-Nocken.",
+          "Kleine, weiße Klöße aus feinem Kartoffelmehl, die zu süßem Kompott gereicht werden.",
+          "Ein winterliches Heißgetränk aus heißer Milch, weißem Rum und aufgeschlagener Sahne.",
+          "Eine kugelförmige Butterportion, die mit geriffelten Holzbrettchen kalt geformt wurde.",
+          "Ein runder Käseball aus frischem Ziegenkäse, gewälzt in weißem Pfeffer.",
+          "Ein kleines, mit weißer Zuckerglasur überzogenes Lebkuchengebäck aus Nürnberg."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_35",
+        "word": "Mehlschwitze",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmeːlˌʃvɪt͡sə/",
+        "trueDefinition": "In heißer Butter oder anderem Fett kurz angeschwitztes Mehl, das zum sämigen Binden von Soßen und Suppen dient.",
+        "fakeDefinitions": [
+          "Eine dünne Schicht feuchter Kondensluft in einer warmen Backstube beim Auskühlen der Brote.",
+          "Ein einfacher, warmer Mehlbrei mit Zimt und Zucker aus der historischen Armenküche.",
+          "Ein hölzerner Kasten neben dem Herd, in dem Mehl vor dem Backen leicht angewärmt wurde.",
+          "Ein kleines feines Sieb zum gleichmäßigen Bestäuben einer Arbeitsplatte mit Mehl.",
+          "Die knusprige, blasige Oberseite eines sehr heiß gebackenen Weißbrots.",
+          "Eine süße, cremige Füllung aus gekochtem Mehl, Milch und Vanille für Windbeutel."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_36",
+        "word": "Einbrenne",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaɪ̯nˌbʁɛnə/",
+        "trueDefinition": "Die österreichische und süddeutsche Bezeichnung für eine in heißem Fett hell oder dunkel gebräunte Mehlschwitze.",
+        "fakeDefinitions": [
+          "Das erste kräftige Erhitzen einer neuen gusseisernen Pfanne mit Öl und Salz vor dem Gebrauch.",
+          "Ein dunkler, stark gerösteter Malzextrakt zum Färben von hellem Brauhausbier.",
+          "Ein eingebranntes Wappen des Gastwirts auf den hölzernen Bierdeckeln eines Gasthofs.",
+          "Eine dünne Schicht karamellisierten Zuckers auf der Oberfläche eines warmen Puddings.",
+          "Ein hochprozentiger Vorlauf, der beim Schnapsbrennen als Erstes aus dem Kessel tropft.",
+          "Ein kleiner eiserner Stempel, mit dem früher das Gewicht auf großen Brotlaiben markiert wurde."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_37",
+        "word": "Sud",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/zuːt/",
+        "trueDefinition": "Die aromatische, kräftig gewürzte Kochflüssigkeit, in der Fleisch, Fisch, Gemüse oder Braumalz gegart wurde.",
+        "fakeDefinitions": [
+          "Der feine, dunkle Bodensatz am Grund einer lange benutzten kupfernen Kaffeekanne.",
+          "Ein warmer Südwind, bei dem das Bier im Gärkeller früher schneller umschlug.",
+          "Ein flacher, schwerer Deckel aus Gusseisen zum Beschweren von Schmorbraten.",
+          "Eine dicke, eingekochte Marinade aus Pflaumenmus, Essig und Nelken für Wildfleisch.",
+          "Ein altes Flüssigkeitsmaß in Brauereien für genau zwölf große Eimer Wasser.",
+          "Ein kleines Tongefäß mit Ausguss zum Aufbewahren von ausgelassenem Bratenfett."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_38",
+        "word": "Pökel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpøːkl̩/",
+        "trueDefinition": "Eine kräftige Salzlake oder trockene Gewürz-Salzmischung, in der Fleisch oder Fisch haltbar gemacht wird.",
+        "fakeDefinitions": [
+          "Ein kleines, dickbauchiges Trinkgefäß aus gebranntem Ton für dunkles Starkbier.",
+          "Ein schwerer Holzhammer mit geriffelter Fläche zum Weichklopfen von Rindersteaks.",
+          "Ein derbes Stück gepressten Hartkäses, das Bauern auf dem Feld als Vesper aßen.",
+          "Ein eiserner Topfständer mit drei Beinen für heiße Schmortöpfe auf dem Esstisch.",
+          "Ein säuerlicher Eintopf aus eingelegten Bohnen, Kartoffeln und geräucherter Wurst.",
+          "Ein kurzer Holzstift, mit dem gefüllte Rouladen vor dem Anbraten verschlossen werden."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_39",
+        "word": "Aspik",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/asˈpiːk/",
+        "trueDefinition": "Eine klare, herzhaft gewürzte Gelatine aus Fleisch-, Geflügel- oder Fischbrühe zum Überziehen oder Einschließen kalter Speisen.",
+        "fakeDefinitions": [
+          "Ein spitzes, langes Messer zum Öffnen von Austern und harten Muschelschalen.",
+          "Ein scharfer Kräuteressig aus Estragon und Knoblauch für warme Fleischsalate.",
+          "Eine würzige Kruste aus zerstoßenen Pfefferkörnern und grobem Salz auf Rinderbraten.",
+          "Ein kleiner kupferner Kochtopf mit besonders spitzem Ausguss für feine Soßen.",
+          "Ein trockener, klarer Aperitif aus Wermut und bitteren Kräutern vor dem Festessen.",
+          "Eine dünne Teighülle aus Nudelteig, in der kleine Fleischklößchen gegart werden."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_40",
+        "word": "Pichelsteiner",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˌpɪçl̩ˈʃtaɪ̯nɐ/",
+        "trueDefinition": "Ein traditioneller bayerischer Eintopf aus mindestens drei Fleischsorten, Kartoffeln und Wurzelgemüse, zusammen in einem Topf gegart.",
+        "fakeDefinitions": [
+          "Ein rauer Wetzstein aus dem Bayerischen Wald zum Schärfen schwerer Küchenmesser.",
+          "Ein schwerer, bauchiger Steinkrug mit Zinndeckel für besonders kaltes Lagerbier.",
+          "Ein salziges Stangengebäck mit grobem Kümmel, das in Bierstuben zum Bier gereicht wird.",
+          "Ein erhitzter Granitstein, der in alten Wirtshäusern direkt in kalten Bierkrug getaucht wurde.",
+          "Ein deftiger Kartoffelpuffer mit geriebenem Bergkäse und frischem Majoran.",
+          "Ein alter Ehrenname für einen treuen Stammgast, der jeden Abend am selben Tisch sitzt."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_41",
+        "word": "Bräter",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbʁɛːtɐ/",
+        "trueDefinition": "Ein großer, meist ovaler, schwerer Topf mit passendem Deckel zum Anbraten und langsamen Schmoren im Backofen.",
+        "fakeDefinitions": [
+          "Ein langer eiserner Drehspieß mit Handkurbel zum Garen von Geflügel über offenem Feuer.",
+          "Ein gelernter Küchengehilfe in großen Hofküchen, der ausschließlich für Fleisch zuständig war.",
+          "Ein geriffeltes Holzbrett mit Saftrinne zum Tranchieren von heißen Sonntagsbraten.",
+          "Ein kleines Steingutförmchen zum Auslassen von gewürztem Gänseschmalz.",
+          "Ein flacher Rost aus Schmiedeeisen, auf dem Würste direkt über glühender Kohle lagen.",
+          "Eine kräftige Gewürzmischung aus Majoran, Kümmel und Paprika für Schweinefleisch."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_42",
+        "word": "Kasserolle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kasəˈʁɔlə/",
+        "trueDefinition": "Ein meist flacher, runder Stieltopf mit geradem Rand zum schonenden Schmoren, Reduzieren und Zubereiten von Soßen.",
+        "fakeDefinitions": [
+          "Eine mit feinem Hackfleisch gefüllte Roulade aus dünnen Kohlblättern.",
+          "Ein kleiner Schiebekasten unter dem Wirtshaustresen zum Sammeln der Tageseinnahmen.",
+          "Ein gerollter Biskuitkuchen mit einer Füllung aus eingekochten Johannisbeeren.",
+          "Eine hölzerne Rolle mit eingekerbtem Muster zum Verzieren von Marzipandecken.",
+          "Ein großer runder Vorratstopf aus Ton zum Einlegen von Eiern in Kalkwasser.",
+          "Ein feines Siebtuch, das vor dem Durchseihen von Brühen über einen Topf gespannt wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_43",
+        "word": "Durchschlag",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdʊʁçˌʃlaːk/",
+        "trueDefinition": "Ein großes, festes Küchensieb aus Metall oder Emaille mit gelochtem Boden und Griffen zum Abgießen von Kochgut.",
+        "fakeDefinitions": [
+          "Ein schweres Hackbeil aus geschmiedetem Stahl zum Zertrennen großer Suppenknochen.",
+          "Der letzte kräftige Schlag auf den Zapfhahn, mit dem ein neues Bierfass angestochen wird.",
+          "Eine besonders starke, klare Rinderbrühe, die zweimal mit frischem Fleisch angesetzt wurde.",
+          "Ein eiserner Ausstecher mit scharfem Rand für dicke Lebkuchen und Plätzchen.",
+          "Eine hölzerne Durchreiche mit Klappe zwischen Wirtshausküche und Gaststube.",
+          "Ein plötzliches Gerinnen einer warmen Sahnesoße bei zu großer Hitze."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_44",
+        "word": "Stößel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃtøːsl̩/",
+        "trueDefinition": "Der kurze, schwere Stab aus Stein, Holz oder Porzellan zum Zerstoßen und Zerreiben von Gewürzen im Mörser.",
+        "fakeDefinitions": [
+          "Ein kleiner, runder Bieruntersetzer aus dickem Filz für schwere Maßkrüge.",
+          "Ein ungeschickter Kellner, der beim Servieren regelmäßig mit dem Tablett aneckt.",
+          "Ein flaches Holzbrett mit langem Stiel zum Einschieben von Brot in den Backofen.",
+          "Ein kräftiger Kräuterschnaps, der nach einem fetten Braten in einem Zug geleert wird.",
+          "Ein kleiner metallener Verschluss, mit dem geöffnete Sektflaschen wieder verschlossen werden.",
+          "Ein spitzes Messer zum Herausschneiden des Kerngehäuses aus ganzen Bratäpfeln."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_45",
+        "word": "Wellholz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvɛlˌhɔlt͡s/",
+        "trueDefinition": "Die süddeutsche und schweizerische Bezeichnung für ein hölzernes Nudelholz zum gleichmäßigen Ausrollen von Teig.",
+        "fakeDefinitions": [
+          "Ein gezacktes Holzbrett zum Formen geriffelter Butterstücke auf dem Bauernhof.",
+          "Dünn gespaltenes Buchenholz, das im Backofen besonders gleichmäßige Glut erzeugt.",
+          "Ein gewellter Teigschaber aus Ahornholz zum Verzieren von Schokoladenglasuren.",
+          "Ein langer Holzstab mit Schlitzen zum Quirlen von heißem Kakao oder Suppen.",
+          "Ein rundes Holzgestell im Keller, auf dem Weinfässer leicht schräg gelagert werden.",
+          "Ein gebogenes Brettchen aus Eiche, auf dem heiße Fischfilets am Tisch serviert werden."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_46",
+        "word": "Humpen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhʊmpn̩/",
+        "trueDefinition": "Ein großes, schweres, zylindrisches oder leicht bauchiges Trinkgefäß aus Steinzeug, Glas oder Zinn, oft mit Klappdeckel.",
+        "fakeDefinitions": [
+          "Ein besonders dickes, unregelmäßig abgeschnittenes Stück Bauernbrot mit viel Kruste.",
+          "Ein großer, klobiger Knochen mit Mark, der stundenlang in der Suppe ausgekocht wird.",
+          "Ein schwerer Holzklotz in der Metzgerei, auf dem Fleisch zerlegt und gehackt wird.",
+          "Ein derber Eintopf aus groben Kartoffelstücken, Speck und eingelegtem Sauerkraut.",
+          "Ein niedriger, runder Hocker ohne Lehne direkt neben dem Zapfhahn eines Wirtshauses.",
+          "Ein prall gefüllter Sack aus grobem Leinen zum Lagern von getrocknetem Hopfen."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_47",
+        "word": "Seidel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzaɪ̯dl̩/",
+        "trueDefinition": "Ein altes Flüssigkeitsmaß sowie heute vor allem in Österreich und Franken ein Bierglas mit etwa 0,3 bis 0,5 Litern Inhalt.",
+        "fakeDefinitions": [
+          "Ein feines Siebtuch aus dünner Seide zum Klären von selbst gemachtem Fruchtlikör.",
+          "Ein schmaler Seitentisch im Gasthaus, auf dem leere Teller und Krüge abgestellt werden.",
+          "Ein süßes Gebäck aus lockerem Hefeteig, das mit heißer Zuckerglasur überzogen wird.",
+          "Ein kleines, mit Salz und Pfeffer gefülltes Doppelgefäß aus geschliffenem Glas.",
+          "Ein dünner Holzspan, mit dem früher der Bierschaum vom Glasrand abgestrichen wurde.",
+          "Ein kleines Stück geräucherter Speck, das im Wirtshaus kostenlos zum Brot gereicht wird."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_48",
+        "word": "Schoppen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃɔpn̩/",
+        "trueDefinition": "Ein traditionelles Flüssigkeitsmaß und heute ein gängiges Glas Wein oder Apfelwein von meist 0,25 bis 0,5 Litern.",
+        "fakeDefinitions": [
+          "Ein kleiner Holzschuppen hinter einem Landgasthof zur Lagerung von Brennholz und Fässern.",
+          "Ein kräftiger Bissen Brot, mit dem man am Ende des Essens die Soße vom Teller wischt.",
+          "Ein mit Speck und Zwiebeln gefüllter Kartoffelknödel aus der Pfälzer Küche.",
+          "Ein schwerer Korkenzieher aus Messing mit großem Holzgriff für alte Weinflaschen.",
+          "Eine kleine Zwischenmahlzeit aus Käse und Radieschen am späten Nachmittag.",
+          "Ein dicker Filzring um den Hals einer Weinkaraffe zum Auffangen einzelner Tropfen."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_49",
+        "word": "Spund",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʃpʊnt/",
+        "trueDefinition": "Der konische Zapfen aus Holz oder Kork, mit dem das obere Füllloch eines Wein- oder Bierfasses dicht verschlossen wird.",
+        "fakeDefinitions": [
+          "Ein schmaler, hoher Tisch am Rand der Gaststube für Gäste, die im Stehen trinken.",
+          "Die erste, besonders schaumige Menge Bier, die beim Anstich aus einem Fass schießt.",
+          "Ein kleiner, runder Brotlaib aus dunklem Sauerteig mit kreuzweise eingeschnittener Kruste.",
+          "Ein langes Metallrohr zum Umfüllen von Schnaps aus großen Glasballons in Flaschen.",
+          "Ein frischer, noch junger Küchenlehrling, der zunächst nur Gemüse putzen darf.",
+          "Ein kräftiger Gewürzextrakt aus Nelken und Zimt für heißen Winterpunsch."
+        ],
+        "deckId": "pack_de_food"
+      },
+      {
+        "id": "de_fd_50",
+        "word": "Zeche",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡sɛçə/",
+        "trueDefinition": "Die zu bezahlende Gesamtrechnung für alle verzehrten Speisen und Getränke in einem Wirtshaus.",
+        "fakeDefinitions": [
+          "Eine alte Trinkrunde von genau zehn Handwerksgesellen am ersten Sonntag des Monats.",
+          "Ein langer Holztisch mit fest angeschraubten Bänken in einer historischen Weinstube.",
+          "Ein kleiner Kerbstock aus Holz, auf dem der Wirt die gelieferten Bierfässer einschnitt.",
+          "Die letzte Runde Schnaps, die der Gastwirt kurz vor der Sperrstunde ausgibt.",
+          "Eine gemeinsame Vorratskammer mehrerer Bauern für eingesalzenes Winterfleisch.",
+          "Ein derber Gesang, der im Wirtshaus zum Klang aneinandergeschlagener Krüge angestimmt wird."
+        ],
+        "deckId": "pack_de_food"
+      }
+    ]
+  }
+}

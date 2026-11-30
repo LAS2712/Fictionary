@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_arts",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_arts",
+    "name": "Arts, Rare Books & Castles",
+    "description": "Secret terms from medieval libraries, painters' studios, typography, and castle architecture.",
+    "emoji": "🏛️",
+    "accentColorIndex": 5,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_art_01",
+        "word": "Palimpsest",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpæl.ɪmp.sɛst/",
+        "trueDefinition": "A parchment or manuscript page from which earlier writing has been scraped or washed away for reuse, often leaving faint traces still legible beneath.",
+        "fakeDefinitions": [
+          "A brass folding lectern designed to hold oversized choir books open without straining their spines.",
+          "A carved stone pillar topped with stylized palm fronds supporting a cloister walkway.",
+          "A medieval green mineral pigment ground from malachite and mixed with egg white.",
+          "A locked cedar chest built into monastery walls for storing priceless wax seals.",
+          "A diagonal timber brace wedged beneath castle drawbridge chains to reduce tension.",
+          "A decorative braided silk bookmark stitched permanently into the headband of a folio."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_02",
+        "word": "Incunabula",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɪŋ.kjʊˈnæb.jʊ.lə/",
+        "trueDefinition": "Early printed books, pamphlets, or broadsides produced in Europe using movable metal type before the year 1501.",
+        "fakeDefinitions": [
+          "Small curved stone niches hollowed into castle stairwells to hold tallow rushlights.",
+          "The finely ground lapis lazuli crystals suspended in resin to create Renaissance ultramarine.",
+          "Miniature clay scale models sculpted by cathedral masons before carving full marble statues.",
+          "Ornate silver clasps riveted onto leather book covers to keep vellum pages from warping.",
+          "The apprentices' sleeping loft directly above a master woodcut printer's workshop.",
+          "Interlocking wooden cradle frames used to brace cracked oil-painting panels from behind."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_03",
+        "word": "Machicolation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/məˌtʃɪk.əˈleɪ.ʃən/",
+        "trueDefinition": "A floor opening set between projecting stone brackets along a castle battlement through which defenders could drop missiles or hot liquids on attackers below.",
+        "fakeDefinitions": [
+          "The painstaking process of hammering pure gold leaf onto a raised plaster panel.",
+          "A decorative zigzag band of stained glass set along the border of Gothic lancet windows.",
+          "The mechanical iron crank system used to hoist heavy bells into a cathedral belfry.",
+          "A stippled etching method that builds dark velvet shadows using thousands of tiny needle pricks.",
+          "The narrow stone conduit channeling rainwater from a castle roof out through carved spouts.",
+          "A Renaissance treatise detailing geometric rules for drawing receding tiled floors in perspective."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_04",
+        "word": "Pentimento",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌpɛn.tɪˈmɛn.toʊ/",
+        "trueDefinition": "The visible reappearance in an aged painting of earlier brushstrokes, outlines, or figures that the artist originally changed and painted over.",
+        "fakeDefinitions": [
+          "A five-sided marble plinth carved to display bronze portrait busts in gallery corners.",
+          "A dark walnut woodcut ink boiled with linseed oil and pine soot for rich black proofs.",
+          "A brief handwritten apology inscribed by a medieval scribe after omitting a verse.",
+          "A shallow vaulted cellar beneath a Venetian palazzo used to age fine lime plaster.",
+          "A five-ribbed fan pattern carved across the ceiling keystone of a late Gothic chapel.",
+          "A slender ivory burnishing tool used to smooth fresh silverpoint lines on coated paper."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_05",
+        "word": "Colophon",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɒl.ə.fɒn/",
+        "trueDefinition": "A brief statement or emblem placed at the very end of a book recording its printer, scribe, date, typeface, or production details.",
+        "fakeDefinitions": [
+          "A tall fluted stone pedestal erected in courtyard gardens to support bronze sundials.",
+          "A resonant acoustic clay jar embedded inside medieval choir walls to amplify plainchant.",
+          "A clear pine-resin varnish brushed over copper etching plates before acid immersion.",
+          "An elaborate gilded horn carved onto the capital of a Romanesque cathedral column.",
+          "A wooden galley tray used by typesetters to hold freshly inked lead letter blocks.",
+          "A narrow arched bridge linking a castle keep directly to its outer watchtower."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_06",
+        "word": "Spandrel",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈspæn.drəl/",
+        "trueDefinition": "The roughly triangular space of wall enclosed between the outer curve of an arch and the rectangular frame or molding surrounding it.",
+        "fakeDefinitions": [
+          "A long iron tie-rod stretched across a stone vault to stop the side walls from bowing outward.",
+          "A hand-spun linen canvas woven with extra-coarse threads for large Baroque murals.",
+          "A revolving mahogany bookstand built to hold four open reference volumes at once.",
+          "The slender turned wooden spindle connecting a painter's mahlstick to its padded leather rest.",
+          "A shallow copper basin used by illuminators to wash excess gold dust from sable brushes.",
+          "An angled wooden shutter hinged above castle arrow slits to deflect downward rain."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_07",
+        "word": "Grisaille",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɡrɪˈzaɪ/",
+        "trueDefinition": "A monochrome painting technique executed entirely in shades of gray, often crafted to imitate three-dimensional carved stone relief sculpture.",
+        "fakeDefinitions": [
+          "A coarse pumice stone block rubbed across raw vellum hides to raise a velvety writing nap.",
+          "A heavy wrought-iron security grille bolted over the treasury windows of a medieval abbey.",
+          "A crackling silver-leaf glaze fired onto Renaissance majolica plates in wood kilns.",
+          "A gritty sandstone mortar mixed with crushed oyster shells to bind castle foundation blocks.",
+          "A tiny engraved hatch pattern used by mapmakers to indicate barren alpine scree slopes.",
+          "A dusty slate-blue dye boiled from lichens to tint the paper endleaves of antique books."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_08",
+        "word": "Ekphrasis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɛk.frə.sɪs/",
+        "trueDefinition": "A vivid, detailed literary or poetic description of a visual work of art, whether real or imagined.",
+        "fakeDefinitions": [
+          "A cracked glaze effect intentionally induced in stoneware pottery by rapid kiln cooling.",
+          "The flaring outer rim of a classical Greek marble column where it meets the floor plinth.",
+          "A translucent yellow pine oil blended into fresco plaster to slow drying during summer heat.",
+          "The sharp outer bevel chiselled along the edges of interlocking castle ashlar stones.",
+          "A medieval marginal shorthand used by legal clerks to abbreviate Latin estate deeds.",
+          "A carved wooden relief panel depicting mythical sea creatures along a choir screen."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_09",
+        "word": "Corbel",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɔːr.bəl/",
+        "trueDefinition": "A structural bracket of stone, timber, or brick projecting outward from a wall to carry the weight of a beam, arch, balcony, or roof above.",
+        "fakeDefinitions": [
+          "A curved bone burnisher used by bookbinders to crease damp leather snugly over raised cords.",
+          "A deep ruby pigment extracted from dried scale insects and glazed over Venetian velvet portraits.",
+          "A circular stone dovecote built into the sunny southern flank of a manor curtain wall.",
+          "A braided crimson cord threaded through heavy wax charters to keep their seals attached.",
+          "A small bell turret perched directly atop a monastery's refectory gable.",
+          "A miniature portrait medallion framed inside an oval bezel of carved boxwood."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_10",
+        "word": "Florilegium",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌflɔːr.ɪˈliː.dʒi.əm/",
+        "trueDefinition": "A curated medieval anthology of excerpts, sayings, or botanical illustrations—literally a gathering of flowers—compiled from earlier works.",
+        "fakeDefinitions": [
+          "A decorative mosaic pavement of colorful marble petals laid across a Roman villa atrium.",
+          "A gilded plaster wreath suspended from the central chandelier hook of a Baroque ballroom.",
+          "A pressed-flower varnish used by Tudor miniaturists to scent aristocratic portrait lockets.",
+          "A delicate wrought-iron balcony railing forged into intertwining rose and thistle vines.",
+          "A sunlit walled monastery conservatory built to overwinter rare medicinal herbs.",
+          "A carved sandstone rose window whose stone tracery radiates into twelve identical petals."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_11",
+        "word": "Impasto",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɪmˈpæs.toʊ/",
+        "trueDefinition": "A painting technique in which paint is laid onto a canvas or panel so thickly that visible brush or palette-knife marks stand out in relief.",
+        "fakeDefinitions": [
+          "A dense clay-and-straw plaster packed inside medieval half-timbered castle walls.",
+          "A thick starch paste boiled from rye flour to glue gilded leather onto wooden book boards.",
+          "A deep crimson priming ground applied to Renaissance wood panels before sketching in chalk.",
+          "A heavy bronze mold poured with molten wax to cast hollow architectural medallions.",
+          "A tight overlapping stonework pattern used to reinforce the base of coastal lighthouses.",
+          "An oily resinous putty used by restorers to fill wormholes in antique oak altarpieces."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_12",
+        "word": "Clerestory",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈklɪər.stɔːr.i/",
+        "trueDefinition": "An upper section of wall rising high above adjacent lower roofs, pierced with a row of windows to flood a grand interior space with daylight.",
+        "fakeDefinitions": [
+          "A quiet vaulted chamber tucked behind a cathedral library where monks proofread manuscripts.",
+          "An illustrated genealogical scroll hanging along the main stair landing of a noble house.",
+          "A transparent crystal lens set into a castle roof to project a noon sunbeam onto the floor.",
+          "The official ledger kept by a medieval guild clerk recording every mason's daily stone tally.",
+          "A narrow stone gallery encircling the exterior drum of a Renaissance cupola.",
+          "A clear chalk-and-glue undercoat brushed over raw linen before applying tempera paint."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_13",
+        "word": "Catchword",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkætʃ.wɜːrd/",
+        "trueDefinition": "A lone word printed in the bottom right margin of an early book page reproducing the first word of the following page to help binders sequence sheets.",
+        "fakeDefinitions": [
+          "A secret password carved discreetly onto the underside of a medieval castle drawbridge latch.",
+          "A gilded motto inscribed across the arched stone lintel above a monastery scriptorium door.",
+          "A notched iron hook on a printing press that locks the wooden chase securely in place.",
+          "An engraved ribbon banner held in the beak of a heraldic bird on an antique bookplate.",
+          "A brief Latin index slip glued to the fore-edge of a reference bible for rapid thumbing.",
+          "A tiny hidden signature painted into the shadow folds of a Baroque portrait's drapery."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_14",
+        "word": "Crocket",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkrɒk.ɪt/",
+        "trueDefinition": "A stylized, hook-shaped stone ornament of curling buds or foliage carved at regular intervals along the sloping ridges of Gothic spires, gables, or pinnacles.",
+        "fakeDefinitions": [
+          "A curved wrought-iron wall sconce forged to hold thick beeswax torches in castle halls.",
+          "A miniature ivory mallet used by medieval illuminators to tap fine gold foil flat.",
+          "A narrow wooden peg driven through mortised oak rafters to lock a roof truss together.",
+          "A coiled decorative flourish drawn by calligraphers at the trailing tail of a capital letter.",
+          "A hinged iron shutter bolted across the base of a portcullis groove to block tunneling.",
+          "A notched clay tile laid along the bottom eaves of a cathedral roof to slow sliding snow."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_15",
+        "word": "Chrestomathy",
+        "partOfSpeech": "noun",
+        "pronunciation": "/krɛˈstɒm.ə.θi/",
+        "trueDefinition": "A curated anthology of selected literary passages compiled specifically to assist students in mastering a language or scholarly subject.",
+        "fakeDefinitions": [
+          "The heraldic art of engraving aristocratic crests onto gilded silver book clasps.",
+          "A geometric grid overlaid on classical facades to verify harmonious window spacing.",
+          "A Renaissance manual detailing the exact chemical recipes for mixing permanent oil pigments.",
+          "The intricate gilded cresting of wrought iron running along the ridge of a slate château roof.",
+          "A method of restoring faded ink on ancient papyrus rolls using gentle steam vapors.",
+          "A carved timber choir screen pierced with diamond-shaped viewing lattices."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_16",
+        "word": "Oriel",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɔːr.i.əl/",
+        "trueDefinition": "A projecting upper-story bay window supported from beneath by stone corbels or wooden brackets rather than extending down to the ground.",
+        "fakeDefinitions": [
+          "A brilliant golden-yellow mineral pigment scraped from volcanic arsenic ore for manuscripts.",
+          "A circular brass chandelier fitted with twelve curved arms suspended over a banquet hall.",
+          "A small domed music pavilion tucked at the far end of an aristocratic walled garden.",
+          "A finely pleated vellum fan painted with mythological scenes and carried at court.",
+          "A vaulted subterranean aqueduct channeling spring water beneath a castle courtyard.",
+          "An engraved gold coin inset directly into the leather spine of a royal presentation Bible."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_17",
+        "word": "Hapax",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhæp.æks/",
+        "trueDefinition": "A word or expression that occurs only a single time across the entire surviving written record of a language, author, or corpus.",
+        "fakeDefinitions": [
+          "A heavy double-bladed stonecutter's adze used to dress rough limestone blocks flat.",
+          "A sharp triangular keystone wedged at the crown of a pointed Gothic doorway arch.",
+          "An archaic hexagonal brass inkwell mounted securely into a medieval scriptorium desk.",
+          "A rare woodblock print pulled as a single trial proof before the carved block is destroyed.",
+          "A narrow defensive ditch dug immediately outside the base of a fortified stone curtain wall.",
+          "A clear wax seal stamped with a bishop's signet ring to certify monastery land charters."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_18",
+        "word": "Rubrication",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌruː.brɪˈkeɪ.ʃən/",
+        "trueDefinition": "The medieval manuscript and early printing practice of adding headings, initial letters, or key passages in red ink for structure and emphasis.",
+        "fakeDefinitions": [
+          "The polishing of raw marble columns with oiled felt pads until their veins gleam.",
+          "A decorative bricklaying bond alternating deep red headers with pale limestone stretchers.",
+          "The gradual rust-colored staining that spreads across antique oil canvases stored in damp vaults.",
+          "A woodblock engraving technique using crosshatched grooves to simulate velvet drapery.",
+          "The waxing of stitched leather book spines with warm beeswax and Venetian turpentine.",
+          "A medieval stonemason's habit of marking completed ashlar blocks with red chalk tallies."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_19",
+        "word": "Tympanum",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɪm.pə.nəm/",
+        "trueDefinition": "The recessed semicircular or triangular wall surface framed directly above a doorway lintel and beneath an arch, often richly carved with relief sculpture.",
+        "fakeDefinitions": [
+          "A large calfskin parchment sheet stretched tight on a wooden drying hoop before scraping.",
+          "A cylindrical bronze water wheel installed beside a castle moat to power drawbridge gears.",
+          "A shallow domed plaster ceiling engineered to bounce choral music down into the nave.",
+          "A flat brass printing plate hammered thin for engraving finely shaded architectural maps.",
+          "A circular stained-glass oculus set high inside the western gable of an abbey barn.",
+          "A leather-covered wooden mallet used by bookbinders to hammer folded paper signatures flat."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_20",
+        "word": "Finial",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfɪn.i.əl/",
+        "trueDefinition": "A decorative vertical ornament crowning the uppermost peak of a roof gable, spire, pinnacle, pediment, or bedpost.",
+        "fakeDefinitions": [
+          "The final blank vellum leaf bound inside the back cover of a manuscript to shield the text.",
+          "A slender sable brush tapered to three hairs for painting eyelashes on ivory miniatures.",
+          "A delicate pale-blue glaze applied as the closing coat over porcelain tea caddies.",
+          "The polished iron locking pin securing the last timber shutter along a castle battlement.",
+          "A short decorative colophon flourish printed directly beneath the word Finis in early novels.",
+          "A narrow stone drip-edge cut beneath window sills to cast rainwater clear of the wall."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_21",
+        "word": "Triforium",
+        "partOfSpeech": "noun",
+        "pronunciation": "/traɪˈfɔːr.i.əm/",
+        "trueDefinition": "A shallow arched interior gallery set within the thickness of a cathedral's nave wall between the lower arcade arches and the upper clerestory windows.",
+        "fakeDefinitions": [
+          "A three-paneled hinged wooden altarpiece painted on both its interior and outer shutters.",
+          "A triangular courtyard formed where three diverging medieval castle walls converge.",
+          "A three-legged mahogany easel designed with weighted feet for painting outdoors on slopes.",
+          "A rare three-color woodcut technique requiring separate inked pearwood blocks per page.",
+          "A triple-arched stone bridge leading from a monastery gatehouse over a millrace.",
+          "A carved trefoil clover emblem stamped repeatedly into gilt-leather Victorian book spines."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_22",
+        "word": "Narthex",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈnɑːr.θɛks/",
+        "trueDefinition": "An enclosed entrance porch, lobby, or colonnaded vestibule running across the western front of an early Christian or Byzantine church.",
+        "fakeDefinitions": [
+          "A stiff hollow reed stalk sliced at an oblique angle to craft ancient calligraphy pens.",
+          "A vaulted stone treasury hidden beneath the floor tiles of a medieval cathedral apse.",
+          "A bitter resinous gum dissolved in vinegar to bind gold leaf to smooth parchment.",
+          "The pointed northern spire of a fortified abbey used as a lookout beacon tower.",
+          "A heavy bronze hinge strap forged into branching dragon tails across oak church doors.",
+          "A geometric labyrinth inlaid in black-and-white marble tiles down a sanctuary aisle."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_23",
+        "word": "Misericord",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌmɪz.ər.ɪˈkɔːrd/",
+        "trueDefinition": "A small, often whimsically carved wooden bracket on the underside of a hinged choir stall seat that lets standing clergy rest discreetly during long services.",
+        "fakeDefinitions": [
+          "A narrow stone charity hatch in an abbey gate wall through which bread was handed to travelers.",
+          "A solemn monochrome woodcut depicting weeping angels printed at the start of funeral sermons.",
+          "A padded leather wrist rest strapped to a medieval scribe's sleeve during winter copying.",
+          "A small private chantry chapel built into the outer thickness of a castle curtain wall.",
+          "A frayed hemp cord tied loosely around defective book sheets awaiting correction by a proofreader.",
+          "A dark olive-brown earth pigment favored by Flemish masters for painting monastic robes."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_24",
+        "word": "Sedilia",
+        "partOfSpeech": "noun",
+        "pronunciation": "/sɪˈdɪl.i.ə/",
+        "trueDefinition": "A set of three tiered stone seats recessed into the south wall of a church chancel for the presiding clergy during liturgical services.",
+        "fakeDefinitions": [
+          "Fine powdery chalk dust settled at the bottom of a Renaissance fresco painter's lime pit.",
+          "A delicate silk ribbon woven with silver thread to tie royal parchment scrolls closed.",
+          "A row of carved sandstone rain spouts lining the upper cornice of a Romanesque cloister.",
+          "The flat ornamental stone benches built around the rim of a classical courtyard fountain.",
+          "A calm, muted blue-gray wash applied beneath cloud formations in English watercolors.",
+          "The stacked wooden drying shelves inside a sixteenth-century paper mill's upper loft."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_25",
+        "word": "Hagioscope",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈheɪ.dʒi.ə.skoʊp/",
+        "trueDefinition": "A narrow, obliquely angled aperture cut through an interior medieval church wall so worshipers in a side aisle or chapel can see the high altar.",
+        "fakeDefinitions": [
+          "A jeweled brass viewing cylinder used by pilgrims to inspect tiny relics behind rock crystal.",
+          "A curved copper reflector positioned behind sanctuary candles to illuminate ceiling frescoes.",
+          "A magnifying glass set on a folding ivory tripod for examining miniature manuscript calligraphy.",
+          "An engraved gilded halo punched with radiating stars behind a saint's painted head.",
+          "A tall stone observatory spire erected atop a monastery library to calculate Easter dates.",
+          "A stained-glass kaleidoscope window assembled from leftover jewel-toned glass shards."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_26",
+        "word": "Oubliette",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌuː.bliˈɛt/",
+        "trueDefinition": "A secret medieval dungeon chamber whose only entrance or exit is a narrow trapdoor set high in its vaulted ceiling.",
+        "fakeDefinitions": [
+          "A delicate oval porcelain plaque painted with pastel pastoral scenes and inlaid into desks.",
+          "A tiny hidden drawer concealed inside the hollow gilded base of an antique lectern.",
+          "A crisp, translucent French tracing paper oiled with walnut oil for copying architectural plans.",
+          "A slender wrought-iron balcony projecting over the moat of a Loire Valley château.",
+          "A forgotten marginal draft sketch discovered glued inside the cardboard spine of an old book.",
+          "A small circular rose window pierced above the private chapel of a medieval French keep."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_27",
+        "word": "Barbican",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbɑːr.bɪ.kən/",
+        "trueDefinition": "A heavily fortified outer gateway or defensive outwork guarding the main approach to a castle bridge, gatehouse, or walled city.",
+        "fakeDefinitions": [
+          "A spiked wrought-iron rail running along the top ridge of a medieval library book press.",
+          "A heavy bearded copper engraving burin used to cut broad parallel shading lines in one stroke.",
+          "A crimson Moroccan goatskin leather tanned with sumac leaves for deluxe royal bookbindings.",
+          "A vaulted subterranean beer cellar carved directly into the bedrock beneath a castle keep.",
+          "A carved wooden gargoyle fashioned like a shaggy wild boar guarding a courtyard well.",
+          "A wide stone chimney hood cantilevered over a great hall hearth on twin carved brackets."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_28",
+        "word": "Bartizan",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbɑːr.tɪ.zæn/",
+        "trueDefinition": "A small, overhanging circular or polygonal corner watch-turret projecting outward from the upper wall of a medieval castle or fortified tower.",
+        "fakeDefinitions": [
+          "A richly woven tapestry runner hung vertically behind the high table of a banquet hall.",
+          "A serrated bronze plaster comb dragged across wet stucco to create wavy decorative bands.",
+          "A long-handled iron candle snuffer mounted on an oak pole to reach cathedral sconces.",
+          "A medieval guild craftsman specializing in casting decorative lead rain hoppers.",
+          "A diagonal timber strut bracing the underside of an overhanging Tudor plaster gable.",
+          "A thick handmade rag paper watermarked with a crossed-halberd emblem for royal decrees."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_29",
+        "word": "Merlon",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɜːr.lɒn/",
+        "trueDefinition": "One of the solid upright rectangular sections of stone parapet rising between the open firing notches along a castle battlement.",
+        "fakeDefinitions": [
+          "A deep midnight-blue oil pigment ground from roasted cobalt ore and clear glass.",
+          "A carved wooden hawk perched atop the gilded canopy of a knight's funeral monument.",
+          "A slender polished marble mullion dividing a tall Gothic lancet window in half.",
+          "A heavy brass printing roller wrapped in buckskin for spreading stiff ink evenly.",
+          "A shallow lead-lined roof trough designed to channel snowmelt away from spire timbers.",
+          "An embossed silver medallion fixed to the center of a medieval illuminated manuscript cover."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_30",
+        "word": "Embrasure",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɪmˈbreɪ.ʒər/",
+        "trueDefinition": "A splayed opening or loophole cut through a thick defensive stone wall, widening inward to give archers or gunners a broad field of aim.",
+        "fakeDefinitions": [
+          "A decorative bronze clasp shaped like clasped hands that fastens a heavy folio shut.",
+          "The blackened smoky patina deliberately applied to newly cast bronze sculptures with acid.",
+          "A warm burnt-orange terracotta tile glazed on one face to line Renaissance fireplace hearths.",
+          "A tightly fitted mortise joint where two arched cathedral ceiling ribs interlock.",
+          "A gilded floral border stamped continuously around the outer edge of a portrait frame.",
+          "The soft blurred halo created when charcoal lines are rubbed outward with a rolled paper stump."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_31",
+        "word": "Soffit",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsɒf.ɪt/",
+        "trueDefinition": "The exposed flat or recessed underside surface of an architectural overhang, arch, staircase, doorway lintel, or roof eaves.",
+        "fakeDefinitions": [
+          "A soft sheepskin dabber stuffed with wool used by etchers to press ink into engraved copper lines.",
+          "A cushioned velvet kneeling pad embroidered with gold thread for an aristocratic private pew.",
+          "A gentle warm gray chalk stick favored by portraitists for softening skin highlights.",
+          "A shallow plaster trough concealed behind ceiling cornices to hide dripping candle tallow.",
+          "A thin supple layer of inner calfskin pared fine enough to mend torn manuscript pages.",
+          "A decorative scalloped lead fringe hanging beneath the wooden eaves of an alpine chapel."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_32",
+        "word": "Architrave",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɑːr.kɪ.treɪv/",
+        "trueDefinition": "The lowest horizontal stone beam of a classical entablature resting directly atop the capitals of columns, or the molded frame surrounding a doorway or window.",
+        "fakeDefinitions": [
+          "A vaulted underground archive chamber built beneath a Renaissance palazzo for estate deeds.",
+          "A massive curved iron chain spanning a river beneath a fortified castle watergate.",
+          "A tiered wooden rack housing rolled architectural blueprints in a master mason's lodge.",
+          "The chief master builder appointed to supervise stone quarrying for a royal cathedral.",
+          "A wide semicircular wooden centering frame erected temporarily while laying arch bricks.",
+          "An illuminated frontispiece border depicting paired marble columns framing a book's title."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_33",
+        "word": "Metope",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɛt.ə.pi/",
+        "trueDefinition": "A square architectural panel—either plain or sculpted in relief—positioned between the grooved triglyphs along a classical Doric frieze.",
+        "fakeDefinitions": [
+          "A calibrated brass sighting rule used by Renaissance painters to transfer facial proportions.",
+          "A recessed oval stone medallion set into the center of a medieval castle gateway arch.",
+          "A fine metallic silver ink used to write ceremonial dedications on purple-dyed vellum.",
+          "A narrow covered passage linking a monastery chapter house to its infirmary cloister.",
+          "A carved ivory corner boss nailed onto leather ledger covers to prevent desk scratches.",
+          "A glazed terracotta roof tile molded with upturned ridges to seal overlapping seams."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_34",
+        "word": "Triglyph",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtraɪ.ɡlɪf/",
+        "trueDefinition": "A projecting rectangular stone tablet carved with three vertical channels, repeated at regular intervals along a classical Doric frieze.",
+        "fakeDefinitions": [
+          "A three-letter monogram ligature cast as a single block of lead type for royal charters.",
+          "A triangular carved stone water basin set into the corner of a medieval cloister garth.",
+          "A triple-pointed steel etching needle designed to draw three parallel shading lines at once.",
+          "A medieval cipher system that hides marginal commentary by shifting every third consonant.",
+          "A three-tiered Gothic stone pinnacle pierced with slender trefoil openings on each face.",
+          "An antique marble sun-clock displaying three angled faces calibrated to different seasons."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_35",
+        "word": "Pilaster",
+        "partOfSpeech": "noun",
+        "pronunciation": "/pɪˈlæs.tər/",
+        "trueDefinition": "A shallow, flat rectangular pier projecting slightly from a wall surface to give the classical decorative appearance of a column.",
+        "fakeDefinitions": [
+          "A smooth gypsum-and-marble-dust paste troweled onto walls to create gleaming faux stonework.",
+          "A heavy iron pestle used in an apothecary studio to grind raw mineral pigments fine.",
+          "A tall freestanding stone post beside a castle gate fitted with iron rings for tying horses.",
+          "A cylindrical tin canister with a wax-sealed lid used to transport rolled oil canvases.",
+          "A narrow spiral service staircase hidden inside the masonry thickness of a palace chimney.",
+          "A thick wooden press plate lined with felt for flattening damp woodblock prints."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_36",
+        "word": "Caryatid",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkær.iˈæt.ɪd/",
+        "trueDefinition": "A sculpted standing female figure serving as an architectural support column carrying an entablature or roof upon her head.",
+        "fakeDefinitions": [
+          "A spiral stone staircase built around a central hollow shaft that channels skylight downward.",
+          "A rich mahogany-brown wood stain boiled from crushed walnut hulls for antique picture frames.",
+          "A carved ivory bookmark topped with a miniature Classical lyre and silk tassel.",
+          "A curved bronze bracket supporting the overhanging reading shelf of a monastic pulpit.",
+          "An ornate inlaid marble tabletop depicting mythological nymphs circling a central compass rose.",
+          "A gilded plaster garland sculpted to drape gracefully between classical ballroom windows."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_37",
+        "word": "Volute",
+        "partOfSpeech": "noun",
+        "pronunciation": "/vəˈluːt/",
+        "trueDefinition": "A graceful spiral, scroll-like carved ornament forming the distinctive curling corners of an Ionic or Corinthian column capital.",
+        "fakeDefinitions": [
+          "A rolling oak library ladder fitted with brass wheels that glides along an upper track.",
+          "A swirling marbled endpaper pattern created by floating oil colors on gum-thickened water.",
+          "A vaulted circular stone ceiling pierced at its apex by an unglazed rain oculus.",
+          "A fine velvety charcoal powder dusted through pinpricked cartoons to transfer fresco designs.",
+          "A rotating iron weathervane shaped like an unfurled parchment scroll atop a turret.",
+          "A small leather-bound travel notebook sewn in a continuous accordion fold."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_38",
+        "word": "Stylobate",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈstaɪ.lə.beɪt/",
+        "trueDefinition": "The continuous flat upper step of a classical temple's stepped masonry platform upon which the outer row of columns directly stands.",
+        "fakeDefinitions": [
+          "A weighted bronze paperweight with a grooved channel for resting wet calligraphy styluses.",
+          "A narrow stone gutter carved around the perimeter of a Roman courtyard to catch roof runoff.",
+          "A sharp bone engraving point used to incise fine silver lettering into waxed slate tablets.",
+          "A slender vertical wooden rule calibrated in ancient cubits for laying out cathedral tiles.",
+          "An iron wall bracket projecting from a painter's easel to hold clean bristle brushes upright.",
+          "A low carved stone curb separating a medieval church choir from its surrounding side aisles."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_39",
+        "word": "Pendentive",
+        "partOfSpeech": "noun",
+        "pronunciation": "/pɛnˈdɛn.tɪv/",
+        "trueDefinition": "One of four curved triangular sections of masonry vaulting that transition a square architectural space smoothly upward to support a circular dome.",
+        "fakeDefinitions": [
+          "A hanging carved oak boss suspended like a stalactite from the center of a Tudor ceiling.",
+          "A weighted plumb bob hung from a cathedral ridge beam to check wall alignment during building.",
+          "A teardrop-shaped stained-glass medallion hung by lead wires inside a library window.",
+          "A small companion painting commissioned to hang symmetrically beside a matching landscape.",
+          "A dangling leather bookmark weighted with a tiny cast-pewter acorn to hold heavy pages flat.",
+          "An overhanging stone latrine chute cantilevered outward above a castle's outer dry moat."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_40",
+        "word": "Squinch",
+        "partOfSpeech": "noun",
+        "pronunciation": "/skwɪntʃ/",
+        "trueDefinition": "A small diagonal arch or stepped series of corbeled arches built across the upper corners of a square tower or room to support an octagonal or circular dome.",
+        "fakeDefinitions": [
+          "A narrow slit cut beside a castle main gate so the porter can inspect visitors unseen.",
+          "A cramped wooden bookbinding clamp tightened with wooden wedges while spine glue dries.",
+          "A painterly trick of narrowing the eyes through a dark glass lens to judge tonal contrast.",
+          "A tiny bent-metal chisel used by woodcarvers to scoop tight recessed curls in oak foliage.",
+          "A subtle optical pinch built into classical columns so they do not appear swollen at mid-height.",
+          "A low arched stone crawlway linking a castle cellar directly to an exterior escape sally port."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_41",
+        "word": "Sfumato",
+        "partOfSpeech": "noun",
+        "pronunciation": "/sfuːˈmɑː.toʊ/",
+        "trueDefinition": "A Renaissance oil-painting technique of blending tones and hues with imperceptible, smoky transitions so that harsh outlines dissolve softly.",
+        "fakeDefinitions": [
+          "A dark soot-based ink collected by holding chilled porcelain plates above burning tallow lamps.",
+          "A smoked-glass studio skylight installed in northern ateliers to diffuse harsh midday glare.",
+          "A warm gray lime-and-ash mortar brushed between bricks to weather a newly built garden folly.",
+          "A delicate silver-gray patina created on antique pewter candlesticks by burning sulfur wood.",
+          "A medieval method of fumigating leather-bound monastery manuscripts over burning juniper boughs.",
+          "A wispy carved marble cloud bank sculpted beneath the feet of Baroque ceiling angels."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_42",
+        "word": "Tenebrism",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɛn.ə.brɪz.əm/",
+        "trueDefinition": "A dramatic Baroque painting style defined by intense, theatrical shafts of light illuminating figures against enveloping pitch-black shadows.",
+        "fakeDefinitions": [
+          "A medieval architectural preference for building castle dungeons ten paces beneath the moat bed.",
+          "The gradual darkening of unvarnished walnut bookcases when polished repeatedly with beeswax.",
+          "A somber style of funerary brass engraving using exclusively deep black bitumen inlay.",
+          "The monastic tradition of extinguishing library choir candles one by one during winter vespers.",
+          "A murky brown pigment distilled from ancient crushed peat bogs and used for underdrawings.",
+          "A recessed dark-stained timber coffered ceiling popular in seventeenth-century Spanish libraries."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_43",
+        "word": "Encaustic",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɛnˈkɔː.stɪk/",
+        "trueDefinition": "An ancient painting method using heated beeswax mixed with dry colored pigments applied to wood or plaster and fused permanently with heat.",
+        "fakeDefinitions": [
+          "A sharp acidic bath poured over limestone reliefs to artificially weather crisp chisel marks.",
+          "A glazed ceramic floor tile fired twice until its metallic luster mimics beaten bronze.",
+          "A heat-resistant firebrick lining mortared inside the vaulted baking ovens of a castle keep.",
+          "A biting copper-plate engraving technique that eats deep ragged grooves using nitric vapor.",
+          "A scorched-wood decorative craft produced by branding Latin proverbs onto oak lectern lids.",
+          "A bitter gall-nut ink prized by medieval scribes because it burns irreversibly into vellum."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_44",
+        "word": "Sgraffito",
+        "partOfSpeech": "noun",
+        "pronunciation": "/zɡrəˈfiː.toʊ/",
+        "trueDefinition": "A decorative art technique in which an upper layer of plaster, ceramic slip, or paint is deliberately scratched away to reveal a contrasting color beneath.",
+        "fakeDefinitions": [
+          "A quick preliminary architectural sketch jotted in red chalk directly onto a fresh courtyard wall.",
+          "A carved Venetian wooden picture frame gilded over thick swirls of combed white gesso.",
+          "A jagged decorative roofline of stepped brick gables popular in Renaissance northern Italy.",
+          "A gritty sandstone sharpening block used by printmakers to hone curved woodblock gouges.",
+          "A rapid shorthand calligraphy script developed by Florentine merchants for accounting ledgers.",
+          "A mottled fresco glaze sponged with sea sponges to imitate veined green marble panels."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_45",
+        "word": "Craquelure",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkræk.əˈlʊər/",
+        "trueDefinition": "The fine network of tiny surface cracks that forms naturally over time across the dried paint and varnish of an aged oil painting or glazed ceramic.",
+        "fakeDefinitions": [
+          "A crisp, pleated ribbon border carved in relief along the edges of Rococo stone mantelpieces.",
+          "The dry rustling sound made by freshly sized cotton rag paper when turned rapidly.",
+          "A sparkling crushed-quartz sand scattered onto wet oil skies to make painted stars glint.",
+          "A delicate mosaic repair method that fills fractured antique marble with tinted beeswax.",
+          "A narrow vertical fissure deliberately left in stone castle parapets to allow thermal expansion.",
+          "An ornate scalloped leather fringe glued beneath the shelves of Victorian library bookcases."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_46",
+        "word": "Duodecimo",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌdjuː.əˈdɛs.ɪ.moʊ/",
+        "trueDefinition": "A compact historical book format made by folding each printed sheet of paper into twelve leaves, creating twenty-four small pages per gathering.",
+        "fakeDefinitions": [
+          "A twelve-sided vaulted chapter house supported by a single central pillar of polished marble.",
+          "A set of twelve matching carved mahogany chairs arranged along a Renaissance gallery hall.",
+          "A color-mixing wheel divided into twelve wedge segments used by eighteenth-century miniaturists.",
+          "A twelve-stringed gilded lute carved into the stone frieze above a palace music room.",
+          "An illuminated liturgical calendar devoting one full gold-leaf miniature to each month.",
+          "A cast-iron printing chase divided into twelve identical compartments for setting tiny prayer cards."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_47",
+        "word": "Deckle",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdɛk.əl/",
+        "trueDefinition": "The removable wooden frame used in handmade papermaking, or the soft, feathery, slightly uneven edge it leaves around a sheet of fine book paper.",
+        "fakeDefinitions": [
+          "A tiered wooden painter's box fitted with sliding trays for glass vials of dry mineral pigments.",
+          "A narrow elevated timber catwalk running directly behind the stone crenellations of a castle wall.",
+          "A small brass wheel engraved with tiny dots used by bookbinders to roll gilded lines on leather.",
+          "A decorative diamond-patterned shingle arrangement nailed across the flared base of a spire.",
+          "A hinged wooden cover clamped over an unused woodblock to keep its carved surface from warping.",
+          "A double-layered linen dust jacket stitched over rare monastery manuscripts before travel."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_48",
+        "word": "Pilcrow",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɪl.kroʊ/",
+        "trueDefinition": "The typographic paragraph mark (¶), historically drawn in colored ink by scribes and later cast in metal type to signal a new section of text.",
+        "fakeDefinitions": [
+          "A stout iron crowbar with a forked tip used by castle stonemasons to lever heavy lintels.",
+          "A carved raven figure perched atop the gable ridge of a northern medieval guildhall.",
+          "A small leather pillow stuffed with bran on which antique engravers rest rotating copper plates.",
+          "A decorative iron finial twisted into a tight spiral atop a Renaissance courtyard gatepost.",
+          "A hooked brass needle used by bookbinders to draw waxed linen thread through folded signatures.",
+          "A dark crow-black ink compounded from charred ivory shavings and gum arabic."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_49",
+        "word": "Obelus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɒb.ə.ləs/",
+        "trueDefinition": "A dagger-like or division-shaped critical mark historically placed in manuscript margins by ancient scholars to flag doubtful, corrupted, or spurious passages.",
+        "fakeDefinitions": [
+          "A slender four-sided stone spire erected at the exact center of a classical garden courtyard.",
+          "A long iron spit needle mounted inside a cathedral candle cabinet for trimming high wicks.",
+          "A bronze coin stamped with a builder's crest and cemented beneath a castle's cornerstone.",
+          "A narrow vertical ventilation shaft cut behind damp fresco walls to draw away moisture.",
+          "A tapered bone folder tipped with silver for lifting delicate sheets of gold leaf.",
+          "An oval portrait frame carved from a single solid slab of blackened bog oak."
+        ],
+        "deckId": "pack_en_arts"
+      },
+      {
+        "id": "en_art_50",
+        "word": "Manicule",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmæn.ɪ.kjuːl/",
+        "trueDefinition": "A tiny drawn or printed symbol of a pointing hand with an extended index finger placed in book margins to direct attention to a notable passage.",
+        "fakeDefinitions": [
+          "A miniature iron handcuff motif sculpted into the archway above a medieval town courthouse.",
+          "A finely articulated wooden artist's mannequin hand posed on a desktop to study finger lighting.",
+          "A decorative hinged brass handle riveted to the spine of an oversized choral songbook.",
+          "A small leather thimble worn over a scribe's thumb to keep skin oils off clean parchment.",
+          "A narrow stone handrail carved directly into the curved outer wall of a spiral castle stair.",
+          "A delicate silver clip attached to a painter's palette to hold small glass turpentine cups."
+        ],
+        "deckId": "pack_en_arts"
+      }
+    ]
+  }
+}

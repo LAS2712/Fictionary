@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_global",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_global",
+    "name": "Worldly Loanwords & Travel",
+    "description": "Untranslatable feelings, cultural rituals, and unexpected loanwords borrowed from around the globe.",
+    "emoji": "🌍",
+    "accentColorIndex": 6,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_gl_01",
+        "word": "Tsundoku",
+        "partOfSpeech": "noun",
+        "pronunciation": "/tsʊnˈdoʊ.kuː/",
+        "trueDefinition": "The habit of acquiring books and letting them pile up unread around the house.",
+        "fakeDefinitions": [
+          "A traditional folding bamboo rack used to dry calligraphy brushes after rinsing.",
+          "The ceremonial bowing sequence exchanged by sumo referees before a tournament.",
+          "A coastal mountain fog that drifts inland over tea plantations before sunrise.",
+          "A small brass weight placed on kimono hems to keep them straight while sewing.",
+          "The soft drumming rhythm played on wooden clappers to announce a noodle vendor.",
+          "A seasonal tax historically levied on salt merchants crossing provincial bridges."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_02",
+        "word": "Sobremesa",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsoʊ.brəˈmeɪ.sə/",
+        "trueDefinition": "The unhurried time spent lingering and conversing at the table after a meal has ended.",
+        "fakeDefinitions": [
+          "A hand-painted ceramic trivet designed to hold a steaming iron paella pan.",
+          "A traditional Andalusian lace runner laid diagonally across a wedding banquet table.",
+          "The practice of reserving the best seat in a tavern for the oldest local resident.",
+          "A chilled almond and garlic soup served exclusively during August harvest festivals.",
+          "A small silver bell rung by a host to signal that the main course is ready.",
+          "An upper wooden shelf built above a farmhouse hearth for curing dried peppers."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_03",
+        "word": "Kummerspeck",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkʊm.ər.ʃpɛk/",
+        "trueDefinition": "Excess body weight gained from emotional overeating during periods of stress or heartbreak.",
+        "fakeDefinitions": [
+          "A dense smoked pork loaf seasoned with juniper berries and caraway seeds.",
+          "A thick layer of soot scraped from alpine chimneys at the end of winter.",
+          "The petty grudge held by a guild master against a former apprentice.",
+          "A heavy greaseproof paper used by Bavarian butchers to wrap cured sausages.",
+          "The stubborn frost that clings to shady stone rooftops well into April.",
+          "A worn leather apron patched repeatedly by generations of village blacksmiths."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_04",
+        "word": "Komorebi",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkoʊ.mɔːˈreɪ.bi/",
+        "trueDefinition": "Dappled sunlight filtering softly through the moving leaves of trees.",
+        "fakeDefinitions": [
+          "A miniature cedar shrine built beside a mountain footpath for tired travelers.",
+          "The faint crackling sound made by charcoal embers cooling inside a brazier.",
+          "A woven straw sandal fitted with raised wooden cleats for muddy rice paddies.",
+          "The brief calm between two autumn typhoons along the southern coast.",
+          "A delicate green glaze achieved by firing stoneware with crushed pine ash.",
+          "A polite formal greeting reserved for meeting a neighbor after a long illness."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_05",
+        "word": "Utepils",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈuː.tə.pɪls/",
+        "trueDefinition": "A beer enjoyed outdoors, especially on the first sunny, warm day of spring.",
+        "fakeDefinitions": [
+          "A wooden snow shovel with a curved birch handle used to clear cabin roofs.",
+          "A brisk coastal breeze that blows off Norwegian fjords at dusk.",
+          "A salted herring dish traditionally packed into tin canisters for mountain hikes.",
+          "A knitted woolen wristband worn by North Sea fishermen under oilskin sleeves.",
+          "The brief golden twilight that lingers above the horizon during midsummer.",
+          "A carved pine stool placed beside a sauna doorway for cooling off between rounds."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_06",
+        "word": "Saudade",
+        "partOfSpeech": "noun",
+        "pronunciation": "/saʊˈdɑː.də/",
+        "trueDefinition": "A deep, bittersweet feeling of melancholic longing for someone or something absent.",
+        "fakeDefinitions": [
+          "A slow twelve-string guitar tuning favored by street musicians in Lisbon.",
+          "A glazed blue-and-white ceramic tile inlaid above the lintel of a coastal doorway.",
+          "A dry Atlantic wind that brings fine sea spray miles inland before a storm.",
+          "A spiced quince paste cut into diamond squares and served with sheep cheese.",
+          "The ceremonial toast offered to sailors on the eve of a long ocean voyage.",
+          "A narrow cobblestone staircase linking two terraced hillside neighborhoods."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_07",
+        "word": "Waldeinsamkeit",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈvɑːlt.aɪn.zɑːm.kaɪt/",
+        "trueDefinition": "The tranquil, deeply introspective feeling of being completely alone in the woods.",
+        "fakeDefinitions": [
+          "An ancient forestry law prohibiting the felling of oak trees during nesting season.",
+          "A steep mossy clearing where wild boar gather to forage for fallen acorns.",
+          "A timber lookout tower erected along border ridges to spot distant fires.",
+          "The crisp resinous scent released by spruce needles after a summer thunderstorm.",
+          "A folk belief that whistling under pine trees summons mischievous woodland spirits.",
+          "A carved antler button traditionally sewn onto Austrian hunting jackets."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_08",
+        "word": "Flaneur",
+        "partOfSpeech": "noun",
+        "pronunciation": "/flæˈnɜːr/",
+        "trueDefinition": "An unhurried urban stroller who wanders city streets as a detached, observant connoisseur.",
+        "fakeDefinitions": [
+          "A narrow iron balcony designed solely for displaying potted geraniums.",
+          "A theatrical critic who attends opening nights exclusively from the cheapest gallery.",
+          "A thin caramelized pastry dusted with powdered sugar and orange zest.",
+          "A pocket-sized brass telescope used by Parisian opera-goers in the nineteenth century.",
+          "An apprentice lamplighter assigned to patrol riverside bridges after midnight.",
+          "A silk neckerchief tied in a loose double knot to conceal a frayed shirt collar."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_09",
+        "word": "Fika",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfiː.kə/",
+        "trueDefinition": "A deliberate daily ritual of pausing to share coffee, pastries, and conversation with others.",
+        "fakeDefinitions": [
+          "A small birchwood sled pulled by hand to haul firewood across frozen lakes.",
+          "A woven rag rug traditionally laid down the center of a farmhouse hallway.",
+          "The formal whistle blown by ferry captains when entering an archipelago harbor.",
+          "A fermented lingonberry tonic drunk in winter to ward off seasonal colds.",
+          "A curved copper ladle used for skimming cream from fresh morning milk.",
+          "A brief neighborhood auction held outdoors whenever a summer cottage changes hands."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_10",
+        "word": "Meraki",
+        "partOfSpeech": "noun",
+        "pronunciation": "/mɛˈrɑː.ki/",
+        "trueDefinition": "The act of pouring one's soul, creativity, and wholehearted love into one's work.",
+        "fakeDefinitions": [
+          "A tiny stone courtyard shaded by grapevines behind an Aegean taverna.",
+          "A copper stovetop pot with a long handle used for brewing thick cardamom coffee.",
+          "A lively circle dance performed by island fishermen after a bountiful catch.",
+          "A wild mountain oregano harvested only on rocky slopes above a thousand meters.",
+          "The gentle afternoon lull when village shutters are closed against the summer heat.",
+          "A string of polished amber beads clicked rhythmically between the fingers."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_11",
+        "word": "Tiffin",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɪf.ɪn/",
+        "trueDefinition": "A light midday meal or the stacked, latched metal lunchbox used to transport it.",
+        "fakeDefinitions": [
+          "A sheer cotton awning stretched across a veranda to filter harsh midday glare.",
+          "A narrow brass ticket punch used by colonial railway conductors on mountain routes.",
+          "A fragrant syrup steeped with rose petals and crushed fennel seeds.",
+          "A brief afternoon shower that cools dusty streets just before market closing.",
+          "A folding cane stool carried by botanical sketchers on Himalayan expeditions.",
+          "A ledger book used by spice brokers to log daily auction prices at port."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_12",
+        "word": "Sitzfleisch",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈzɪts.flaɪʃ/",
+        "trueDefinition": "The stubborn stamina and patience to remain seated and see a long, tedious task through.",
+        "fakeDefinitions": [
+          "A heavily padded velvet cushion strapped onto wooden stagecoach benches.",
+          "A slow-braised beef flank simmered in dark beer and pickled mustard seeds.",
+          "The cramped stiffness felt in one's legs after an overnight Alpine train journey.",
+          "A traditional Viennese coffeehouse regular who occupies the same corner booth daily.",
+          "A thick felt saddlecloth designed to prevent chafing during cavalry marches.",
+          "A jovial tavern game in which contestants try to stay motionless while balancing mugs."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_13",
+        "word": "Kintsugi",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kɪnˈtsuː.ɡi/",
+        "trueDefinition": "The traditional art of mending broken pottery with lacquer dusted with powdered gold.",
+        "fakeDefinitions": [
+          "A ceremonial silk sash tied around a wooden bridge post to bless a new village.",
+          "A fine bamboo sieve used to whisk ceremonial green tea to an even froth.",
+          "The intricate interlocking joint used by temple carpenters without metal nails.",
+          "A delicate silver hairpin shaped like a blooming plum branch.",
+          "A nocturnal lantern parade held along riverbanks during the autumn equinox.",
+          "A miniature iron anvil used by swordsmiths to inlay family crests onto hilts."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_14",
+        "word": "Shinrin-yoku",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌʃɪn.rɪnˈjoʊ.kuː/",
+        "trueDefinition": "The restorative practice of immersing oneself calmly in the atmosphere of a forest.",
+        "fakeDefinitions": [
+          "A hot mineral footbath infused with crushed cedar bark and bitter orange peel.",
+          "The seasonal pruning of moss gardens using tiny curved iron shears.",
+          "A quiet mountain inn that serves exclusively foraged mushrooms and wild greens.",
+          "A traditional paper umbrella oiled with camellia extract to resist heavy snow.",
+          "The morning mist that rises off bamboo groves after an early spring frost.",
+          "A wooden wind chime carved from hollow cypress to ward off garden birds."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_15",
+        "word": "Boketto",
+        "partOfSpeech": "noun",
+        "pronunciation": "/boʊˈkɛt.toʊ/",
+        "trueDefinition": "The act of gazing vacantly into the distance without thinking about anything in particular.",
+        "fakeDefinitions": [
+          "A pocket-sized lacquerware box used to carry dried plum lozenges on journeys.",
+          "A small paper lantern hung outside a teahouse to indicate fresh sweets are ready.",
+          "The crisp folded corner of a napkin signaling that a guest has finished dining.",
+          "A rustic clay bottle stoppered with twisted straw for storing homemade rice vinegar.",
+          "A brief melodic pause struck on a shamisen between two narrative verses.",
+          "A wooden clog worn strictly indoors by apprentice bathhouse attendants."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_16",
+        "word": "Wabi-sabi",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌwɑː.biˈsɑː.bi/",
+        "trueDefinition": "An aesthetic worldview centered on accepting and finding quiet beauty in imperfection and impermanence.",
+        "fakeDefinitions": [
+          "A pungent root condiment grated fresh over chilled buckwheat noodles.",
+          "A double-sided calligraphy scroll hung differently in summer and winter.",
+          "A strict tea-house rule forbidding discussion of politics or commerce indoors.",
+          "A braided hemp rope hung across shrine gateways to mark sacred ground.",
+          "The gentle tapping rhythm made by bamboo water-rockers in Zen courtyards.",
+          "A woven rush mat edged with indigo brocade used for seating honored elders."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_17",
+        "word": "Ikigai",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌiː.kiˈɡaɪ/",
+        "trueDefinition": "A deeply motivating sense of purpose that gives a person reason to wake up each day.",
+        "fakeDefinitions": [
+          "A carved coral pendant worn by Okinawan divers for safe passage through reefs.",
+          "A small courtyard pond stocked with carp to reflect morning light into a study.",
+          "A fermented soybean paste aged in cedar barrels for more than five winters.",
+          "The formal bow exchanged between master and student on the first day of spring.",
+          "A hand-stitched cotton quilt stuffed with raw silk floss for elderly family members.",
+          "A brief twilight breeze that cools coastal villages after sunset."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_18",
+        "word": "Hygge",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhjuː.ɡə/",
+        "trueDefinition": "A quality of cozy conviviality and warm contentment found in simple, comforting moments.",
+        "fakeDefinitions": [
+          "A dense rye sourdough loaf baked inside a lidded cast-iron pot.",
+          "A high-backed wooden settle bench positioned to block drafts beside a hearth.",
+          "A brass candle snuffer shaped like a tiny Viking ship.",
+          "A coastal sea fog that settles over Baltic islands during late November.",
+          "A thick sheepskin boot liner worn by postal carriers on winter rounds.",
+          "A traditional card game played with hazelnuts instead of coins during December."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_19",
+        "word": "Lagom",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈlɑː.ɡɒm/",
+        "trueDefinition": "Balanced, moderate, and well-proportioned—neither too much nor too little, just right.",
+        "fakeDefinitions": [
+          "Tasting faintly of juniper smoke and wild cloudberries.",
+          "Built from interlocking pine logs without mortar or iron nails.",
+          "Reluctant to speak openly with strangers until formally introduced.",
+          "Weathered to a pale silver patina by salt spray and winter wind.",
+          "Worn thin along the edges from decades of careful daily handling.",
+          "Scheduled strictly according to the rising and setting of the winter sun."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_20",
+        "word": "Sisu",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsiː.suː/",
+        "trueDefinition": "Stoic determination, grit, and quiet resilience summoned in the face of extreme adversity.",
+        "fakeDefinitions": [
+          "A bundle of fragrant silver-birch twigs whisked gently across the skin in a sauna.",
+          "A shallow wooden drinking cup carved from a single gnarled birch burl.",
+          "A freezing north wind that sweeps across snowbound lakes in January.",
+          "A tart blackcurrant liquor infused with spruce tips and honey.",
+          "A pair of wide ash-wood skis waxed with pine tar for deep powder.",
+          "The hushed blue light that fills subarctic skies just before the polar night."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_21",
+        "word": "Fernweh",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfɛərn.veɪ/",
+        "trueDefinition": "A bittersweet ache or intense homesickness for distant places one has never visited.",
+        "fakeDefinitions": [
+          "A sudden dizzy spell brought on by descending a steep alpine cableway.",
+          "A tall brass weathervane mounted atop Bavarian town halls to track mountain gales.",
+          "The pale golden haze that settles over river valleys during Indian summer.",
+          "A leather travel trunk reinforced with riveted ashwood slats for ocean liners.",
+          "A melancholy folk ballad traditionally sung by emigrants boarding steamships.",
+          "The faint echo of distant cowbells carrying across a silent mountain pass."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_22",
+        "word": "Torschlusspanik",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɔːr.ʃlʊsˌpɑː.nɪk/",
+        "trueDefinition": "The anxious fear that time is running out and life's opportunities are closing.",
+        "fakeDefinitions": [
+          "The frantic rush of medieval merchants to reach city walls before the curfew bell.",
+          "A sudden electrical blackout triggered by overloading an old railway signal box.",
+          "The superstition that leaving a cellar door unlatched invites winter frost indoors.",
+          "A loud wooden rattle spun by town watchmen to warn of approaching floods.",
+          "A steep penalty fee charged to stagecoaches arriving late at border tollgates.",
+          "The brief panic of an orchestra conductor when a soloist turns two pages at once."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_23",
+        "word": "Verschlimmbessern",
+        "partOfSpeech": "verb",
+        "pronunciation": "/fɛərˈʃlɪm.bɛs.ərn/",
+        "trueDefinition": "To accidentally make something worse while sincerely attempting to improve it.",
+        "fakeDefinitions": [
+          "To barter stubbornly over a single copper coin purely for the thrill of haggling.",
+          "To repack an entire suitcase three times before leaving for a weekend trip.",
+          "To disguise stale rye bread by toasting it in clarified butter and garlic.",
+          "To mend a cracked ceramic pitcher using boiled milk and iron staples.",
+          "To exaggerate the steepness of a mountain hike when retelling it at a tavern.",
+          "To polish antique brass fittings so aggressively that the original engraving disappears."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_24",
+        "word": "Luftschloss",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈlʊft.ʃlɒs/",
+        "trueDefinition": "An impractical daydream or grand, unrealistic fantasy built entirely on thin air.",
+        "fakeDefinitions": [
+          "A small brass vent installed in tiled parlor stoves to regulate chimney draft.",
+          "An ornate timber gazebo perched precariously on a rocky vineyard terrace.",
+          "A mechanical padlock opened by blowing compressed air into a concealed nozzle.",
+          "A towering cumulus cloud formation that signals dry afternoon heat over plains.",
+          "A delicate meringue tart baked hollow and filled with whipped kirsch cream.",
+          "A lightweight canvas tent suspended between pine trunks by alpine mountaineers."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_25",
+        "word": "Fremdschämen",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfrɛmt.ʃeɪ.mən/",
+        "trueDefinition": "Secondhand embarrassment felt acutely on behalf of someone else's awkward or foolish behavior.",
+        "fakeDefinitions": [
+          "The polite custom of gifting a small loaf of salt bread to a newly arrived neighbor.",
+          "A mild distrust of foreign currencies displayed by rural innkeepers.",
+          "The awkward silence that falls over a train compartment when someone sneezes loudly.",
+          "A traditional carnival mask painted with exaggerated expressions of astonishment.",
+          "The nervous habit of checking one's passport repeatedly while waiting at customs.",
+          "A quiet boast disguised as a complaint about the high cost of travel."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_26",
+        "word": "Stammtisch",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈʃtɑːm.tɪʃ/",
+        "trueDefinition": "An informal, regularly scheduled gathering of friends around a reserved table at a local tavern.",
+        "fakeDefinitions": [
+          "A heavy oak butcher's block carved from a single cross-section of tree trunk.",
+          "A carved wooden sign listing the lineage of a brewery's founding masters.",
+          "A folding camp table issued to nineteenth-century Prussian cartographers.",
+          "The ceremonial first barrel of autumn beer tapped by a town's mayor.",
+          "A notched wooden tally stick used to track unpaid drinks over a calendar month.",
+          "A narrow wall bench upholstered in dark green felt for waiting railway passengers."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_27",
+        "word": "Dépaysement",
+        "partOfSpeech": "noun",
+        "pronunciation": "/deɪ.peɪ.izˈmɒ̃/",
+        "trueDefinition": "The disorienting yet exhilarating sensation of being out of one's element in an unfamiliar place.",
+        "fakeDefinitions": [
+          "The legal process of forfeiting ancestral farmland to pay overdue municipal taxes.",
+          "A rustic style of landscape painting depicting abandoned stone mills at twilight.",
+          "The gradual loss of a regional accent after decades spent living in the capital.",
+          "A diplomatic allowance paid to envoys stationed in hardship posts abroad.",
+          "The act of clearing winter brush and stones from terraced olive groves.",
+          "A wistful literary genre celebrating idealized childhood summers in the countryside."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_28",
+        "word": "Retrouvailles",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌrɛt.ruːˈvaɪ/",
+        "trueDefinition": "The heartfelt joy and emotional rush of reuniting with someone after a long separation.",
+        "fakeDefinitions": [
+          "A small lost-and-found kiosk operated beside major Parisian railway platforms.",
+          "Antique silverware salvaged from estate sales and re-engraved with new monograms.",
+          "The sudden rediscovery of a forgotten shortcut while wandering an old city.",
+          "A traditional Breton folk song sung when fishing fleets return safely to harbor.",
+          "The archival registry of missing heirlooms kept by French provincial notaries.",
+          "A late-autumn harvest of stray grapes left behind on the vine after main picking."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_29",
+        "word": "Terroir",
+        "partOfSpeech": "noun",
+        "pronunciation": "/tɛrˈwɑːr/",
+        "trueDefinition": "The complete natural environment—soil, climate, and topography—that imparts distinct character to a crop.",
+        "fakeDefinitions": [
+          "A low dry-stone wall built along hillside vineyards to prevent spring mudslides.",
+          "A pointed iron spade designed specifically for lifting clay clods around vine roots.",
+          "An underground vaulted limestone cellar where cider barrels mature undisturbed.",
+          "A tax collector historically authorized to appraise rural harvests on behalf of a duke.",
+          "The fine mineral sediment that settles at the bottom of unfiltered red wine.",
+          "A regional dialect spoken only by shepherds in isolated mountain valleys."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_30",
+        "word": "Duende",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdwɛn.deɪ/",
+        "trueDefinition": "A heightened, mysterious force of raw passion, soul, and authenticity in art or performance.",
+        "fakeDefinitions": [
+          "A curved bone castanet carved slightly smaller for the dancer's left hand.",
+          "A narrow iron shutter hinged inside a Spanish window to admit cool night breezes.",
+          "A bitter wild chicory roasted and brewed as a coffee substitute in southern villages.",
+          "The sharp wooden heel block fitted onto traditional flamenco boots for resonance.",
+          "A nocturnal street serenader who accompanies ballads on a small ten-string lute.",
+          "A sudden warm gust that whirls dust across an empty bullring before dusk."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_31",
+        "word": "Estrenar",
+        "partOfSpeech": "verb",
+        "pronunciation": "/ˌɛs.trəˈnɑːr/",
+        "trueDefinition": "To wear, use, or debut something brand-new for the very first time.",
+        "fakeDefinitions": [
+          "To stretch a freshly tanned leather wineskin over a wooden drying frame.",
+          "To greet a traveling stranger by offering a small glass of chilled sherry.",
+          "To rehearse a guitar solo quietly in the wings before stepping onstage.",
+          "To break open a clay piggy bank on New Year's Eve for good fortune.",
+          "To whitewash the exterior walls of a courtyard ahead of Easter week.",
+          "To bargain playfully with a street florist over the last bunch of carnations."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_32",
+        "word": "Madrugada",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌmɑː.druːˈɡɑː.də/",
+        "trueDefinition": "The quiet, liminal hours of the very early morning between midnight and dawn.",
+        "fakeDefinitions": [
+          "A thick woolen shawl embroidered with crimson poppies for cool desert nights.",
+          "The first batch of hot churros fried each morning to test the oil temperature.",
+          "A slow processional march played on muffled snare drums through lantern-lit plazas.",
+          "A deep terracotta water jug buried in sand to keep drinking water cool.",
+          "The legal curfew once enforced on coastal taverns during pirate raids.",
+          "A dew-soaked meadow where wild saffron crocuses bloom for only one week."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_33",
+        "word": "Querencia",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kəˈrɛn.si.ə/",
+        "trueDefinition": "A cherished place where one feels completely safe, grounded, and able to draw inner strength.",
+        "fakeDefinitions": [
+          "A formal written petition presented to a town council requesting a new fountain.",
+          "A delicate silver filigree comb passed down from grandmother to granddaughter.",
+          "The nostalgic habit of keeping ticket stubs from every train journey ever taken.",
+          "A sweet anise-flavored biscuit dipped into hot chocolate on rainy Sundays.",
+          "A quiet shady alcove built into the thick stone walls of a monastery cloister.",
+          "A polite white lie told to spare a host's feelings about an overcooked supper."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_34",
+        "word": "Cafuné",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkɑː.fuːˈneɪ/",
+        "trueDefinition": "The tender gesture of gently running one's fingers through a loved one's hair.",
+        "fakeDefinitions": [
+          "A miniature porcelain demitasse cup served alongside a tumbler of sparkling water.",
+          "A breezy striped cotton hammock woven in northeastern coastal towns.",
+          "A syncopated hand-clapping pattern used to start an impromptu samba circle.",
+          "The warm midday nap taken after a heavy Sunday stew of black beans.",
+          "A small roadside coffee stand built out of salvaged brightly painted shutters.",
+          "A sweet caramelized coconut candy wrapped in twisted wax paper."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_35",
+        "word": "Sprezzatura",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsprɛt.səˈtʊər.ə/",
+        "trueDefinition": "Studied carelessness—the art of making difficult grace, style, or mastery look completely effortless.",
+        "fakeDefinitions": [
+          "A sharp diagonal crease pressed into the lapel of a bespoke Neapolitan linen jacket.",
+          "The lively hand gesture used by Venetian gondoliers to warn of oncoming traffic.",
+          "A bitter herbal aperitif splashed over crushed ice with a twist of blood orange.",
+          "A decorative marble inlay radiating outward from the center of a palazzo floor.",
+          "The rapid vocal flourish improvised at the end of a Renaissance madrigal.",
+          "A scornful side-glance exchanged by rival merchants in a crowded piazza."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_36",
+        "word": "Abbiocco",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɑːb.biˈɒk.koʊ/",
+        "trueDefinition": "The heavy, pleasant drowsiness that settles over a person after a generous meal.",
+        "fakeDefinitions": [
+          "A wooden mallet used to flatten veal cutlets on a marble slab.",
+          "The stubborn squeak of an unoiled wooden shutter swinging in a summer draft.",
+          "A round terracotta casserole dish reserved strictly for slow-baked bean stews.",
+          "A sudden afternoon thunderstorm that clears crowded beaches in ten minutes.",
+          "A small folded wool cap worn by shepherd boys in the Apennine hills.",
+          "The enthusiastic clamor of church bells ringing simultaneously on a saint's feast day."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_37",
+        "word": "Culaccino",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkuː.ləˈtʃiː.noʊ/",
+        "trueDefinition": "The damp circular ring left behind on a table surface by a cold glass.",
+        "fakeDefinitions": [
+          "The crisp heel end of a crusty loaf of country bread rubbed with raw garlic.",
+          "A tiny espresso spoon with a perforated bowl for skimming foam.",
+          "A narrow stone gutter running down the center of a medieval alley.",
+          "The final drop of aged balsamic vinegar coaxed from a tilted glass cruet.",
+          "A short suede apron worn by Venetian glassblowers to guard against sparks.",
+          "A cheerful nickname given to the youngest waiter in a family-run trattoria."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_38",
+        "word": "Passeggiata",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌpɑːs.sɛdˈʒɑː.tə/",
+        "trueDefinition": "A leisurely early-evening stroll through town streets to socialize, unwind, and greet neighbors.",
+        "fakeDefinitions": [
+          "A covered stone arcade lined with secondhand bookstalls and glove shops.",
+          "A hand-cranked brass pasta cutter that leaves scalloped edges along wide ribbons.",
+          "The narrow paved causeway connecting a hillside castle to its lower village.",
+          "A traditional farewell serenade sung beneath a bride's window the night before marriage.",
+          "A chilled lemon granita sold from wheeled carts along seaside boardwalks.",
+          "A rhythmic foot-stamping step performed during southern harvest dances."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_39",
+        "word": "Kilig",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkiː.lɪɡ/",
+        "trueDefinition": "The sudden, fluttering rush of romantic exhilaration or butterflies in the stomach.",
+        "fakeDefinitions": [
+          "A woven palm-leaf fan dipped in water to cool a humid bamboo veranda.",
+          "A crisp fried banana ribbon glazed with brown cane sugar and sesame seeds.",
+          "The gentle rocking motion of an outrigger canoe anchored in a sheltered cove.",
+          "A bright shell wind-chime hung over doorways to welcome monsoon breezes.",
+          "A brief playful riddle traded between guests at a provincial wedding feast.",
+          "A tiny brass oil lamp lit on fishing boats to attract squid after nightfall."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_40",
+        "word": "Gigil",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɡiː.ɡɪl/",
+        "trueDefinition": "The irresistible urge to pinch, squeeze, or hug something overwhelmingly cute.",
+        "fakeDefinitions": [
+          "A rattling bamboo percussion tube shaken during festive street processions.",
+          "The sudden shiver felt when stepping from blazing tropical sun into a cool stone church.",
+          "A sharp curved paring knife used to score green mangoes into decorative flowers.",
+          "A lively evening market where street cooks grill skewered pork over coconut husks.",
+          "The faint ringing sensation in the ears after swimming deep beneath a waterfall.",
+          "A stubborn cowlick of hair that refuses to lie flat in humid weather."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_41",
+        "word": "Mamihlapinatapai",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌmɑː.mi.ˌhlɑː.pi.nɑː.tɑːˈpaɪ/",
+        "trueDefinition": "A wordless, meaningful glance shared by two people who each wish the other would initiate something both desire.",
+        "fakeDefinitions": [
+          "A ceremonial bark canoe hollowed specifically for crossing turbulent icy straits.",
+          "The shimmering green aurora occasionally visible along the southern tip of Tierra del Fuego.",
+          "A braided kelp fishing line weighted with smooth river pebbles.",
+          "The first warm northerly wind that melts coastal snowdrifts in late spring.",
+          "A communal signal fire lit on headlands to announce a beached whale.",
+          "A notched bone needle used to stitch waterproof sealskin cloaks."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_42",
+        "word": "Tartle",
+        "partOfSpeech": "verb",
+        "pronunciation": "/ˈtɑːr.təl/",
+        "trueDefinition": "To hesitate awkwardly when introducing someone whose name has momentarily slipped one's mind.",
+        "fakeDefinitions": [
+          "To splash briskly through shallow peat puddles while crossing a misty moor.",
+          "To weave narrow colored borders along the hem of a heavy wool tartan.",
+          "To rattle a tin kettle lid impatiently until the water reaches a rolling boil.",
+          "To barter fiercely over sheep fleeces at an autumn highland market.",
+          "To stumble slightly over loose cobblestones after leaving a warm tavern.",
+          "To hum an old fiddle tune under one's breath while mending lobster creels."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_43",
+        "word": "Coorie",
+        "partOfSpeech": "verb",
+        "pronunciation": "/ˈkʊər.i/",
+        "trueDefinition": "To nestle, crouch, or snuggle in closely for warmth, comfort, and shelter.",
+        "fakeDefinitions": [
+          "To carry freshly cut peat bricks downhill in a woven willow backpack.",
+          "To skim floating oat hulls from a simmering pot of highland porridge.",
+          "To whistle softly to a sheepdog across a foggy coastal valley.",
+          "To mend a torn tweed coat pocket using waxed linen thread.",
+          "To hide a spare house key beneath a loose doorstep slate.",
+          "To roast wild chestnuts directly on the iron bars of a coal grate."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_44",
+        "word": "Gökotta",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈjɜː.kɒt.tə/",
+        "trueDefinition": "The custom of waking at dawn in spring to go outdoors and listen to the first birdsong.",
+        "fakeDefinitions": [
+          "A small red-painted timber boathouse built on pilings along a rocky lake.",
+          "A warm cardamom-spiced milk soup served after ice-skating expeditions.",
+          "A woven birch-bark basket strapped to the waist for gathering wild bilberries.",
+          "The first creaking sound made by thawing lake ice in late March.",
+          "A hand-carved wooden decoy painted to resemble a capercaillie grouse.",
+          "A brief midnight picnic eaten on granite islands during the summer solstice."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_45",
+        "word": "Mångata",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɔːn.ɡɑː.tə/",
+        "trueDefinition": "The shimmering, road-like reflection cast by moonlight across dark water.",
+        "fakeDefinitions": [
+          "A narrow stone jetty extending into a Baltic harbor to shelter wooden yawls.",
+          "A circular brass lantern suspended inside coastal lighthouses to focus beams.",
+          "A silent winter footpath packed down across frozen bays by mail sledges.",
+          "A pale silver lichen scraped from coastal boulders to dye wool yarn.",
+          "The eerie humming vibration heard along taut ship rigging before a gale.",
+          "A flat salted oatcake baked round and notched around the rim like a wheel."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_46",
+        "word": "Jayus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdʒɑː.juːs/",
+        "trueDefinition": "A joke told so poorly and unfunnily that listeners cannot help bursting into laughter anyway.",
+        "fakeDefinitions": [
+          "A bamboo spice grinder carved with intricate floral patterns around its base.",
+          "A sudden brief rainstorm that falls while the midday sun shines brightly.",
+          "A sweet shaved-ice dessert topped with palm sugar syrup and roasted peanuts.",
+          "A lively shadow-puppet interlude improvised to entertain restless children.",
+          "A folding batik headscarf knotted tightly by market porters against the heat.",
+          "The cheerful melodic chime played by bicycle-cart vendors selling steamed buns."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_47",
+        "word": "Mudita",
+        "partOfSpeech": "noun",
+        "pronunciation": "/muːˈdiː.tə/",
+        "trueDefinition": "Pure, unselfish joy felt wholeheartedly at another person's happiness or good fortune.",
+        "fakeDefinitions": [
+          "A small brass oil saucer floated downstream on a marigold petal at dusk.",
+          "A quiet stone pavilion built along pilgrim roads for resting during monsoons.",
+          "A rhythmic chanting cadence used to memorize ancient astronomical verses.",
+          "A fragrant sandalwood paste applied to wooden temple thresholds on festival mornings.",
+          "A woven silk wrapper used to protect palm-leaf manuscripts from humidity.",
+          "The tranquil stillness that settles over mountain valleys just before first light."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_48",
+        "word": "Firgun",
+        "partOfSpeech": "noun",
+        "pronunciation": "/fɪərˈɡuːn/",
+        "trueDefinition": "Genuine, ungrudging pride and delight taken in someone else's achievement or good luck.",
+        "fakeDefinitions": [
+          "A crisp sesame flatbread sprinkled with wild hyssop and coarse sea salt.",
+          "A lively debate carried on across neighboring balconies before Friday sundown.",
+          "A small brass coffee grinder kept tucked inside a traveler's saddlebag.",
+          "The customary extra scoop of olives tossed into a buyer's bag at an open market.",
+          "A dry desert breeze that carries fine golden dust toward coastal plains.",
+          "A playful street-corner dice game played with carved olivewood cubes."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_49",
+        "word": "Uitwaaien",
+        "partOfSpeech": "verb",
+        "pronunciation": "/ˈaʊt.vɑː.jən/",
+        "trueDefinition": "To walk or cycle briskly into the wind in order to clear one's head and refresh the spirit.",
+        "fakeDefinitions": [
+          "To hang damp wool blankets across wooden canal railings to air out in spring.",
+          "To sail a flat-bottomed barge sideways across shallow mudflats at low tide.",
+          "To ring a bicycle bell twice as a polite thank-you when passing a neighbor.",
+          "To sweep fallen autumn linden leaves off brick stoops using a birch broom.",
+          "To warm frozen fingers over a paper cone of freshly fried spiced dough.",
+          "To angle windmill sails slightly away from an approaching North Sea squall."
+        ],
+        "deckId": "pack_en_global"
+      },
+      {
+        "id": "en_gl_50",
+        "word": "Hiraeth",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhɪər.aɪθ/",
+        "trueDefinition": "A deep, wistful longing or homesickness for a homeland or bygone time that may never fully return.",
+        "fakeDefinitions": [
+          "A narrow dry-stone sheepfold nestled in the lee of a windswept slate ridge.",
+          "A carved sycamore love spoon decorated with intertwined chain links.",
+          "The plaintive low whistle of coastal wind sweeping through abandoned mine shafts.",
+          "A thick griddle cake studded with dried currants and dusted with caster sugar.",
+          "A traditional four-part choral harmony sung without accompaniment in valley chapels.",
+          "A dense sea mist that rolls up river estuaries right before high tide."
+        ],
+        "deckId": "pack_en_global"
+      }
+    ]
+  }
+}

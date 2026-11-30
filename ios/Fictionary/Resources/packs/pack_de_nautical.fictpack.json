@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_nautical",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_nautical",
+    "name": "Seefahrt, Recht & Abenteuer",
+    "description": "Seemannsgarn, Schiffsteile, alte Rechtsbegriffe und abenteuerliche Fachsprache.",
+    "emoji": "⚓",
+    "accentColorIndex": 5,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_nau_01",
+        "word": "Kombüse",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kɔmˈbyːzə/",
+        "trueDefinition": "Die meist eng bemessene, seefest eingerichtete Küche an Bord eines Schiffes oder Bootes.",
+        "fakeDefinitions": [
+          "Ein schweres Holzfass mit eisernen Reifen, in dem früher Pökelfleisch an Deck gelagert wurde.",
+          "Die abgeschlossene Schlafkammer des Ersten Offiziers unmittelbar hinter der Kommandobrücke.",
+          "Ein beweglicher Eisenofen mit kardanischer Aufhängung zum Trocknen nasser Segel.",
+          "Eine kleine, mit Teer ausgekleidete Vorratskammer für Trinkwasser unterhalb der Wasserlinie.",
+          "Der schmale Verbindungsgang zwischen Maschinenraum und Proviantlager auf älteren Frachtern.",
+          "Eine alte seemännische Bezeichnung für die flache Trinkschale aus Zinn beim Abendappell."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_02",
+        "word": "Spant",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʃpant/",
+        "trueDefinition": "Rippenartiges Querbauteil im Inneren eines Schiffsrumpfes, das die Außenhaut trägt und dem Rumpf seine Form und Festigkeit verleiht.",
+        "fakeDefinitions": [
+          "Ein keilförmiger Holzpflock zum Abdichten kleiner Lecks in der äußeren Beplankung.",
+          "Die eiserne Querstange an einem schweren Stockanker, die das Eingraben im Meeresboden bewirkt.",
+          "Ein flaches, breites Ruderblatt, das früher auf Flusskähnen als Hilfssteuer eingesetzt wurde.",
+          "Eine straff gespannte Leine zwischen zwei Masten zum Aufhängen von Signalflaggen.",
+          "Der verstärkte hölzerne Rand einer offenen Ladeluke auf historischen Handelsschiffen.",
+          "Ein langes Eisenband, mit dem die einzelnen Abschnitte eines Großmasts zusammengehalten werden."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_03",
+        "word": "Schanzkleid",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃant͡sˌklaɪ̯t/",
+        "trueDefinition": "Feste, geschlossene Brustwehr rund um das Oberdeck eines Schiffes, die Besatzung und Ladung vor überkommenden Wellen schützt.",
+        "fakeDefinitions": [
+          "Ein gewachster, wetterfester Leinenumhang für den Ausguck bei schwerem Sturm auf offener See.",
+          "Eine festliche Stoffverkleidung, mit der im Hafen die Reling bei hohen Staatsbesuchen geschmückt wird.",
+          "Die besonders dicke Beplankung am Bug eines Eisbrechers oberhalb der eigentlichen Wasserlinie.",
+          "Ein schweres Segeltuch, das im Gefecht zum Schutz gegen Holzsplitter vor die Kanonen gespannt wurde.",
+          "Eine grobe Schürze aus gegerbtem Leder, die Schiffszimmerleute beim Abdichten der Planken trugen.",
+          "Die bemalte Verzierungsleiste entlang des Hecks barocker Kriegs- und Handelsschiffe."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_04",
+        "word": "Süll",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/zʏl/",
+        "trueDefinition": "Erhöhte Einfassung oder umlaufende Schwelle an Schiffsluken und Deckstüren, die verhindert, dass überkommendes Wasser in den Rumpf eindringt.",
+        "fakeDefinitions": [
+          "Eine seichte, schlammige Fahrrinne im Wattenmeer, die nur bei höchster Flut befahrbar ist.",
+          "Der feine Salzbelag, der nach einer langen Überfahrt auf den Scheiben der Kommandobrücke zurückbleibt.",
+          "Ein kurzer, dicker Holzpflock an der Bordwand zum raschen Belegen dünner Beibootleinen.",
+          "Eine schmale Aussparung im Kiel eines Holzschiffs zur Aufnahme der unteren Plankenreihe.",
+          "Das historische Maß für die Tiefe, bis zu der ein voll beladenes Frachtschiff eintauchen darf.",
+          "Eine flache Metallrinne entlang des Decks, die Regenwasser direkt zurück ins Meer ableitet."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_05",
+        "word": "Bilge",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɪlɡə/",
+        "trueDefinition": "Der tiefste Raum im Inneren eines Schiffsrumpfes unter den Bodenplatten, in dem sich Sicker-, Kondens- und Schmutzwasser ansammelt.",
+        "fakeDefinitions": [
+          "Eine bauchige Auswölbung in der Mitte eines hölzernen Frachtfasses für Trinkwasser auf See.",
+          "Der unterste waagerechte Saum eines großen Rahsegels unmittelbar über dem Deck.",
+          "Ein flaches hölzernes Beiboot ohne Kiel, das früher zum Übersetzen im flachen Küstenwasser diente.",
+          "Die dunkle, mit Teer behandelte Wasserlinie an der Außenhaut älterer Fischkutter.",
+          "Ein schwerer Eisenballast, der zur Stabilisierung fest im Vorschiff alter Segler verschraubt wurde.",
+          "Eine historische Bezeichnung für die vergitterte Arrestzelle unter dem Hauptdeck eines Kriegsschiffs."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_06",
+        "word": "Lenzpumpe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈlɛnt͡sˌpʊmpə/",
+        "trueDefinition": "Pumpe an Bord eines Wasserfahrzeugs, mit der eingedrungenes oder angesammeltes Wasser aus dem Rumpf nach außen befördert wird.",
+        "fakeDefinitions": [
+          "Eine tragbare Handpumpe auf Segelschiffen zum Befüllen der Trinkwasserfässer im Hafen.",
+          "Ein mechanisches Gebläse im Kesselraum alter Dampfschiffe zur Verstärkung des Kaminzugs.",
+          "Eine kleine Messingpumpe an Bord von Fischkuttern zum regelmäßigen Spülen der Fangkästen mit Seewasser.",
+          "Eine historische Feuerwehrpumpe, die auf flachen Hafenpontons bei Kai-Bränden eingesetzt wurde.",
+          "Ein schmaler Kolbenapparat zum gleichmäßigen Einfetten langer Ankerkettenglieder vor dem Auslaufen.",
+          "Eine Vorrichtung an Schleusen, um im Frühjahr überschüssiges Schmelzwasser aus dem Kanal abzuleiten."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_07",
+        "word": "Klüse",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈklyːzə/",
+        "trueDefinition": "Metallverstärkte Öffnung in der Bordwand oder im Schanzkleid eines Schiffes, durch die Ankerketten oder Festmacherleinen geführt werden.",
+        "fakeDefinitions": [
+          "Eine kleine, runde Glasluke in der Kabinenwand, die sich bei ruhiger See nach innen aufklappen lässt.",
+          "Die enge, mit Segeltuch abgetrennte Schlafnische des Steuermanns neben dem Kartenraum.",
+          "Ein konischer Holzstopfen zum raschen Verschließen kleiner Einschusslöcher im Rumpf.",
+          "Ein flaches Becken in Küstenschleusen, in dem Schiffe auf den nächsten Gezeitenwechsel warten.",
+          "Eine gebogene Eisenzange, mit der Schiffsschmiede glühende Kettenglieder zusammenfügen.",
+          "Ein kastenförmiges Gehäuse aus Messing auf dem Peildeck zum Schutz des Schiffskompasses."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_08",
+        "word": "Klampe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈklampə/",
+        "trueDefinition": "T-förmiger, zweihorniger Beschlag aus Metall oder Holz auf Deck oder an Land, um Leinen und Taue rasch und sicher zu belegen.",
+        "fakeDefinitions": [
+          "Eine klappbare Holztreppe, die im Hafen an der Außenwand eines Schiffes heruntergelassen wird.",
+          "Ein schwerer Eisenhaken am Ende einer Hebetrosse zum Einhängen großer Frachtnetze.",
+          "Eine schmale, schwenkbare Sitzbank an der Innenseite kleiner offener Ruderboote.",
+          "Ein beweglicher Riegel aus Messing, der schwere Schotten bei Seegang wasserdicht verriegelt.",
+          "Eine gezackte Metallklemme zum sicheren Festhalten von Seekarten auf einem schwankenden Tisch.",
+          "Ein flacher Holzkeil, der zwischen Mast und Decksöffnung getrieben wird, um Spiel zu beseitigen."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_09",
+        "word": "Gangspill",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡaŋˌʃpɪl/",
+        "trueDefinition": "Senkrecht stehende Seil- oder Ankerwinde an Deck, die früher von Matrosen im Kreisgehend mit langen Holzspaken gedreht wurde.",
+        "fakeDefinitions": [
+          "Ein schmaler, mit Seilen gesicherter Laufsteg entlang der Außenseite hoher Frachtschiffe.",
+          "Ein traditionelles Geschicklichkeitsspiel der Matrosen mit geknoteten Tauenden bei Windstille.",
+          "Der tägliche Rundgang des Wachhabenden über sämtliche Decks zur Kontrolle der Ladung.",
+          "Eine hölzerne Drehbrücke über schmale Hafenbecken, die per Handkurbel geöffnet wurde.",
+          "Die fein abgestimmte Getriebeachse zwischen Steuerrad und Ruderblatt auf größeren Seglern.",
+          "Ein langes, taktmäßiges Arbeitslied, das beim gemeinsamen Hochziehen des Großsegels gesungen wurde."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_10",
+        "word": "Wanten",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvantn̩/",
+        "trueDefinition": "Seitliche, fest verspannte Taue oder Drahtseile, die die Masten eines Segelschiffs nach links und rechts gegen seitlichen Druck abstützen.",
+        "fakeDefinitions": [
+          "Die auswechselbaren Seitenbretter an flachen Küstenbooten zur Vergrößerung des Laderaums.",
+          "Dicke, mit Wolle gefütterte Fausthandschuhe für Matrosen auf Fahrten durch das Nordmeer.",
+          "Die waagerechten Holzsprossen an der Bordwand zum raschen Hinaufklettern in die Takelage.",
+          "Schmale, dreieckige Windfahnen aus buntem Tuch an der höchsten Spitze des Großmasts.",
+          "Schwimmende Holzrahmen neben einer Kaimauer, die das Anschlagen des Schiffsrumpfs abfedern.",
+          "Kleine, schräg gestellte Windfänger aus Blech über Decksluken zur Belüftung der Kojen."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_11",
+        "word": "Wuling",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvuːlɪŋ/",
+        "trueDefinition": "Eng gewickelte Tauumwicklung um Mast oder Rundholz zur Verstärkung; in der Seemannssprache auch ein heilloses Durcheinander aus Leinen.",
+        "fakeDefinitions": [
+          "Ein plötzlich auftretender, kurzer Wirbelwind an felsigen Steilküsten bei Wetterumschwung.",
+          "Die kreisende Wasserströmung unmittelbar hinter dem Heck eines schnell fahrenden Schraubenschiffs.",
+          "Eine dicke, wärmende Wolljacke mit doppelter Knopfreihe für nächtliche Brückenwachen.",
+          "Ein schweres Eisenband mit Schraubgewinde zum Verbinden zweier gebrochener Ruderstangen.",
+          "Das dumpfe, schaukelnde Rollen eines unzureichend beladenen Frachtschiffs in hoher Dünung.",
+          "Ein alter Küstenbegriff für das gemeinschaftliche Einsammeln angeschwemmten Treibholzes nach Stürmen."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_12",
+        "word": "Rah",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʁaː/",
+        "trueDefinition": "Waagerecht vor dem Mast hängende Querstange aus Holz oder Metall, an der rechteckige Segel großer Segelschiffe befestigt sind.",
+        "fakeDefinitions": [
+          "Die schmale, spitz zulaufende Verlängerung des Bugs weit vor dem vordersten Mast.",
+          "Ein flaches hölzernes Ruder mit sehr langem Schaft für große, schwer beladene Rettungsboote.",
+          "Eine schmale, geschützte Ankerbucht hinter einer vorgelagerten Sandbank oder Klippe.",
+          "Die obere Kante des Ruderblatts, an der die eisernen Beschläge des Steuergestänges sitzen.",
+          "Ein kurzes, kräftiges Rundholz, mit dem Matrosen schwere Knoten wieder aufhebelten.",
+          "Die historische Längeneinheit für den Abstand zwischen zwei benachbarten Decksbalken."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_13",
+        "word": "Gaffel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡafl̩/",
+        "trueDefinition": "Schräg nach hinten oben gerichtete Rundholzstange am Mast, die mit einer klauenförmigen Gabel anliegt und die Oberkante eines Segels trägt.",
+        "fakeDefinitions": [
+          "Ein zweizinkiger Eisenhaken an langer Stange zum Auffischen über Bord gefallener Gegenstände.",
+          "Eine zweigeteilte Ruderpinne, die von zwei Seeleuten gleichzeitig bei schwerem Wetter gehalten wird.",
+          "Eine verzweigte Flussmündung, deren schiffbare Arme regelmäßig durch Bagger freigehalten werden.",
+          "Ein historisches Messgerät aus zwei schwenkbaren Holzarmen zum Abmessen der Sonnenhöhe.",
+          "Die gabelförmige Halterung an der Bordwand, in der das Beiboot während der Fahrt ruht.",
+          "Ein spezielles Knotenwerkzeug aus Knochen zum raschen Spleißen dicker Hanftrossen."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_14",
+        "word": "Klüver",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈklyːvɐ/",
+        "trueDefinition": "Dreieckiges Vorsegel, das weit vorn vor dem Fockmast über dem Bug eines Segelschiffs gesetzt wird.",
+        "fakeDefinitions": [
+          "Ein spitzer Eisenkeil, mit dem Schiffszimmerleute morsche Planken aus dem Rumpf herauslösten.",
+          "Ein wendiges kleines Begleitboot, das große Segler in engen Häfen an die Kaimauer schleppte.",
+          "Ein erfahrener Matrose, der besonders geschickt im Klettern bis in die höchsten Mastspitzen war.",
+          "Ein scharfkantiger Metallbeschlag am Bug historischer Kriegsschiffe zum Rammen feindlicher Boote.",
+          "Eine klappbare Eisenzange zum Anheben schwerer, nasser Ankerketten aus dem Kettenkasten.",
+          "Ein besonders kleines, festes Sturmsegel, das nur bei Orkanstärke am hintersten Mast gesetzt wird."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_15",
+        "word": "Besan",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/beˈzaːn/",
+        "trueDefinition": "Das Segel oder der gesamte Mast ganz achtern, also am hintersten Teil eines mehrmastigen Segelschiffs.",
+        "fakeDefinitions": [
+          "Ein würziger, stark gezuckerter Schiffszwieback, der Offizieren an Sonn- und Feiertagen gereicht wurde.",
+          "Ein schmaler, mit Blei beschwerter Tiefenmesser an einer geknoteten Hanfschnur.",
+          "Eine flache, ruhige Windzone beiderseits des Äquators, in der Segelschiffe oft tagelang festlagen.",
+          "Ein kleiner, überdachter Schutzstand für den Rudergänger am Heck älterer Handelsschiffe.",
+          "Die feine, rötliche Schutzfarbe gegen Algen- und Muschelbewuchs unterhalb der Wasserlinie.",
+          "Ein historischer Hafenzoll, der beim erstmaligen Einlaufen eines fremden Schiffes erhoben wurde."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_16",
+        "word": "Krähennest",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkʁɛːənˌnɛst/",
+        "trueDefinition": "Hoch oben am Mast angebrachter, oft tonnenförmiger Ausguckplatz, von dem aus ein Matrose nach Land, Eisbergen oder Schiffen Ausschau hält.",
+        "fakeDefinitions": [
+          "Ein wirres Knäuel aus verhedderten Fischernetzen und Treibholz, das sich in der Schiffsschraube verfängt.",
+          "Die dunkle, schlecht belüftete Kammer ganz vorn im Bug, in der die jüngsten Schiffsjungen schliefen.",
+          "Ein mit Teer gefülltes Eisenbecken am Kai zum raschen Erwärmen von Abdichtungsmasse.",
+          "Eine besonders schwer zu navigierende Gruppe aus schwarzen Felsen vor einer nebligen Küste.",
+          "Ein geflochtener Korb aus Weidenruten, der bei Nebel als sichtbares Warnsignal am Mast hochgezogen wurde.",
+          "Die kleine, zugige Schreibstube des Zahlmeisters direkt neben der Vorratskammer unter Deck."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_17",
+        "word": "Logge",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈlɔɡə/",
+        "trueDefinition": "Nautisches Messgerät zur Bestimmung der Fahrtgeschwindigkeit und der durch das Wasser zurückgelegten Strecke eines Schiffes.",
+        "fakeDefinitions": [
+          "Ein schweres, eisenbeschlagenes Buch, in dem alle Hafenabgaben und Frachtpapiere eingetragen werden.",
+          "Ein flaches, zweimastiges Fischereifahrzeug aus dem Nordseeraum mit besonders breitem Rumpf.",
+          "Eine eiserne Kurbel zum schrittweisen Herunterlassen der seitlichen Rettungsboote.",
+          "Ein schwimmender Holzbalken im Hafenbecken zur Abgrenzung militärischer Sperrzonen.",
+          "Die schmale Lücke zwischen zwei benachbarten Kajüten, durch die die dicken Lüftungsrohre laufen.",
+          "Ein kurzes, schweres Bleigewicht zum schnellen Absenken von Fischernetzen in tiefe Strömungen."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_18",
+        "word": "Palstek",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpaːlˌʃteːk/",
+        "trueDefinition": "Vielseitiger Seemannsknoten, der eine feste, nicht zuziehende Schlaufe bildet und sich auch nach extrem schwerer Belastung mühelos wieder öffnen lässt.",
+        "fakeDefinitions": [
+          "Ein tief in den Hafenboden gerammter Eichenpfahl zum sicheren Vertäuen schwerer Frachtkähne.",
+          "Ein schmaler Holzsteg auf stelzenartigen Pfählen, der weit hinaus ins flache Küstenwasser reicht.",
+          "Ein spitzer Eisenbolzen zum vorläufigen Verbinden zweier großer Holzbalken beim Schiffbau.",
+          "Eine gerade, schnurgerade verlaufende Peillinie zwischen zwei gut sichtbaren Küstenleuchttürmen.",
+          "Ein kräftiger Holzknüppel, mit dem Matrosen vereiste Taue bei Winterfahrten freischlugen.",
+          "Ein historisches Dokument, das die genaue Anzahl der Besatzungsmitglieder bei Ausfahrt beglaubigte."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_19",
+        "word": "Webeleinstek",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈveːbəlaɪ̯nˌʃteːk/",
+        "trueDefinition": "Einfacher, sehr verbreiteter Seemannsknoten, mit dem eine Leine rasch und rutschfest an einem Pfahl, Poller oder einer Reling befestigt wird.",
+        "fakeDefinitions": [
+          "Ein engmaschig gewebter Gurt aus Segeltuch, mit dem Matrosen bei Sturm am Mast gesichert werden.",
+          "Eine dünne, gewachste Zwirnschnur zum Ausbessern eingerissener Leinensegel während der Fahrt.",
+          "Der schmale, geflochtene Fußsteg aus Tauen zwischen einem ankernden Schiff und der Kaimauer.",
+          "Ein besonderes Webmuster für besonders reißfeste Flaggentücher in der Handelsschifffahrt.",
+          "Ein hölzerner Spannrahmen an Bord, auf dem zerrissene Schleppnetze wieder geknüpft werden.",
+          "Die feine, kaum sichtbare Naht zwischen zwei übereinandergenähten Bahnen eines Großsegels."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_20",
+        "word": "Tampen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtampn̩/",
+        "trueDefinition": "In der Seemannssprache ein kurzes Stück Tauwerk oder das freie, lose Ende einer längeren Leine.",
+        "fakeDefinitions": [
+          "Ein schwerer, hölzerner Stampfer zum Festdrücken von Baumwollballen im Frachtraum alter Segler.",
+          "Ein kurzer, dicker Holzpflock, der beim Auslaufen aus der Bodenöffnung kleiner Boote gezogen wird.",
+          "Eine tiefe, trichterförmige Auswaschung im Meeresboden unmittelbar vor einer Hafenmole.",
+          "Ein derber Lederbeutel, in dem Seeleute Tabak, Messer und Nähzeug am Gürtel trugen.",
+          "Eine kurze, steile Welle, die beim Aufeinandertreffen zweier entgegengesetzter Strömungen entsteht.",
+          "Ein eiserner Bremsklotz an alten Ankerwinden, der ein zu rasches Ausrauschen der Kette verhindert."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_21",
+        "word": "Trosse",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʁɔsə/",
+        "trueDefinition": "Besonders dickes, schweres Tau aus Natur-, Kunstfasern oder Stahldraht zum Festmachen oder Abschleppen großer Schiffe.",
+        "fakeDefinitions": [
+          "Eine Gruppe kleiner Versorgungsschiffe, die einer größeren Kriegsflotte mit Proviant folgt.",
+          "Ein schweres Eisennetz, das im Hafen unter der Wasseroberfläche zum Schutz vor Treibgut hängt.",
+          "Die gekrümmte, verstärkte Oberkante eines hölzernen Schiffshecks rund um das Ruder.",
+          "Eine längliche, mit Blei gefüllte Lederrolle zum Glätten nasser Seekarten auf dem Kartentisch.",
+          "Ein alter Rechtsbegriff für den persönlichen Reisebesitz eines Kapitäns außerhalb der Frachtliste.",
+          "Ein langes, schmales Schleppnetz mit zwei seitlichen Scherbrettern für die Hochseefischerei."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_22",
+        "word": "Schot",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʃoːt/",
+        "trueDefinition": "Leine auf einem Segelschiff, mit der das untere freie Ende eines Segels bedient und dessen Winkel zum Wind eingestellt wird.",
+        "fakeDefinitions": [
+          "Eine wasserdichte Trennwand aus Stahl, die den Schiffsrumpf in mehrere Sicherheitsabteilungen gliedert.",
+          "Ein kurzes, ruckartiges Ausschlagen des Kompasses beim Passieren eisenhaltiger Felsküsten.",
+          "Eine steile, gepflasterte Rampe am Hafen, über die kleine Boote aus dem Wasser gezogen werden.",
+          "Ein schweres Holzbrett, das bei Sturm vor die Fenster der Kajüte geschraubt wird.",
+          "Die kleine, hölzerne Ladeschaufel zum Umfüllen von Kohle in den Kesseln früher Dampfschiffe.",
+          "Ein plötzlich auftretender, kurzer Regenschauer mit steifer Brise in flachen Küstengewässern."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_23",
+        "word": "Reff",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʁɛf/",
+        "trueDefinition": "Vorrichtung aus Bändseln oder Leinen an einem Segel, mit deren Hilfe die wirksame Segelfläche bei zunehmendem Wind verkleinert wird.",
+        "fakeDefinitions": [
+          "Ein knapp unter der Wasseroberfläche liegender Felsrücken, der Schiffen bei Ebbe gefährlich wird.",
+          "Ein schmaler, hölzerner Lattenrost auf dem Boden von Beibooten für trockene Füße.",
+          "Ein kurzes Kommando des Kapitäns zum sofortigen Fallenlassen des Ersatzankers im Notfall.",
+          "Ein festes Gestell aus Eisenstangen in der Kombüse, damit Töpfe bei Seegang nicht verrutschen.",
+          "Eine schmale, längliche Tasche aus Segeltuch zum geschützten Verstauen langer Bootshaken.",
+          "Die raue, mit Muscheln bewachsene Außenseite alter Holzpfähle an einer Kaimauer."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_24",
+        "word": "Halsen",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/ˈhalzn̩/",
+        "trueDefinition": "Mit einem Segelschiff den Kurs so ändern, dass das Heck durch den Wind dreht und der Wind fortan von der anderen Seite einfällt.",
+        "fakeDefinitions": [
+          "Ein zu locker gewordenes Segel durch kräftiges Ziehen an der vorderen Kante wieder straff spannen.",
+          "Einen schweren Anker mit vereinten Kräften senkrecht bis knapp unter die Wasserlinie hochziehen.",
+          "Ein Schiff in einem sehr engen Hafenbecken mithilfe langer Stangen langsam seitwärts abdrücken.",
+          "Einen dicken Knoten vor dem endgültigen Festziehen mit Seewasser anfeuchten, damit er besser hält.",
+          "Das Steuer bei plötzlicher Flaute festbinden, damit das Ruderblatt nicht gegen den Rumpf schlägt.",
+          "Ein leckgeschlagenes Boot durch Abwerfen schwerer Fracht höher aus dem Wasser heben."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_25",
+        "word": "Anluven",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/ˈanˌluːfn̩/",
+        "trueDefinition": "Den Bug eines Segelschiffs näher in Richtung der einfallenden Windrichtung drehen.",
+        "fakeDefinitions": [
+          "Bei plötzlich aufkommendem Nebel regelmäßig kurze Warnsignale mit dem Nebelhorn abgeben.",
+          "Ein vor Anker liegendes Schiff vor dem Auslaufen langsam gegen die Hafenströmung ausrichten.",
+          "Eine nasse, steif gefrorene Leine über einem Kohlebecken vorsichtig wieder biegsam machen.",
+          "Mit einem kleinen Beiboot langsam längsseits an die Bordwand eines größeren Frachters herangleiten.",
+          "Den Mast eines Flusskahns vor dem Durchfahren einer niedrigen Brücke nach hinten umklappen.",
+          "Die Segel bei nachlassendem Abendwind so weit wie möglich lockern, um noch Restfahrt zu halten."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_26",
+        "word": "Kielholen",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/ˈkiːlˌhoːln̩/",
+        "trueDefinition": "Grausame historische Seemannsstrafe, bei der ein Verurteilter an Seilen quer oder längs unter dem Schiffsrumpf hindurchgezogen wurde.",
+        "fakeDefinitions": [
+          "Ein kleineres Holzschiff bei Ebbe gezielt auf die Seite legen, um den Rumpf von Algen zu reinigen.",
+          "Einen neu behauenen Eichenstamm mithilfe von Flaschenzügen als Kiel auf die Werftbahn heben.",
+          "Ein auf einer Sandbank festgefahrenes Schiff bei steigender Flut rückwärts wieder freischleppen.",
+          "Die genaue Tiefe des Wassers direkt unter dem tiefsten Punkt des Schiffes mit dem Senklot prüfen.",
+          "Schwere Bleibarren zur besseren Gewichtsverteilung mittig entlang des Schiffsbodens verschrauben.",
+          "Ein über Bord gegangenes Besatzungsmitglied an einer Rettungsleine rasch an Deck zurückziehen."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_27",
+        "word": "Smutje",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈsmʊtjə/",
+        "trueDefinition": "Traditionelle, teils humorvolle, teils spöttische Seemannsbezeichnung für den Schiffskoch an Bord.",
+        "fakeDefinitions": [
+          "Der jüngste Schiffsjunge an Bord, der für das Scheuern der Planken und das Ausgießen der Eimer zuständig war.",
+          "Ein zäher, öliger Rückstand aus Ruß und Salzwasser in den Rauchrohren alter Dampfschiffe.",
+          "Ein wendiger kleiner Hafenlotse, der Schiffe im Schlepptau durch enge Schleusen führt.",
+          "Eine dunkle, mit Teer durchtränkte Arbeitsmütze für Matrosen im Maschinenraum.",
+          "Ein kleiner, grauer Seevogel, der Frachtschiffen oft tagelang auf der Suche nach Speiseresten folgt.",
+          "Die spöttische Bezeichnung für einen Landbewohner, der bereits im ruhigen Hafen seekrank wird."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_28",
+        "word": "Maat",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/maːt/",
+        "trueDefinition": "Unteroffizier in der Marine oder fachkundiger Gehilfe eines höherrangigen Spezialisten an Bord eines Handelsschiffs.",
+        "fakeDefinitions": [
+          "Ein historisches Hohlmaß in Küstenstädten für frisch angelandeten Hering oder grobes Seesalz.",
+          "Eine quadratische Schutzmatte aus geflochtenem Hanf, die das Scheuern von Tauen an der Bordwand verhindert.",
+          "Der schriftliche Heuervertrag, mit dem sich ein Matrose für eine bestimmte Seereise verpflichtete.",
+          "Ein kleiner, fest montierter Kartentisch unmittelbar neben dem Ruderstand älterer Küstenmotorschiffe.",
+          "Die ruhige, fast strömungsfreie Pause zwischen dem Ende der Ebbe und dem Einsetzen der Flut.",
+          "Ein kurzer, flacher Eisenkeil zum Spannen der hölzernen Keile rund um die Ladeluken."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_29",
+        "word": "Stauer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃtaʊ̯ɐ/",
+        "trueDefinition": "Spezialisierter Hafenarbeiter, der Ladung platzsparend, ausgewogen und seefest im Frachtraum eines Schiffes verstaut und sichert.",
+        "fakeDefinitions": [
+          "Ein beweglicher Eisenschieber in einer Hafen- oder Kanalschleuse zum Regulieren des Wasserstands.",
+          "Ein besonders starker Gegenwind in einer Flussmündung, der einlaufende Schiffe stark abbremst.",
+          "Ein erfahrener Seemann, der bei schlechter Sicht allein am großen Steuerrad das Schiff auf Kurs hält.",
+          "Ein schwerer Holzkeil, der in Trockendocks unter den Kiel eines aufgebockten Schiffes getrieben wird.",
+          "Ein Beamter der Hafenbehörde, der die Reihenfolge wartender Schiffe vor engen Kanaleinfahrten festlegt.",
+          "Eine flache, breite Welle, die sich vor dem stumpfen Bug schwerer Frachtkähne aufbaut."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_30",
+        "word": "Kaperbrief",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkaːpɐˌbʁiːf/",
+        "trueDefinition": "Historische staatliche Vollmacht, die privaten Schiffseignern im Kriegsfall erlaubte, feindliche Handelsschiffe aufzubringen und zu erbeuten.",
+        "fakeDefinitions": [
+          "Eine versiegelte Hafenurkunde, die einem Handelsschiff das zollfreie Überwintern in einem fremden Hafen erlaubte.",
+          "Ein schriftlicher Vertrag zwischen Kapitän und Reederei über die Aufteilung gefundener Strandgüter.",
+          "Eine historische Seekarte mit geheimen Markierungen für schwer passierbare Felsenkaps.",
+          "Ein amtliches Schreiben des Seegerichts, mit dem ein Kapitän wegen schwerer Fehler seines Postens enthoben wurde.",
+          "Eine behördliche Genehmigung zum Abwracken eines nicht mehr seetüchtigen Holzschiffs an der Küste.",
+          "Ein verschlüsselter Geheimbefehl an Kriegsschiffe, der erst auf offener See geöffnet werden durfte."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_31",
+        "word": "Havarie",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/havaˈʁiː/",
+        "trueDefinition": "Schwerer Unfall auf See oder Schaden an Schiff und Ladung, etwa durch Auflaufen, Zusammenstoß, Feuer oder Maschinenschaden.",
+        "fakeDefinitions": [
+          "Die planmäßige Überwinterung eines Handelsschiffs in einem fremden Hafen wegen zugefrorener Seewege.",
+          "Eine feierliche Hafensteuer, die früher beim erstmaligen Einlaufen in einen Freihafen fällig wurde.",
+          "Die rasche Versteigerung leicht verderblicher Schiffsladungen unmittelbar nach dem Löschen am Kai.",
+          "Ein plötzlicher Streit zwischen Kapitän und Mannschaft über die Auszahlung ausstehender Heuer.",
+          "Das absichtliche Versenken ausgemusterter Schiffsrümpfe als künstlicher Wellenbrecher vor der Küste.",
+          "Die vorgeschriebene mehrwöchige Wartefrist eines aus Übersee kommenden Schiffes vor dem Landgang."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_32",
+        "word": "Flaute",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈflaʊ̯tə/",
+        "trueDefinition": "Länger anhaltende Windstille auf See, die Segelschiffe nahezu unbeweglich macht; übertragen auch eine schwache Geschäftszeit.",
+        "fakeDefinitions": [
+          "Ein schmaler, flacher Seitenarm eines Küstenflusses, der bei Niedrigwasser vollständig trockenfällt.",
+          "Ein leises, pfeifendes Geräusch des Windes in straff gespannten Drahtseilen kurz vor einem Sturm.",
+          "Eine dünne Schicht feinen Treibsandes, die Hafenbecken über Jahre hinweg langsam verflacht.",
+          "Die leichte Schlagseite eines unbeladenen Segelboots bei seitlichem Wellengang.",
+          "Ein kurzer, flacher Holzkeil zum Ausrichten von Fässern auf dem schrägen Schiffsboden.",
+          "Eine flache, breite Schüssel aus Zinn, aus der die Mannschaft bei schwerem Seegang ihre Suppe aß."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_33",
+        "word": "Dünung",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdyːnʊŋ/",
+        "trueDefinition": "Lange, gleichmäßige und weitläufige Meereswellen, die auch ohne örtlichen Wind aus entfernten Sturmgebieten heranrollen.",
+        "fakeDefinitions": [
+          "Die langsame Verlagerung großer Küstendünen landeinwärts durch anhaltende Westwinde.",
+          "Eine dünne, trübe Nebelschicht, die in Sommernächten knapp über der warmen Wasseroberfläche liegt.",
+          "Die allmähliche Abnahme der Windstärke unmittelbar nach dem Durchzug einer steifen Küstenbö.",
+          "Ein flacher, sandiger Meeresboden nahe der Küste, der sich besonders gut zum Ankern eignet.",
+          "Das sanfte Absinken des Meeresspiegels in einer schmalen Bucht bei anhaltendem ablandigem Wind.",
+          "Eine feine Schicht aus angeschwemmtem Sand, die nach Sturmfluten auf Hafenstraßen liegen bleibt."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_34",
+        "word": "Gischt",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡɪʃt/",
+        "trueDefinition": "Feiner, weißer Sprühnebel und schäumendes, zerstäubtes Wasser, das bei starker Brandung oder heftigem Wind von Wellenkämmen aufspritzt.",
+        "fakeDefinitions": [
+          "Eine schmerzhafte Gelenksteife in den Händen älterer Seeleute durch jahrzehntelange feuchte Seeluft.",
+          "Eine bräunliche Schicht aus Algen und Seetang, die bei Hochwasser am Strand zurückbleibt.",
+          "Ein scharfer, plötzlich einsetzender Kaltluftstoß aus nördlicher Richtung auf offener See.",
+          "Die dünne, salzige Eiskruste, die sich bei Frost an Reling und Takelage festsetzt.",
+          "Das rasche Gären von Trinkwasser in schlecht gereinigten Holzfässern auf langen Tropenfahrten.",
+          "Eine trübe, aufgewühlte Wasserfahne hinter einem Schiff, das knapp über schlammigem Grund fährt."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_35",
+        "word": "Bake",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbaːkə/",
+        "trueDefinition": "Fest im Meeresboden oder am Ufer errichtetes, gut sichtbares Seezeichen aus Holz, Stahl oder Stein zur Orientierung der Schifffahrt.",
+        "fakeDefinitions": [
+          "Ein flaches, schwimmendes Transportboot ohne eigenen Antrieb zum Verladen schwerer Schüttgüter.",
+          "Eine historische Steuerabgabe für das nächtliche Unterhalten von Kohlenfeuern an Flussmündungen.",
+          "Ein langer, gebogener Eisenhaken zum Heranziehen schwimmender Taue an die Bordwand.",
+          "Die hinterste, leicht erhöhte Plattform auf mittelalterlichen Handelsschiffen für den Kapitän.",
+          "Ein schweres Holzfass mit luftdichtem Deckel zur Aufbewahrung trockener Schiffspapiere.",
+          "Eine schmale, künstlich aufgeschüttete Kiesbank zum Schutz einer Hafeneinfahrt vor starker Strömung."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_36",
+        "word": "Helgen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhɛlɡn̩/",
+        "trueDefinition": "Schräg zum Wasser hin abfallende, befestigte Baufläche auf einer Werft, auf der ein Schiffsrumpf gebaut und vom Stapel gelassen wird.",
+        "fakeDefinitions": [
+          "Die kleinen, handgeschnitzten Schutzfiguren, die früher in der Kajüte neben dem Kompass standen.",
+          "Ein schwerer, zweirädriger Handkarren zum Befördern großer Ankerketten über das Werftgelände.",
+          "Eine feste, wasserdichte Kiste auf dem Achterdeck zum Aufbewahren von Signalraketen und Flaggen.",
+          "Ein paarweiser Balkenrahmen, mit dem ein frisch gezimmerter Mast aufrecht in den Rumpf gehoben wird.",
+          "Eine geschützte Liegestelle in einem Flussdelta für kleine Fischerboote während des Winters.",
+          "Die gebogenen Seitenstützen an einem Schiffskompass, die ihn bei starkem Krängen waagerecht halten."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_37",
+        "word": "Kalfatern",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/kalˈfaːtɐn/",
+        "trueDefinition": "Die Fugen zwischen hölzernen Schiffsplanken mit Hanfwerg ausstopfen und mit heißem Pech oder Teer wasserdicht abdichten.",
+        "fakeDefinitions": [
+          "Ein großes Handelsschiff im Hafen durch sorgfältiges Umschichten der Ladung wieder ins Gleichgewicht bringen.",
+          "Alte, vom Salzwasser zerfressene Eisenbeschläge am Ruderblatt erhitzen und neu schmieden.",
+          "Die hölzernen Decksbohlen mit feinem Quarzsand und Seewasser gründlich weiß scheuern.",
+          "Eine gerissene Hanftrosse durch kunstvolles Verflechten der einzelnen Faserstränge wieder verbinden.",
+          "Ein vor der Küste aufgelaufenes Schiff durch das Ausbringen mehrerer Hilfsanker vor dem Kentern bewahren.",
+          "Dicke Baumstämme über offenen Feuern biegen, damit sie die gekrümmte Form des Schiffsbugs annehmen."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_38",
+        "word": "Nießbrauch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈniːsˌbʁaʊ̯x/",
+        "trueDefinition": "Juristisches Recht, eine fremde Sache, ein Grundstück oder ein Recht umfassend zu nutzen und alle Erträge daraus zu behalten, ohne Eigentümer zu sein.",
+        "fakeDefinitions": [
+          "Ein alter Gewohnheitsbrauch in Handwerkszünften, bei dem Lehrlinge nach Abschluss ein Fest ausrichten mussten.",
+          "Die unbefugte Nutzung fremder Lagerflächen auf einem gemeinsam genutzten Grundstück ohne Vertrag.",
+          "Ein gerichtlicher Schadensersatzanspruch bei vorsätzlicher Beschädigung eines geliehenen Gegenstands.",
+          "Die zeitlich begrenzte Überlassung von Ackerland unter der Pflicht, die Hälfte der Ernte abzugeben.",
+          "Ein gesetzliches Verbot, ein unter Denkmalschutz stehendes Gebäude äußerlich zu verändern.",
+          "Das vertragliche Recht eines Verkäufers, eine veräußerte Sache innerhalb von fünf Jahren zurückzukaufen."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_39",
+        "word": "Dienstbarkeit",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdiːnstbaːɐ̯ˌkaɪ̯t/",
+        "trueDefinition": "Im Grundbuch eingetragenes Recht, ein fremdes Grundstück in bestimmter Weise zu nutzen oder zu beschränken, etwa durch ein Wegerecht oder Leitungsrecht.",
+        "fakeDefinitions": [
+          "Die gesetzliche Verpflichtung von Beamten, auch außerhalb ihrer regulären Arbeitszeit erreichbar zu sein.",
+          "Eine historische Abgabe leibeigener Bauern an den Grundherrn in Form unbezahlter Feldarbeit.",
+          "Die rechtliche Bindung eines Auszubildenden, nach der Prüfung im Lehrbetrieb weiterzuarbeiten.",
+          "Die förmliche Unterstellung einer unteren Behörde unter die fachlichen Weisungen eines Ministeriums.",
+          "Ein zivilrechtlicher Vertrag über wiederkehrende Wartungs- und Pflegeleistungen an einem Gebäude.",
+          "Die gerichtliche Auflage, eine Geldstrafe statt durch Zahlung durch gemeinnützige Arbeit abzugelten."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_40",
+        "word": "Erbbaurecht",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɛʁpbaʊ̯ˌʁɛçt/",
+        "trueDefinition": "Veräußerliches und vererbliches Recht, gegen einen regelmäßigen Zins auf oder unter einem fremden Grundstück ein eigenes Bauwerk zu errichten und zu besitzen.",
+        "fakeDefinitions": [
+          "Das gesetzliche Vorrecht des ältesten Erben, ein gemeinsam geerbtes Wohnhaus allein umzubauen.",
+          "Die behördliche Baugenehmigung zur Wiedererrichtung eines historischen Gebäudes auf alten Fundamenten.",
+          "Eine kommunale Vorschrift, wonach ländliche Hofstellen nur geschlossen an einen einzigen Erben fallen dürfen.",
+          "Das Recht einer Erbengemeinschaft, ein unbebautes Grundstück ohne Zustimmung der Nachbarn zu teilen.",
+          "Eine steuerliche Vergünstigung für Neubauten, die unmittelbar aus geerbtem Geldvermögen finanziert werden.",
+          "Die Pflicht eines Grundstückseigentümers, den Erben des Vorbesitzers ein lebenslanges Wohnrecht zu gewähren."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_41",
+        "word": "Grundschuld",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʁʊntˌʃʊlt/",
+        "trueDefinition": "Im Grundbuch eingetragene Belastung eines Grundstücks zur Sicherung eines Kredits, die rechtlich unabhängig vom Bestehen einer konkreten Forderung gilt.",
+        "fakeDefinitions": [
+          "Eine rückständige kommunale Grundsteuer, die beim Verkauf eines Hauses automatisch auf den Käufer übergeht.",
+          "Das juristische Maß der persönlichen Verantwortung eines Angeklagten vor Berücksichtigung mildernder Umstände.",
+          "Ein unanfechtbarer Mindestbetrag an Schadensersatz, den ein Schädiger bei grober Fahrlässigkeit leisten muss.",
+          "Eine vertragliche Sicherheitsleistung eines Mieters vor dem erstmaligen Einzug in eine Wohnung.",
+          "Die ursprüngliche Kreditsumme eines Darlehens ohne Berücksichtigung später aufgelaufener Zinsen.",
+          "Ein alter Rechtsbegriff für die gemeinsame Haftung mehrerer Nachbarn für Schäden an einem Grenzweg."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_42",
+        "word": "Kulanz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kuˈlant͡s/",
+        "trueDefinition": "Freiwilliges, großzügiges Entgegenkommen eines Unternehmens oder Vertragspartners, ohne dass hierfür eine rechtliche Verpflichtung besteht.",
+        "fakeDefinitions": [
+          "Eine amtliche Fristverlängerung vor Gericht bei unverschuldeter Verhinderung einer Prozesspartei.",
+          "Die vertraglich festgeschriebene Gewährleistungsdauer für technische Mängel an neu gekauften Waren.",
+          "Ein einvernehmlicher Vergleich zwischen Gläubiger und Schuldner unter Verzicht auf Verzugszinsen.",
+          "Die gesetzliche Befugnis eines Richters, sehr geringe Geldstrafen bei Ersttätern auszusetzen.",
+          "Ein kaufmännischer Preisnachlass für Stammkunden bei barer Bezahlung innerhalb weniger Tage.",
+          "Die stille Duldung geringfügiger Grenzüberschreitungen zwischen zwei benachbarten Grundstücken."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_43",
+        "word": "Arglist",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaʁkˌlɪst/",
+        "trueDefinition": "Bewusstes, täuschendes Verschweigen bekannter Mängel oder Vorspiegeln falscher Tatsachen, um einen Vertragspartner gezielt zu benachteiligen.",
+        "fakeDefinitions": [
+          "Die geplante Flucht eines bereits verurteilten Straftäters kurz vor Antritt seiner Haftstrafe.",
+          "Ein besonders schwerer Fall von Sachbeschädigung unter Verwendung falscher amtlicher Ausweise.",
+          "Das hartnäckige Verzögern eines Gerichtsverfahrens durch immer neue, offensichtlich haltlose Anträge.",
+          "Die heimliche Absprache zweier Bieter bei einer öffentlichen Versteigerung zum Drücken des Preises.",
+          "Eine historische Straftat, bei der Grenzsteine auf fremden Feldern heimlich bei Nacht versetzt wurden.",
+          "Die vorsätzliche Weitergabe vertraulicher Gerichtsakten an unbeteiligte Dritte vor Prozessbeginn."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_44",
+        "word": "Hehlerei",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/heːləˈʁaɪ̯/",
+        "trueDefinition": "Strafbares Ankaufen, Verbergen, Absetzen oder Weiterverkaufen von Sachen, die durch eine fremde Straftat wie Diebstahl erlangt wurden.",
+        "fakeDefinitions": [
+          "Das bewusste Verschweigen eigener Einkünfte gegenüber dem Finanzamt über mehrere Jahre hinweg.",
+          "Das unerlaubte Beherbergen einer polizeilich gesuchten Person in der eigenen Wohnung.",
+          "Die vorsätzliche Fälschung von Herkunftsstempeln auf hochwertigen Handelswaren.",
+          "Das heimliche Abhören und Aufzeichnen vertraulicher Geschäftsgespräche ohne Einwilligung.",
+          "Die gewerbsmäßige Ausübung eines handwerklichen Berufs ohne erforderliche behördliche Zulassung.",
+          "Das Verbreiten erfundener Gerüchte über einen geschäftlichen Mitbewerber zur Rufschädigung."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_45",
+        "word": "Unterschlagung",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˌʊntɐˈʃlaːɡʊŋ/",
+        "trueDefinition": "Rechtswidrige Zueignung einer fremden beweglichen Sache, die sich bereits im eigenen Besitz oder Gewahrsam befindet.",
+        "fakeDefinitions": [
+          "Das gewaltsame Aufbrechen eines verschlossenen Behälters zur Entwendung fremder Wertsachen.",
+          "Das absichtliche Weglassen belastender Beweismittel aus einer amtlichen Ermittlungsakte.",
+          "Der betrügerische Abschluss eines Kaufvertrags unter dem Namen einer nicht existierenden Firma.",
+          "Das heimliche Einschmuggeln unverzollter Handelswaren unter einer harmlosen Deckladung.",
+          "Die unbefugte Weitergabe von Geschäftsgeheimnissen an ein konkurrierendes Unternehmen.",
+          "Die rechtswidrige Kürzung von Lohnzahlungen durch einen Arbeitgeber trotz erbrachter Arbeitsleistung."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_46",
+        "word": "Meineid",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmaɪ̯nˌʔaɪ̯t/",
+        "trueDefinition": "Vorsätzliche falsche Aussage vor einem Gericht oder einer zuständigen Behörde nach vorheriger feierlicher Beeidigung.",
+        "fakeDefinitions": [
+          "Der feierliche Amtseid eines neu ernannten Richters vor dem erstmaligen Eintritt in eine Kammer.",
+          "Die förmliche Versicherung eines Schuldners, sämtliche eigenen Vermögenswerte vollständig angegeben zu haben.",
+          "Ein vertraglich bekräftigtes Schweigeversprechen zwischen Geschäftspartnern bei einer Firmengründung.",
+          "Die unberechtigte Verweigerung einer Zeugenaussage vor Gericht ohne gesetzliches Zeugnisverweigerungsrecht.",
+          "Der historische Treueschwur eines Schiffskapitäns auf die Gesetze seines Heimathafens.",
+          "Die nachträgliche Rücknahme eines bereits unterzeichneten Geständnisses unmittelbar vor der Urteilsverkündung."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_47",
+        "word": "Befangenheit",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/bəˈfaŋənhaɪ̯t/",
+        "trueDefinition": "Begründete Besorgnis mangelnder Unparteilichkeit eines Richters, Gutachters oder Amtsträgers in einem konkreten Verfahren.",
+        "fakeDefinitions": [
+          "Die vorübergehende Unfähigkeit eines Zeugen, sich vor Gericht klar an ältere Vorgänge zu erinnern.",
+          "Die rechtliche Bindung eines Gerichts an eine bereits früher ergangene Entscheidung einer höheren Instanz.",
+          "Die gesetzliche Einschränkung der Geschäftsfähigkeit einer Person während eines Betreuungsverfahrens.",
+          "Ein förmliches Berufsverbot für einen Anwalt nach schwerwiegenden Verstößen gegen die Standesregeln.",
+          "Die vorläufige Sicherstellung von Beweisstücken durch die Staatsanwaltschaft vor Prozessbeginn.",
+          "Die fehlende örtliche Zuständigkeit eines Amtsgerichts für einen auswärts geschlossenen Vertrag."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_48",
+        "word": "Plädoyer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/plɛdo̯aˈjeː/",
+        "trueDefinition": "Abschließende, zusammenfassende Schlussrede von Staatsanwaltschaft oder Verteidigung vor Gericht unmittelbar vor der Urteilsberatung.",
+        "fakeDefinitions": [
+          "Die schriftliche Anklageschrift der Staatsanwaltschaft, mit der ein Strafverfahren eröffnet wird.",
+          "Ein förmlicher Antrag auf erneute Vernehmung eines Zeugen nach Abschluss der Beweisaufnahme.",
+          "Die öffentliche Verlesung der vollständigen Urteilsbegründung durch den vorsitzenden Richter.",
+          "Ein einleitender Vortrag der Verteidigung zur persönlichen Lebensgeschichte des Angeklagten.",
+          "Die außergerichtliche Einigung zweier Streitparteien im Beisein eines neutralen Schlichters.",
+          "Das amtliche Wortprotokoll sämtlicher Zeugenaussagen während eines mehrtägigen Schwurgerichtsprozesses."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_49",
+        "word": "Pflichtteil",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpflɪçtˌtaɪ̯l/",
+        "trueDefinition": "Gesetzlich garantierter Mindestanteil am Nachlass für nahe Angehörige, der selbst bei ausdrücklicher Enterbung im Testament als Geldanspruch zusteht.",
+        "fakeDefinitions": [
+          "Derjenige Anteil an den Gerichtskosten, den auch die obsiegende Partei in Zivilprozessen vorstrecken muss.",
+          "Die verpflichtende finanzielle Rücklage eines Kaufmanns zur Absicherung unvorhergesehener Geschäftsschulden.",
+          "Der gesetzlich vorgeschriebene Eigenanteil eines Versicherten bei der Regulierung eines Haftpflichtschadens.",
+          "Die festgelegte Quote der Verfahrensakten, die ein Gericht mindestens dreißig Jahre lang aufbewahren muss.",
+          "Der Anteil am beschlagnahmten Vermögen, der nach einer Verurteilung direkt an die Staatskasse fällt.",
+          "Eine zwingend vorgeschriebene Klausel in jedem notariellen Grundstückskaufvertrag über die Übergabe."
+        ],
+        "deckId": "pack_de_nautical"
+      },
+      {
+        "id": "de_nau_50",
+        "word": "Schöffe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃœfə/",
+        "trueDefinition": "Ehrenamtlicher Laienrichter in deutschen Strafverfahren, der gleichberechtigt neben Berufsrichtern über Schuldfrage und Strafmaß mitentscheidet.",
+        "fakeDefinitions": [
+          "Ein vereidigter Gerichtsdiener, der für Ordnung im Sitzungssaal sorgt und Zeugen hereinruft.",
+          "Ein juristischer Berufsanfänger im Vorbereitungsdienst, der während der Verhandlung das Protokoll führt.",
+          "Ein amtlich bestellter Sachverständiger für die Schätzung gepfändeter Grundstücke und Wertsachen.",
+          "Ein historischer Bevollmächtigter einer Zunft, der Streitigkeiten unter Handwerksmeistern schlichtete.",
+          "Ein gewählter Vertreter der Gemeinde, der bei der Versiegelung eines Nachlasses als Zeuge anwesend ist.",
+          "Ein beamteter Vollstreckungsgehilfe des Finanzamts für die Einziehung überfälliger Steuerforderungen."
+        ],
+        "deckId": "pack_de_nautical"
+      }
+    ]
+  }
+}

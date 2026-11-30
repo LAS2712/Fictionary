@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_language",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_language",
+    "name": "Rhetoric, Music & Law",
+    "description": "Clever linguistic devices, obscure musical terms, legal oddities, and scholarly jargon.",
+    "emoji": "🎻",
+    "accentColorIndex": 7,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_lang_01",
+        "word": "Zeugma",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈzjuːɡ.mə/",
+        "trueDefinition": "A figure of speech in which a single verb or adjective governs two nouns in different senses, as in 'she broke his car and his heart'.",
+        "fakeDefinitions": [
+          "A curved wooden bridge fitted beneath the gut strings of a Renaissance lute.",
+          "An ancient Athenian legal decree banning theatrical satire during wartime.",
+          "The double-reed mouthpiece carved from seasoned cane for a baroque shawm.",
+          "A ceremonial wax seal impressed simultaneously by both parties to a medieval treaty.",
+          "A phonetic mark placed between vowels in Greek manuscripts to indicate a pause.",
+          "The formal closing salutation spoken by a presiding judge before recess."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_02",
+        "word": "Chiasmus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kaɪˈæz.məs/",
+        "trueDefinition": "A rhetorical device in which words or grammatical structures are repeated in reverse order, creating a mirror-like balance.",
+        "fakeDefinitions": [
+          "A sudden dissonant leap of a diminished seventh between two soprano phrases.",
+          "A formal written dissent filed by a minority of appellate judges in equity court.",
+          "The narrow notched groove along a violin fingerboard worn down by decades of playing.",
+          "A classical poetry meter alternating five accented syllables with two unaccented beats.",
+          "An archaic notary's flourish drawn diagonally across blank parchment margins to stop forgery.",
+          "A brief unplanned silence when an orator loses their place during a parliamentary debate."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_03",
+        "word": "Anacoluthon",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌæn.ə.kəˈluː.θɒn/",
+        "trueDefinition": "An abrupt grammatical shift or broken syntax mid-sentence, often used to convey excitement or natural speech.",
+        "fakeDefinitions": [
+          "An unaccompanied vocal canon sung in unison by three liturgical choirboys.",
+          "A medieval parchment docket listing uncollected fines from rural county courts.",
+          "A rare brass valve horn built without coiled tubing for royal hunting signals.",
+          "The opening footnote in a legal treatise summarizing superseded statutory rulings.",
+          "A poetic stanza whose final word must rhyme with the title of the work.",
+          "A wooden tuning wedge slipped between harpsichord strings during rehearsal."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_04",
+        "word": "Apophasis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˈpɒf.ə.sɪs/",
+        "trueDefinition": "The rhetorical tactic of raising a subject specifically by claiming one will not mention or discuss it.",
+        "fakeDefinitions": [
+          "The gradual fading of an organ pipe's tone after the bellows stop pumping.",
+          "A pretrial motion asking a magistrate to exclude anonymous hearsay letters.",
+          "The dropping of an unstressed final vowel when two Latin words merge in verse.",
+          "A decorative gold leaf capital illuminating the first line of a royal charter.",
+          "A brief rest measure inserted solely to let brass players empty valve condensation.",
+          "The formal renunciation of a hereditary peerage recorded before parliament."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_05",
+        "word": "Litotes",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈlaɪ.tə.tiːz/",
+        "trueDefinition": "A figure of speech employing deliberate understatement by negating the opposite, such as saying 'not bad' to mean 'good'.",
+        "fakeDefinitions": [
+          "Small engraved lead plates used by early Venetian printers to typeset musical sharps.",
+          "An archaic court fee paid in copper pence to file a minor boundary complaint.",
+          "A pair of lightweight boxwood drumsticks crafted for soft baroque kettledrum rolls.",
+          "The brief biographical headnote printed above an ancient Greek lyric fragment.",
+          "A statutory exemption excusing elderly landowners from serving on grand juries.",
+          "A delicately plucked lute accompaniment played softly beneath spoken theatrical prologues."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_06",
+        "word": "Metonymy",
+        "partOfSpeech": "noun",
+        "pronunciation": "/mɪˈtɒn.ɪ.mi/",
+        "trueDefinition": "A figure of speech in which a concept is referred to by the name of something closely associated with it, such as 'the crown' for monarchy.",
+        "fakeDefinitions": [
+          "The strict mechanical tempo set by a pendulum metronome in nineteenth-century conservatories.",
+          "A courtroom register recording every alias ever used by a repeat defendant.",
+          "The subtle pitch discrepancy between two instruments tuned to different historical standards.",
+          "A scholarly appendix indexing every geographic place-name mentioned in a chronicle.",
+          "The formal act of transferring copyright ownership from an author to a university press.",
+          "A choral rehearsal exercise sung exclusively on neutral syllables to align vowels."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_07",
+        "word": "Synecdoche",
+        "partOfSpeech": "noun",
+        "pronunciation": "/sɪˈnɛk.də.ki/",
+        "trueDefinition": "A figure of speech in which a part is made to represent the whole, or the whole represents a part, such as 'all hands on deck'.",
+        "fakeDefinitions": [
+          "A medieval Venetian civic council summoned to arbitrate maritime freight disputes.",
+          "A double-stopped violin chord played simultaneously across the lowest two strings.",
+          "The editorial practice of combining two conflicting manuscript editions into one text.",
+          "A legal presumption that all witnesses present at a signing understood its terms.",
+          "A rhythmic drum pattern shared across every instrumental section of an opera overture.",
+          "An archaic Greek syllabic alphabet preserved only on Cretan bronze tablets."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_08",
+        "word": "Asyndeton",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˈsɪn.dɪ.tən/",
+        "trueDefinition": "The deliberate omission of conjunctions between successive words or clauses to create a brisk, emphatic cadence.",
+        "fakeDefinitions": [
+          "A harmonic progression that resolves unexpectedly onto an unrelated minor chord.",
+          "A bailiff's written receipt confirming that a subpoena was delivered in person.",
+          "A curved metal mute clipped onto a cello bridge to dampen upper overtones.",
+          "An archaic Roman calendar rule adjusting leap days to align civic court terms.",
+          "A lyrical duet in which two singers perform completely independent melodies simultaneously.",
+          "The marginal gloss scribbled by medieval students beside confusing Latin verbs."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_09",
+        "word": "Polysyndeton",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌpɒl.iˈsɪn.dɪ.tən/",
+        "trueDefinition": "The deliberate repetition of conjunctions like 'and' or 'or' between consecutive clauses to lend solemnity or momentum.",
+        "fakeDefinitions": [
+          "A baroque keyboard mechanism allowing one key to strike three octave-spaced strings at once.",
+          "A joint legal covenant binding more than five neighboring parishes to maintain one bridge.",
+          "An intricate polyphonic motet written for twelve separate choir stalls.",
+          "A linguistic census mapping every regional dialect spoken within a single province.",
+          "A multi-tiered brass chandelier hung over classical chamber music recitals.",
+          "A formal parliamentary committee tasked with reconciling overlapping municipal bylaws."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_10",
+        "word": "Anaphora",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˈnæf.ər.ə/",
+        "trueDefinition": "The deliberate rhetorical repetition of the same word or phrase at the beginning of successive clauses or sentences.",
+        "fakeDefinitions": [
+          "A tall two-handled clay resonance jar buried beneath ancient theater seats to amplify voices.",
+          "A formal judicial reprimand issued to a barrister who interrupts opposing counsel.",
+          "The upward sweep of a conductor's baton signaling the orchestra to inhale together.",
+          "An obsolete Greek accent mark indicating that a vowel should be chanted on a rising pitch.",
+          "A statutory grace period granting debtors thirty extra days to answer a summons.",
+          "A decorative carved lyre emblem embossed onto antique leather law volumes."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_11",
+        "word": "Tmesis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/təˈmiː.sɪs/",
+        "trueDefinition": "The insertion of one word or phrase directly inside the middle of another word for humorous or emphatic effect.",
+        "fakeDefinitions": [
+          "The delicate splitting of horsehair strands by luthiers when rehairing a violin bow.",
+          "An ancient Athenian statute dividing contested farmland evenly along natural streams.",
+          "A subtle vocal tremor cultivated by seventeenth-century Italian castrati.",
+          "The sharp diagonal slash drawn through canceled entries in a royal court ledger.",
+          "A brief chromatic scale linking two contrasting movements of a string quartet.",
+          "The scholarly habit of citing obscure footnotes solely to intimidate rival critics."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_12",
+        "word": "Eggcorn",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɛɡ.kɔːrn/",
+        "trueDefinition": "A misheard word or phrase that substitutes similar-sounding words to create a new, oddly logical-looking expression.",
+        "fakeDefinitions": [
+          "An oval-shaped walnut resonator attached beneath antique Swiss zithers.",
+          "A medieval English manorial fine payable in poultry or bushels of winter oats.",
+          "A humorous theatrical aside whispered loudly to the front row during a farce.",
+          "A small brass inkwell shaped like an acorn kept on Victorian barristers' desks.",
+          "A dialect term for an overly pedantic grammar tutor in nineteenth-century boarding schools.",
+          "A clipped staccato ornament played on the wooden body of an acoustic guitar."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_13",
+        "word": "Retronym",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈrɛt.rə.nɪm/",
+        "trueDefinition": "A new modifying label coined for an older object or concept after newer technology appears, such as 'acoustic guitar' or 'snail mail'.",
+        "fakeDefinitions": [
+          "A poetic pseudonym spelled backward by Renaissance satirists to evade royal censors.",
+          "A legal clause applying a newly enacted tax schedule to transactions from the previous year.",
+          "A musical theme played strictly in reverse note order during the finale of a canon.",
+          "An obsolete place-name still preserved on official county land-title deeds.",
+          "A scholarly glossary translating medieval Latin legal maxims into modern English.",
+          "A vocal warm-up scale sung downward from the top of a singer's range to the bottom."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_14",
+        "word": "Contronym",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɒn.trə.nɪm/",
+        "trueDefinition": "A single word that carries two directly opposite meanings, such as 'cleave' (to split apart or cling together).",
+        "fakeDefinitions": [
+          "A counter-melody written for the bassoon that moves strictly opposite to the flute line.",
+          "A legal counterclaim filed simultaneously by a defendant during initial arraignment.",
+          "A formal parliamentary motion proposing the exact inverse of an amendment under debate.",
+          "A pair of rival stage names used by touring opera singers to dodge exclusivity contracts.",
+          "An archaic musical clef placing middle C on the lowest line of the staff.",
+          "A dialectical debating exercise in which students argue against their own written thesis."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_15",
+        "word": "Shibboleth",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈʃɪb.ə.lɛθ/",
+        "trueDefinition": "A password-like pronunciation, custom, or catchphrase that distinguishes members of an in-group from outsiders.",
+        "fakeDefinitions": [
+          "A ceremonial ram's horn sounded at dusk to close ancient Levantine trade courts.",
+          "A heavily annotated leather concordance cross-referencing legal precedents by keyword.",
+          "A low murmuring drone sustained by bass singers beneath a liturgical solo.",
+          "A notched cedar tally board used by grain merchants to record binding credit oaths.",
+          "A rare poetic stanza form requiring every line to begin with a sibilant consonant.",
+          "An antique silver bookmark weighted with tassels used on courtroom lecterns."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_16",
+        "word": "Solecism",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsɒl.ɪ.sɪz.əm/",
+        "trueDefinition": "A conspicuous grammatical blunder, nonstandard usage, or breach of polite social etiquette.",
+        "fakeDefinitions": [
+          "An unaccompanied solo passage improvised by a flutist before an orchestral coda.",
+          "The ancient Roman legal doctrine holding a lone witness insufficient to convict.",
+          "A poetic lament addressed directly to the setting sun at the close of a tragedy.",
+          "A dry scholarly preference for citing obscure Greek roots instead of plain English.",
+          "A court-ordered period of solitary reflection imposed on jurors before deliberation.",
+          "A bright metallic timbre produced by bowing a violin directly beside its bridge."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_17",
+        "word": "Catachresis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkæt.əˈkriː.sɪs/",
+        "trueDefinition": "The strained, deliberately paradoxical, or technically incorrect use of a word or mixed metaphor.",
+        "fakeDefinitions": [
+          "A sharp downward glissando executed across all four strings of a double bass.",
+          "The formal reading aloud of property boundaries before a county land auction.",
+          "An archaic Venetian court fine levied on printers who published uncorrected sheet music.",
+          "A dramatic rhetorical pause held until restless listeners fall completely silent.",
+          "The yellowing brittle edge along the outer margin of sixteenth-century law folios.",
+          "A sudden key modulation jumping directly from C major to F-sharp minor."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_18",
+        "word": "Pleonasm",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpliː.ə.næz.əm/",
+        "trueDefinition": "The use of redundant words beyond what is needed to convey an idea, such as 'free gift' or 'tuna fish'.",
+        "fakeDefinitions": [
+          "A lush orchestral chord built by stacking six consecutive thirds above a bass note.",
+          "An archaic legal petition pleading for mercy on grounds of extreme old age.",
+          "A decorative flourish of extra grace notes scribbled onto a score by a vain soloist.",
+          "The medieval practice of binding three separate parish charters into one heavy codex.",
+          "A resonant throat vibrato taught in classical Italian bel canto academies.",
+          "A courtroom transcript padded with verbatim descriptions of every spectator's gestures."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_19",
+        "word": "Exonym",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɛk.sə.nɪm/",
+        "trueDefinition": "A name assigned to a place, language, or people by outsiders that differs from the name locals use themselves.",
+        "fakeDefinitions": [
+          "A formal legal release discharging an executor once an estate has been fully settled.",
+          "An extra percussion instrument borrowed from military bands for a symphonic finale.",
+          "A forgotten dialect term revived artificially by nineteenth-century romantic novelists.",
+          "A marginal citation linking a national statute to a foreign international treaty.",
+          "The outer parchment cover wrapped around delicate medieval choral manuscripts.",
+          "An anonymous satirical pamphlet published outside a monarch's legal jurisdiction."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_20",
+        "word": "Sesquipedalian",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌsɛs.kwɪ.pɪˈdeɪ.li.ən/",
+        "trueDefinition": "Given to using overly long, polysyllabic words, or describing a word containing many syllables.",
+        "fakeDefinitions": [
+          "Written strictly for an organ pedalboard spanning one and a half octaves.",
+          "Lasting exactly eighteen months under a standard common-law commercial lease.",
+          "Composed in an unusual alternating rhythm of three beats followed by two.",
+          "Printed on oversized folio sheets measuring one and a half Roman feet tall.",
+          "Relating to traveling circuit judges who heard cases across three adjoining counties.",
+          "Paced at a stately ceremonial walking tempo suitable for royal processions."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_21",
+        "word": "Rubato",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ruːˈbɑː.toʊ/",
+        "trueDefinition": "Expressive rhythmic freedom in music where a performer subtly stretches and compresses tempo for emotional phrasing.",
+        "fakeDefinitions": [
+          "An antique Italian legal term for the theft of published opera libretti by rival theaters.",
+          "A rosewood chinrest carved to fit steeply angled baroque violins.",
+          "A brisk humorous verse stanza sung in rapid patter during comic intermezzos.",
+          "The crimson wax ribbon threaded through Venetian diplomatic treaties.",
+          "A harsh scraping sound produced when a cellist applies excessive rosin to a bow.",
+          "An informal court settlement reached privately in a judge's chambers before trial."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_22",
+        "word": "Sforzando",
+        "partOfSpeech": "noun",
+        "pronunciation": "/sfɔːrˈtsæn.doʊ/",
+        "trueDefinition": "A musical instruction calling for a sudden, sharp, forceful accent on a single note or chord.",
+        "fakeDefinitions": [
+          "An aggressive courtroom cross-examination designed to rattle an evasive witness.",
+          "A heavy brass mouthpiece engineered to widen the upper range of a French horn.",
+          "A dramatic rhetorical climax in which an orator pounds the lectern for emphasis.",
+          "A rapid duet of overlapping insults exchanged by rival clowns in Italian comedy.",
+          "A stiff leather case reinforced with steel corners for transporting concert cellos.",
+          "A mandatory legal levy imposed on Florentine guilds to fund public festivals."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_23",
+        "word": "Fermata",
+        "partOfSpeech": "noun",
+        "pronunciation": "/fɛərˈmɑː.tə/",
+        "trueDefinition": "A musical notation symbol directing the performer to sustain a note or rest longer than its written duration.",
+        "fakeDefinitions": [
+          "A binding temporary injunction halting construction on disputed urban property.",
+          "The lacquered wooden stopper inserted into the bell of a concert trumpet.",
+          "A closed-lip vocal hum practiced by choral tenors to warm up nasal resonance.",
+          "An official Italian customs stamp verifying that an antique violin is authentic.",
+          "A rhetorical technique of locking an opponent into a contradiction with one question.",
+          "A wrought-iron music stand bolted permanently to the floor of an opera pit."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_24",
+        "word": "Appoggiatura",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˌpɒdʒ.əˈtjʊər.ə/",
+        "trueDefinition": "A melodic ornament consisting of a leaning grace note that borrows accented time directly from the principal note.",
+        "fakeDefinitions": [
+          "A padded velvet shoulder rest strapped beneath a concert viola during long symphonies.",
+          "A formal diplomatic apology drafted jointly by two disputing foreign ministries.",
+          "A decorative arched niche carved behind choir stalls to project vocal acoustics.",
+          "An eloquent concluding flourish recited by Renaissance barristers before sentencing.",
+          "A sliding wooden music desk adjustable to three separate reading angles on a harpsichord.",
+          "A polite linguistic hedge used to soften an otherwise blunt literary critique."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_25",
+        "word": "Acciaccatura",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˌtʃæk.əˈtjʊər.ə/",
+        "trueDefinition": "An ultra-brief crushed grace note struck almost simultaneously with and immediately released into the main note.",
+        "fakeDefinitions": [
+          "A sudden discordant crash of cymbals signaling a villain's entrance in grand opera.",
+          "A summary dismissal of a frivolous lawsuit before opening statements begin.",
+          "A cramped scribbled shorthand used by Italian court reporters in the eighteenth century.",
+          "A clipped, percussive plucking technique played near the pegbox of a concert harp.",
+          "A rhetorical blunder in which a speaker accidentally swaps the first letters of two nouns.",
+          "A heavy brass paperweight shaped like a treble clef used in conservatory libraries."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_26",
+        "word": "Mordent",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɔːr.dənt/",
+        "trueDefinition": "A crisp musical ornament consisting of a single rapid alternation between a written note and the pitch just beside it.",
+        "fakeDefinitions": [
+          "A biting satirical epigram scribbled in the margin of a parliamentary bill.",
+          "A notched ivory saddle piece supporting gut strings across a baroque guitar bridge.",
+          "A sharp legal rebuttal that dismantles an opposing witness's entire timeline.",
+          "A bitter resinous lacquer brushed onto violin scroll carvings to deepen their shade.",
+          "A grim funerary march composed exclusively for muted trombones and snare drum.",
+          "A grammatical suffix in Old French that turns benign nouns into sharp insults."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_27",
+        "word": "Ostinato",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɒs.tɪˈnɑː.toʊ/",
+        "trueDefinition": "A short melodic phrase or rhythmic motif repeated persistently throughout a musical composition or passage.",
+        "fakeDefinitions": [
+          "A stubborn legal litigant barred by court order from filing further repetitive motions.",
+          "A rigid ivory tuning peg designed not to slip under humid Mediterranean theater lights.",
+          "A rhetorical fallacy of repeating an unproven premise louder until opponents give up.",
+          "A heavy iron damper bar pressed onto piano strings to mute evening practice.",
+          "An unyielding poetic rhyme scheme that repeats the exact same end-sound for twenty lines.",
+          "A seasoned orchestral librarian who refuses to let musicians mark scores in ink."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_28",
+        "word": "Hemiola",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌhɛm.iˈoʊ.lə/",
+        "trueDefinition": "A rhythmic shift in which three beats of equal length are sounded in the exact time normally allotted to two.",
+        "fakeDefinitions": [
+          "A half-sized training violin built for young conservatory prodigies under ten years old.",
+          "A semi-circular wooden jury box seating six assessors in ancient Athenian courts.",
+          "A poetic half-line deliberately left unfinished to signal a speaker's grief.",
+          "A split brass tuning fork capable of sounding both A and D reference pitches.",
+          "A legal rule dividing jointly inherited estates evenly between maternal and paternal lines.",
+          "A soft breathy flute harmonic achieved by covering only half of a tone hole."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_29",
+        "word": "Tessitura",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌtɛs.ɪˈtjʊər.ə/",
+        "trueDefinition": "The primary, most comfortable pitch range within which the majority of a vocal or instrumental part lies.",
+        "fakeDefinitions": [
+          "A woven silk lining glued inside antique wooden cases to cushion concert flutes.",
+          "The intricate narrative structure weaving three rival subplots together in an opera.",
+          "A sworn written attestation notarized by three independent guild witnesses.",
+          "The fine grain pattern of seasoned Alpine spruce prized for cello soundboards.",
+          "A formal rhetorical tapestry of classical quotations stitched into a graduation speech.",
+          "An official ledger charting every seating tier and ticket price in an Italian theater."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_30",
+        "word": "Coloratura",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkʌl.ər.əˈtjʊər.ə/",
+        "trueDefinition": "Elaborate, agile vocal ornamentation characterized by dazzling rapid scales, trills, arpeggios, and high leaps.",
+        "fakeDefinitions": [
+          "The historical practice of printing red and black musical notation on choir vellum.",
+          "A legal doctrine permitting vivid metaphorical exaggeration in commercial advertisements.",
+          "The translucent amber spirit varnish applied in twelve thin coats to Cremonese violins.",
+          "A rhetorical style overflowing with ornate adjectives and theatrical imagery.",
+          "An illuminated heraldic border painted around the margin of a royal patent.",
+          "A vibrant orchestral percussion section augmented with chimes, bells, and celesta."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_31",
+        "word": "Melisma",
+        "partOfSpeech": "noun",
+        "pronunciation": "/mɪˈlɪz.mə/",
+        "trueDefinition": "The expressive singing of a single syllable of text stretched gracefully across several consecutive musical notes.",
+        "fakeDefinitions": [
+          "A sweet honeyed lozenge brewed with licorice root for operatic sopranos before curtain.",
+          "A soothing rhetorical opening designed to calm a hostile parliamentary assembly.",
+          "A delicate wax-and-resin polish rubbed onto ebony clarinet keys to prevent sticking.",
+          "An archaic Byzantine tax levied on traveling minstrels performing at market fairs.",
+          "A gentle lyrical epilogue added to soften the grim verdict of a classical tragedy.",
+          "A soft felt strip glued underneath harpsichord jacks to silence mechanical clicks."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_32",
+        "word": "Stretto",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈstrɛt.toʊ/",
+        "trueDefinition": "A tense contrapuntal passage in a fugue where overlapping musical voices enter in tight, rapid succession before earlier ones finish.",
+        "fakeDefinitions": [
+          "A narrow alley beside Milanese opera houses where unpaid claqueurs waited for cues.",
+          "A strict judicial construction limiting a statute solely to its narrowest literal wording.",
+          "A tight leather strap buckled across an accordion bellows to lock it shut in transit.",
+          "A compressed verse form allowing no more than four syllables per poetic line.",
+          "A steep cramped wooden balcony positioned directly above the timpani in old concert halls.",
+          "A rapid-fire courtroom closing argument restricted by court clock to five minutes."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_33",
+        "word": "Ricercar",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌriː.tʃɛərˈkɑːr/",
+        "trueDefinition": "An intricate Renaissance or Baroque instrumental composition showcasing scholarly, continuous imitative counterpoint.",
+        "fakeDefinitions": [
+          "An official archival search conducted by clerks to verify centuries-old noble titles.",
+          "A slender ivory pitch-pipe blown quietly by choir directors before unaccompanied motets.",
+          "A poetic quest narrative structured around three failed riddles and one triumph.",
+          "A formal appellate review revisiting excluded evidence after a mistrial.",
+          "A small brass magnifying lens hinged onto a conductor's wooden podium.",
+          "A rare Venetian lute tuning requiring two extra bass strings strung beside the neck."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_34",
+        "word": "Passacaglia",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌpæs.əˈkɑːl.jə/",
+        "trueDefinition": "A stately Baroque musical form built on continuous variations unfolding above a slow, repeating bass-line theme.",
+        "fakeDefinitions": [
+          "A medieval Spanish municipal toll collected from traveling troubadours entering walled cities.",
+          "A ceremonial velvet procession sash worn by magistrates opening the autumn court term.",
+          "A wide decorative scroll carved along the tailpiece of an eighteenth-century bass viol.",
+          "A witty street-corner debate conducted entirely in improvised rhyming couplets.",
+          "A covered stone walkway linking a cathedral nave directly to its choir rehearsal hall.",
+          "A legal right-of-way allowing farmers to drive livestock across neighboring estates."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_35",
+        "word": "Sarabande",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsær.ə.bænd/",
+        "trueDefinition": "A slow, dignified Baroque dance in triple time characterized by an expressive emphasis on the second beat.",
+        "fakeDefinitions": [
+          "A braided crimson silk ribbon tied around official Supreme Court parchment bundles.",
+          "A curved wooden soundbox strap worn by strolling mandolin players in Naples.",
+          "A stately rhetorical peroration recited in slow cadence at state funerals.",
+          "An antique gilded headband worn by chorus leaders in French court ballets.",
+          "A long ornamental cadence played exclusively on bassoons at the close of a suite.",
+          "A formal legal truce suspending civil debt collection during royal jubilees."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_36",
+        "word": "Estoppel",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɪˈstɒp.əl/",
+        "trueDefinition": "A legal principle that bars a party from asserting a claim or fact contradicting their own prior statements or conduct.",
+        "fakeDefinitions": [
+          "A felt-tipped wooden plug inserted into organ pipes to silence defective reeds.",
+          "A sudden grammatical full stop inserted mid-verse to create jarring poetic suspense.",
+          "A brass wax-seal stamp kept under lock by the senior clerk of a probate court.",
+          "A heavy stone curbstone marking the outermost boundary of a medieval sanctuary.",
+          "A rhetorical interjection shouted by parliamentary speakers to halt unruly applause.",
+          "A medieval guild restriction limiting the number of apprentices a master luthier could train."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_37",
+        "word": "Subrogation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsʌb.rəˈɡeɪ.ʃən/",
+        "trueDefinition": "The legal substitution of one party, such as an insurer, into the shoes of another to pursue recovery from a responsible third party.",
+        "fakeDefinitions": [
+          "The quiet dropping of a bass melody down an entire octave in the final refrain.",
+          "A linguistic shift in which a formal aristocratic term degrades into everyday slang.",
+          "The formal demotion of a junior magistrate found guilty of judicial misconduct.",
+          "An underground vaulted courtroom used in Tudor London to store sealed tax ledgers.",
+          "The insertion of a subordinate clause inside parentheses to qualify a legal definition.",
+          "A choral arrangement assigning the main melody to the lowest alto voices."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_38",
+        "word": "Mandamus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/mænˈdeɪ.məs/",
+        "trueDefinition": "An extraordinary judicial writ issued by a superior court ordering a public official or lower tribunal to perform a mandatory legal duty.",
+        "fakeDefinitions": [
+          "A solemn Latin hymn chanted by cathedral canons upon installing a new dean.",
+          "A long-necked Italian mandolin tuned a fifth lower for orchestral bass lines.",
+          "An archaic rhetorical treatise cataloging fifty ways to open a courtroom speech.",
+          "A sealed leather briefcase carried by royal messengers delivering parliamentary bills.",
+          "A mandatory vocal cadence sung in unison at the close of a university convocation.",
+          "A statutory deadline requiring county sheriffs to post auction notices twenty days ahead."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_39",
+        "word": "Certiorari",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsɜːr.ʃəˈrɛər.aɪ/",
+        "trueDefinition": "A formal writ by which a higher appellate court orders a lower court to deliver the record of a case for review.",
+        "fakeDefinitions": [
+          "A notarized parchment certificate authenticating the pedigree of a rare Stradivarius cello.",
+          "A rhetorical device of citing three authoritative proverbs in rapid succession to settle debate.",
+          "The ceremonial Latin oath sworn by newly admitted barristers at the Inns of Court.",
+          "An Italian musical directive instructing soloists to play with absolute rhythmic certainty.",
+          "A medieval royal census confirming the exact acreage of tax-exempt abbey orchards.",
+          "A bound anthology of unanimously decided landmark judgments printed in crimson calfskin."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_40",
+        "word": "Replevin",
+        "partOfSpeech": "noun",
+        "pronunciation": "/rɪˈplɛv.ɪn/",
+        "trueDefinition": "A legal remedy allowing an owner to recover specific tangible personal property that has been wrongfully seized or detained.",
+        "fakeDefinitions": [
+          "A lively Baroque dance variation inserted between two slower movements of a partita.",
+          "The formal restocking of parchment, quills, and sealing wax in a medieval chancery.",
+          "A rhetorical tactic of answering an opponent's sarcasm with exaggerated polite agreement.",
+          "A written surety bond posted by theater managers to insure borrowed orchestral instruments.",
+          "An archaic linguistic rule requiring plural verbs after collective courtroom titles.",
+          "The annual re-binding of tattered parish marriage registers in fresh vellum."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_41",
+        "word": "Escheat",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɪsˈtʃiːt/",
+        "trueDefinition": "The reversion of unclaimed property or a deceased person's estate without lawful heirs back to the state or crown.",
+        "fakeDefinitions": [
+          "A petty courtroom trick of concealing an inconvenient precedent inside an unrelated footnote.",
+          "A crisp parchment slip pasted over a misprinted measure in an engraved musical score.",
+          "An archaic tax levied on foreign fiddlers performing at English harvest fairs.",
+          "The formal expulsion of a disruptive spectator from a parliamentary gallery.",
+          "A narrow wooden wedge tapped beneath a harpsichord leg to level the frame on stone floors.",
+          "A sarcastic literary parody written strictly to expose a rival poet's plagiarism."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_42",
+        "word": "Chattel",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtʃæt.əl/",
+        "trueDefinition": "Any movable item of tangible personal property, as distinguished from real estate and permanent buildings.",
+        "fakeDefinitions": [
+          "A brisk humorous patter song delivered rapidly by a comic baritone in light opera.",
+          "A small wooden clapper struck by court criers to silence noisy medieval galleries.",
+          "Idle courtroom gossip exchanged by waiting barristers outside the main chambers.",
+          "A short decorative chain linking a judge's silver pocket watch to his wool waistcoat.",
+          "An archaic rural dialect term for informal verbal agreements made over a handshake.",
+          "A carved oak lectern drawer reserved for storing spare goose-quill pens."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_43",
+        "word": "Bailment",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbeɪl.mənt/",
+        "trueDefinition": "The lawful temporary delivery of personal goods into another party's possession for safekeeping, transport, or repair.",
+        "fakeDefinitions": [
+          "A formal court order releasing a minor debtor on condition of weekly appearances.",
+          "The carved wooden railing separating spectators from the barristers' bench in court.",
+          "A dramatic operatic lament sung by an unjustly imprisoned hero in Act Two.",
+          "A bundled stack of bound parliamentary statutes tied tightly with green linen tape.",
+          "The legal fee paid to a sheriff for safeguarding livestock seized during a border dispute.",
+          "A rhetorical escape clause allowing a debater to retract an overstated claim gracefully."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_44",
+        "word": "Usufruct",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈjuː.zjʊ.frʌkt/",
+        "trueDefinition": "The legal right to use and enjoy the profits or produce of property owned by another person, provided it is not damaged.",
+        "fakeDefinitions": [
+          "An unlawful usurious interest rate concealed inside a medieval merchant's grain loan.",
+          "A fruitful rhetorical metaphor recycled so frequently that it loses all persuasive force.",
+          "A ceremonial basket of orchard fruit presented to circuit judges upon arriving in town.",
+          "A rare wooden baroque oboe carved from seasoned pear or plum wood for warm tone.",
+          "The statutory right of an author to reclaim royalties from out-of-print editions.",
+          "A botanical glossary attached to Roman agricultural statutes regulating vineyard leases."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_45",
+        "word": "Barratry",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbær.ə.tri/",
+        "trueDefinition": "The legal offense of persistently stirring up groundless lawsuits, or willful misconduct by a ship's master against its owners.",
+        "fakeDefinitions": [
+          "The polished oak gallery railing behind which junior barristers wait to address the bench.",
+          "A boisterous brass fanfare blown by three trumpets to announce a royal proclamation.",
+          "An ornate system of horizontal bar-lines separating irregular meters in modern symphonies.",
+          "The medieval practice of bartering printed law digests in place of silver coins.",
+          "A loud theatrical quarrel improvised onstage between rival comedic servants.",
+          "A formal examination administered to law clerks seeking promotion to senior notary."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_46",
+        "word": "Champerty",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtʃæm.pər.ti/",
+        "trueDefinition": "An unlawful arrangement in which an outside party finances someone else's lawsuit in return for a share of the proceeds.",
+        "fakeDefinitions": [
+          "A lively medieval courtly song celebrating victorious jousting champions at spring feasts.",
+          "A decorative gilt border stamped around the spine of bound English common-law reports.",
+          "An archaic royal privilege granting dukes exclusive hunting rights in crown forests.",
+          "A spirited vocal duet sung in alternating verses during French comic operas.",
+          "The official ceremonial toast raised by barristers at the close of the Michaelmas term.",
+          "A linguistic borrowing in which a Norman French legal noun replaces an Old English verb."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_47",
+        "word": "Tortfeasor",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɔːrt.fiː.zər/",
+        "trueDefinition": "A person or organization that commits a civil wrong causing harm or loss that results in legal liability.",
+        "fakeDefinitions": [
+          "A medieval apprentice baker fined by civic guilds for selling underweight pastry pies.",
+          "A twisted spiral iron key used to tighten the gut strings of a Renaissance harp.",
+          "A court-appointed appraiser who calculates the value of damaged merchant freight.",
+          "An overly convoluted legal writer notorious for crafting unreadable hundred-word sentences.",
+          "A minor bailiff responsible for escorting reluctant witnesses into civil chambers.",
+          "A curved wooden clamp used by luthiers to press glued ribs onto a violin mold."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_48",
+        "word": "Demurrer",
+        "partOfSpeech": "noun",
+        "pronunciation": "/dɪˈmɜːr.ər/",
+        "trueDefinition": "A formal legal pleading asserting that even if all facts alleged by the opposing side are true, they establish no valid legal claim.",
+        "fakeDefinitions": [
+          "A soft hushed murmur sweeping through an opera house before the overture begins.",
+          "A shy rhetorical opening in which a speaker claims total unworthiness before lecturing.",
+          "A polite appellate judge known for softening harsh reversals with generous praise.",
+          "A velvet acoustic curtain hung behind chamber ensembles to tame echoing stone walls.",
+          "A statutory penalty charged to shipowners who delay unloading cargo past agreed dates.",
+          "A hesitant grammatical filler phrase inserted while an orator searches for a quotation."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_49",
+        "word": "Curtilage",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɜːr.tɪ.lɪdʒ/",
+        "trueDefinition": "The enclosed yard, garden, and outbuildings immediately surrounding a dwelling, treated under law as part of the home.",
+        "fakeDefinitions": [
+          "A shortened abridged edition of a four-hour baroque opera prepared for provincial tours.",
+          "The heavy crimson velvet stage curtain raised manually by counterweight pulleys.",
+          "An archaic courtroom fine imposed on barristers who arrive without properly powdered wigs.",
+          "The brisk grammatical clipping of formal titles into blunt single-syllable nicknames.",
+          "A curved wooden acoustic shell erected behind outdoor summer symphony orchestras.",
+          "The brief closing summary printed on the outside flap of a folded royal writ."
+        ],
+        "deckId": "pack_en_language"
+      },
+      {
+        "id": "en_lang_50",
+        "word": "Novation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/noʊˈveɪ.ʃən/",
+        "trueDefinition": "The consensual legal substitution of a brand-new contract or new contracting party in place of an existing binding obligation.",
+        "fakeDefinitions": [
+          "The inventive introduction of an unexpected jazz rhythm into a traditional classical sonata.",
+          "A formal ceremony admitting freshly licensed law graduates to argue before the high court.",
+          "The coining of a striking new literary word that rapidly enters everyday speech.",
+          "A revised orchestral score re-engraved with modern clefs for contemporary brass players.",
+          "An archaic nine-day waiting period required before a newly drafted bylaw took effect.",
+          "A bright lyrical opening motif played solo on the oboe to introduce a symphony's theme."
+        ],
+        "deckId": "pack_en_language"
+      }
+    ]
+  }
+}

@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_food",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_food",
+    "name": "Forgotten Feasts & Kitchen Lore",
+    "description": "Antique beverages, historic dishes, strange ingredients, and peculiar culinary techniques.",
+    "emoji": "🍳",
+    "accentColorIndex": 3,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_fd_01",
+        "word": "Barm",
+        "partOfSpeech": "noun",
+        "pronunciation": "/bɑːrm/",
+        "trueDefinition": "The frothy yeast foam formed on the surface of fermenting ale or beer, historically skimmed off to leaven bread.",
+        "fakeDefinitions": [
+          "A wide pewter ladle with slotted edges used to lift poached eggs from simmering broth.",
+          "A smoky Scottish seasoning made from dried peat-smoked barley husks.",
+          "The caramelized dark crust that forms along the bottom of a cast-iron stewpot.",
+          "A heavy woolen apron worn by Victorian pastry cooks while glazing hot sugar.",
+          "A tart winter preserve boiled from wild hawthorn berries and brown malt vinegar.",
+          "The wooden paddle used in cider mills to stir crushed apples before pressing."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_02",
+        "word": "Posset",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɒs.ɪt/",
+        "trueDefinition": "A historic British hot drink made of milk curdled with ale or wine, often sweetened and flavored with warming spices.",
+        "fakeDefinitions": [
+          "A miniature earthenware jug with two spouts designed to pour oil and vinegar simultaneously.",
+          "A savory pie crust folded into pleated pockets around spiced venison mince.",
+          "A small brass weight hung from a roasting spit to keep meat turning evenly.",
+          "An aromatic bundle of dried thyme and bay twigs tucked inside a simmering stockpot.",
+          "A medieval banquet side dish of roasted chestnuts glazed in salted duck fat.",
+          "A shallow copper tray used for chilling hand-dipped candied citrus peels."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_03",
+        "word": "Verjuice",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈvɜːr.dʒuːs/",
+        "trueDefinition": "A sharp, acidic culinary liquid pressed from unripe grapes, crabapples, or other sour green fruits.",
+        "fakeDefinitions": [
+          "A vibrant green herbal liqueur distilled from young spruce tips and wild fennel.",
+          "The first thin trickle of sweet sap tapped from maple trees after an early frost.",
+          "A pale emerald glaze brushed onto roast lamb using crushed mint and gooseberry jelly.",
+          "The savory drippings collected beneath spit-roasted game birds seasoned with sage.",
+          "A bitter apothecary tonic brewed from steeped green walnut shells and brandy.",
+          "An antique French measuring cup calibrated specifically for straining clear broths."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_04",
+        "word": "Salmagundi",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsæl.məˈɡʌn.di/",
+        "trueDefinition": "A grand, ornate platter salad of chopped cooked meats, anchovies, hard-boiled eggs, vegetables, and herbs arranged in decorative rows.",
+        "fakeDefinitions": [
+          "A fiery West Indian pepper relish aged in charred oak casks for three winters.",
+          "A three-tiered silver centerpiece filled with crystallized ginger and salted almonds.",
+          "A thick Venetian seafood chowder thickened with squid ink and toasted polenta.",
+          "A fermented brine of pickled caper buds and lemon rinds used to cure fresh mackerel.",
+          "An heirloom Sicilian eggplant with striped violet skin prized for charcoal roasting.",
+          "A celebratory harvest cake baked with toasted pine nuts, saffron, and sweet wine."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_05",
+        "word": "Flummery",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈflʌm.ər.i/",
+        "trueDefinition": "A traditional soft, sweet dessert pudding made from boiled oatmeal flour, starch, milk, and sugar, often set in a mold.",
+        "fakeDefinitions": [
+          "The delicate lacy froth that rises to the top of simmering clarified butter.",
+          "A whisked savory sauce of horseradish, egg yolk, and warm vinegar served over boiled beef.",
+          "A theatrical Victorian dining custom of igniting brandy over hollow spun-sugar domes.",
+          "The fine papery chaff blown away from roasted buckwheat groats before milling.",
+          "A crisp fried fritter stuffed with tart rhubarb compote and dusted in cinnamon.",
+          "An iron baking frame lined with parchment for shaping slender almond tuile wafers."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_06",
+        "word": "Orgeat",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɔːrˈʒɑː/",
+        "trueDefinition": "A sweet, milky syrup made from blanched almonds, sugar, and orange-flower or rose water, traditionally used in cocktails and refreshments.",
+        "fakeDefinitions": [
+          "A rich French duck-liver terrine encased in a thick layer of spiced golden fat.",
+          "A stone-ground medieval flour blended equally from roasted oats and dried peas.",
+          "A sharp Provençal mustard compounded with crushed garlic, tarragon, and white wine.",
+          "A tall fluted glass decanter used to aerate aged fortified dessert wines.",
+          "A pickled delicacy made from tender young barley shoots steeped in honeyed vinegar.",
+          "A rustic Provençal hearth bread studded with cured black olives and coarse sea salt."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_07",
+        "word": "Switchel",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈswɪtʃ.əl/",
+        "trueDefinition": "A historic American haymakers' thirst-quenching beverage made from cold water, apple cider vinegar, ginger, and molasses or honey.",
+        "fakeDefinitions": [
+          "A slender birch whisk tied at the handle for whipping cream in deep stoneware crocks.",
+          "A crisp Pennsylvania Dutch pretzel dipped in warm lye and topped with caraway seeds.",
+          "A tangy colonial mustard relish prepared from chopped green tomatoes and cider.",
+          "An iron hearth hook that lets a cook pivot a heavy stew kettle away from open flames.",
+          "A spiced dried-apple turnover fried in lard and eaten cold by nineteenth-century loggers.",
+          "A small wooden funnel used to pour melted beeswax over sealed jam jars."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_08",
+        "word": "Frumenty",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfruː.mən.ti/",
+        "trueDefinition": "A medieval English porridge of boiled cracked wheat simmered in milk or broth, often enriched with egg yolks, spices, and dried currants.",
+        "fakeDefinitions": [
+          "A bubbly fermented cider pressed exclusively from windfall winter apples.",
+          "A rustic Normandy cheese washed daily in plum brandy until its rind turns amber.",
+          "A dense, dark gingerbread loaf spiced heavily with black pepper and treacle.",
+          "The tart, jammy sediment left at the bottom of an aging port wine barrel.",
+          "A braided harvest pastry filled with poached quince and toasted hazelnuts.",
+          "A spiced herb butter packed into earthenware crocks to keep through Lent."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_09",
+        "word": "Sillabub",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsɪl.ə.bʌb/",
+        "trueDefinition": "An old English frothy dessert or beverage made by curdling sweet cream or milk with wine, cider, sugar, and grated citrus zest.",
+        "fakeDefinitions": [
+          "A tall, bubbly sourdough starter revived with warm honey and rye meal before baking.",
+          "A spongy boiled pudding studded with candied angelica stems and served with custard.",
+          "A small silver skimmer with heart-shaped perforations used to lift foam off hot cocoa.",
+          "A sweet Georgian tea biscuit brushed with egg white and pressed with floral stamps.",
+          "A gentle simmering technique for poaching pear halves in spiced elderflower syrup.",
+          "A pale herbal vinegar infused with lemon balm, burnet leaves, and pink peppercorns."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_10",
+        "word": "Comfit",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkʌm.fɪt/",
+        "trueDefinition": "A traditional confection consisting of a seed, nut, or tiny piece of spice coated in successive smooth layers of hardened sugar.",
+        "fakeDefinitions": [
+          "A slow-braised earthenware casserole of winter root vegetables sealed with pastry dough.",
+          "A pleated linen napkin folded to cradle warm dinner rolls at formal banquets.",
+          "A fragrant tea blend of dried rose petals, cardamom pods, and toasted orange peel.",
+          "A heavy bronze mortar built specifically for pounding dried cloves into fine dust.",
+          "A glazed fruit tartlet filled with whipped ricotta and roasted figs.",
+          "An eighteenth-century pocket box designed to hold spiced breath pastilles."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_11",
+        "word": "Caudle",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɔː.dəl/",
+        "trueDefinition": "A warm, restorative historic gruel made of thin oatmeal mixed with wine or ale, beaten egg, sugar, and nutmeg, often given to invalids.",
+        "fakeDefinitions": [
+          "A lidded pewter dish heated from beneath by a small reservoir of boiling water.",
+          "A rich Welsh rarebit spread blended with mustard, cheddar, and dark stout.",
+          "The glossy skin that forms atop slowly cooling spiced rice pudding.",
+          "A sweet coiled pastry filled with currants and glazed with lemon icing.",
+          "A heavy iron skimmer used to scoop curdled cheese curds from a copper vat.",
+          "A delicate poached cod fillet bathed in buttered parsley and caper sauce."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_12",
+        "word": "Marchpane",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɑːrtʃ.peɪn/",
+        "trueDefinition": "An archaic English term for marzipan, a molded Renaissance confection of pounded almonds, fine sugar, and rosewater.",
+        "fakeDefinitions": [
+          "A flat, crisp spring oatcake baked traditionally on the first thawed hearth of March.",
+          "A square copper roasting pan divided into compartments for cooking three sauces at once.",
+          "A spiced Tudor wine punch served warm in wooden bowls during Lenten fairs.",
+          "A decorative icing lattice piped across the top of ceremonial wedding pies.",
+          "A cured shoulder of spring lamb smoked lightly over green applewood embers.",
+          "A thin wafer of pressed quince paste sliced and served alongside aged sheep cheese."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_13",
+        "word": "Ratafia",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌræt.əˈfiː.ə/",
+        "trueDefinition": "A sweet cordial or liqueur steeped with bitter fruit kernels such as peach or apricot pits, or a crisp almond-flavored macaroon biscuit.",
+        "fakeDefinitions": [
+          "A fiery Sicilian tomato conserve sun-dried on wooden boards until thick as paste.",
+          "A tall cylindrical brass coffee mill fitted with a folding crank handle.",
+          "A layered Venetian pasta baked with rabbit ragout, sage, and grated pecorino.",
+          "A sharp herbal cheese curd wrapped tightly in chestnut leaves and aged underground.",
+          "A ceremonial tasting spoon passed between vintners when finalizing a barrel sale.",
+          "A flaky Maltese meat pastry seasoned with cumin, peas, and pickled lemons."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_14",
+        "word": "Panada",
+        "partOfSpeech": "noun",
+        "pronunciation": "/pəˈnɑː.də/",
+        "trueDefinition": "A thick culinary paste made by cooking breadcrumbs or flour in milk, stock, or water, used as a binder for stuffings and delicate dumplings.",
+        "fakeDefinitions": [
+          "A crisp Catalan flatbread blistered over olivewood coals and brushed with roasted garlic.",
+          "A chilled Spanish almond soup garnished with peeled green grapes and olive oil.",
+          "A curved cast-iron skillet designed specifically for flipping thin buckwheat crepes.",
+          "A festive layered fruit punch garnished with sliced blood oranges and cinnamon sticks.",
+          "A cured Iberian pork sausage seasoned generously with smoked sweet paprika.",
+          "A sweet pastry turnover filled with stewed pumpkin, honey, and toasted sesame seeds."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_15",
+        "word": "Junket",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdʒʌŋ.kɪt/",
+        "trueDefinition": "A delicate, lightly sweetened custard-like dessert made of milk gently coagulated with rennet and dusted with nutmeg.",
+        "fakeDefinitions": [
+          "A woven rush basket traditionally used by Cornish fisherfolk to carry fresh pilchards.",
+          "A spiced cider toddy stirred with a red-hot fireplace poker just before serving.",
+          "A crumbly tea cake studded with candied orange peel and caraway seeds.",
+          "A savory hash of leftover Sunday roast fried crisp with diced turnips and onions.",
+          "A hand-carved wooden stamp used to emboss decorative thistle patterns onto fresh butter.",
+          "A tangy pickled relish made from chopped green walnuts, shallots, and malt vinegar."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_16",
+        "word": "Galantine",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɡæl.ənˈtiːn/",
+        "trueDefinition": "A classic French dish of boned poultry or meat stuffed with seasoned forcemeat, poached, pressed, and served chilled coated in savory aspic.",
+        "fakeDefinitions": [
+          "A gilded Renaissance goblet shaped like a sailing ship for serving spiced banquet wines.",
+          "A crisp, paper-thin waffle cookie flavored with aniseed and rolled while still hot.",
+          "A medieval green herb sauce thickened with toasted almonds and stale bread.",
+          "A glossy sugar glaze boiled with white wine to coat whole poached pears.",
+          "A tall fluted copper mold used for baking towering brioche loaves.",
+          "A delicate poached egg served atop an artichoke heart with lemon butter."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_17",
+        "word": "Quenelle",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kəˈnɛl/",
+        "trueDefinition": "A light, three-sided oval dumpling made from finely pureed fish, poultry, or veal bound with egg and panada, gently poached in broth.",
+        "fakeDefinitions": [
+          "A slender silver pastry tube tipped with star teeth for piping meringue borders.",
+          "A bitter Provençal aperitif wine infused with cinchona bark and dried orange zest.",
+          "A caramelized apple tart baked upside down under a blanket of crisp puff pastry.",
+          "A small hand-held zester that shaves citrus peel into neat spiral curls.",
+          "A fragrant French spice blend of white pepper, clove, mace, and dried lavender.",
+          "A shallow oval porcelain gratin dish used for broiling individual servings of oysters."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_18",
+        "word": "Olla",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɒl.ə/",
+        "trueDefinition": "A wide-mouthed unglazed earthen cooking pot, or a rich, slow-simmered Spanish stew of meats, chickpeas, and vegetables cooked in one.",
+        "fakeDefinitions": [
+          "A sweet Moorish syrup boiled down from fresh figs, star anise, and dark honey.",
+          "A flat, oiled stone griddle used for charring thin corn cakes over hearth embers.",
+          "A cold Catalan sauce of pounded roasted almonds, olive oil, and sherry vinegar.",
+          "A dried winter squash whose hollowed rind serves as a vessel for fermenting cider.",
+          "A crisp fried doughnut ring dipped in hot spiced chocolate at dawn.",
+          "A pickled olive variety cured in wild rosemary brine and crushed coriander seeds."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_19",
+        "word": "Shrub",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ʃrʌb/",
+        "trueDefinition": "An old-fashioned concentrated fruit syrup preserved with vinegar and sugar, diluted with water or spirits to make a tangy drink.",
+        "fakeDefinitions": [
+          "A stiff bundle of dried heather twigs used by bakers to sweep ash off brick oven floors.",
+          "A dense, crumbly shortbread biscuit seasoned with crushed juniper berries.",
+          "A savory marinade of coarse salt, crushed peppercorns, and brown sugar rubbed onto cured pork.",
+          "A tart wild plum native to English hedgerows and used exclusively for jelly.",
+          "A wooden stirrer with a notched tip for muddling fresh mint in copper mugs.",
+          "The crispy brown trimmings carved from the outer edge of a slow-roasted brisket."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_20",
+        "word": "Mum",
+        "partOfSpeech": "noun",
+        "pronunciation": "/mʌm/",
+        "trueDefinition": "A strong, dark, lightly hopped German wheat beer originally brewed in Brunswick and historically infused with herbs and spruce shoots.",
+        "fakeDefinitions": [
+          "A quiet overnight bread-proofing method that uses zero kneading and chilled cellar air.",
+          "A thick, treacly preserve boiled from overripe mulberries and dark rum.",
+          "A miniature earthenware butter crock sealed with a rim of cool salted water.",
+          "A bland nursery broth of simmered veal knuckle and pearl barley served to teething infants.",
+          "A soft pickled chrysanthemum petal served as a palate cleanser between fish courses.",
+          "A dense spiced fruitcake wrapped in waxed linen and aged for a full year."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_21",
+        "word": "Hippocras",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhɪp.ə.kræs/",
+        "trueDefinition": "A medieval European spiced wine sweetened with honey or sugar and strained clear through a conical cloth sleeve.",
+        "fakeDefinitions": [
+          "A bitter Renaissance salad green prized for its pungent, peppery winter leaves.",
+          "A ceremonial two-handled banquet carving knife with a curved silver tip.",
+          "A thick Greek honey glaze thickened with toasted sesame meal and mastic resin.",
+          "An elaborate roasted peacock centerpiece served re-dressed in its own tail feathers.",
+          "A medicinal barley water steeped with dried violet blossoms and licorice root.",
+          "A layered medieval jelly set in alternating stripes of saffron yellow and berry crimson."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_22",
+        "word": "Metheglin",
+        "partOfSpeech": "noun",
+        "pronunciation": "/məˈθɛɡ.lɪn/",
+        "trueDefinition": "A traditional Welsh-style spiced mead fermented from honey and infused with culinary herbs, roots, or aromatic spices.",
+        "fakeDefinitions": [
+          "A crisp griddle scone baked from toasted buckwheat flour and buttermilk.",
+          "A savory medieval leek pie topped with a lattice of saffron-tinted pastry.",
+          "A carved wooden ladle hung beside farmhouse hearths for skimming cream off milk pans.",
+          "A sharp smoked sheep cheese aged inside caves lined with dried bracken.",
+          "A dark herbal vinegar brewed from fermented meadowsweet flowers and cider.",
+          "A festive Welsh harvest stew of mutton neck, pearl barley, and wild sorrel."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_23",
+        "word": "Perry",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɛr.i/",
+        "trueDefinition": "A crisp alcoholic beverage fermented from the pressed juice of specially cultivated astringent pears, closely related to cider.",
+        "fakeDefinitions": [
+          "A delicate poached sea-perch fillet served chilled under a blanket of herb mayonnaise.",
+          "A flaky Victorian hand pie stuffed with spiced minced beef and pickled walnuts.",
+          "A finely ground peppercorn blend mixed with dried orange zest for seasoning game.",
+          "A shallow pewter tasting saucer used by wine merchants to inspect clarity by candlelight.",
+          "A sweet quince marmalade cut into tiny diamond lozenges and dusted with icing sugar.",
+          "A light, frothy almond milk simmered with cardamom and served over hot rice."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_24",
+        "word": "Cyser",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsaɪ.zər/",
+        "trueDefinition": "An alcoholic honey wine crafted by fermenting fresh apple juice or cider directly together with honey.",
+        "fakeDefinitions": [
+          "A small two-pronged silver fork designed for spearing pickled cherries from tall jars.",
+          "A crisp Swiss fried potato cake bound with grated alpine cheese and nutmeg.",
+          "A dense, dark rye sourdough baked inside a lidded clay bell over glowing embers.",
+          "A tart herbal digestive tea steeped from dried cypress needles and lemon peel.",
+          "A savory medieval broth of simmered goose giblets thickened with toasted oats.",
+          "A wooden apple-coring cylinder stamped with brass teeth along its lower rim."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_25",
+        "word": "Braggot",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbræɡ.ət/",
+        "trueDefinition": "An ancient hybrid alcoholic beverage brewed from a fermenting blend of malted grain and honey, often spiced with herbs.",
+        "fakeDefinitions": [
+          "A crusty, twisted loaf of spiced festival bread studded with dried figs and anise.",
+          "A thick savory mutton stew thickened with ground split peas and stale bread.",
+          "A heavy iron spit rack with notched teeth for raising or lowering roasting joints.",
+          "A pungent fermented cabbage relish seasoned with juniper berries and caraway.",
+          "A crumbly aged goat cheese coated in crushed black peppercorns and olive oil.",
+          "A coarse copper grater used to shred whole nutmegs directly into hot punch."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_26",
+        "word": "Posca",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɒs.kə/",
+        "trueDefinition": "A refreshing ancient Roman thirst-quenching drink made of water mixed with sour wine vinegar and occasionally seasoned with herbs.",
+        "fakeDefinitions": [
+          "A crisp Roman sesame wafer baked on hot terracotta tiles and drizzled with honey.",
+          "A cured pork jowl seasoned with crushed fennel seeds and dried over oak smoke.",
+          "A shallow two-handled terracotta bowl used for pounding garlic and pine nuts.",
+          "A thick Mediterranean fish stew enriched with saffron, leeks, and crusty bread.",
+          "A sweet Easter cheese bread braided around whole dyed eggs before baking.",
+          "A tangy olive brine used to preserve wild fig buds through dry summers."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_27",
+        "word": "Kvass",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kvɑːs/",
+        "trueDefinition": "A mildly alcoholic, tangy Eastern European beverage traditionally fermented from toasted rye bread, water, and malt or fruit.",
+        "fakeDefinitions": [
+          "A rich Baltic soup of smoked eel, sour cream, and fresh dill served chilled.",
+          "A dense, dark honey cake layered with tart lingonberry jam and walnuts.",
+          "A curved birchwood scoop used to lift salted herring from wooden brine barrels.",
+          "A flaky hand-folded dumpling stuffed with braised sauerkraut and wild mushrooms.",
+          "A coarse smoked sea salt blended with dried garlic and caraway for seasoning roasts.",
+          "A thick boiled porridge of buckwheat groats topped with fried onions and goose fat."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_28",
+        "word": "Kumis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkuː.mɪs/",
+        "trueDefinition": "A lightly alcoholic, effervescent fermented dairy beverage traditionally made from mare's milk across the Central Asian steppes.",
+        "fakeDefinitions": [
+          "A fragrant Middle Eastern spice mix of toasted cumin, sumac, and dried rosebuds.",
+          "A flaky phyllo pastry rolled into tight cigars around spiced lamb and pine nuts.",
+          "A sun-dried apricot leather pounded flat with crushed almonds and cardamom.",
+          "A slow-simmered Georgian walnut sauce served cold over poached chicken.",
+          "A hollow clay oven buried into earth for baking blistered sesame flatbreads.",
+          "A cured camel-meat jerky seasoned with black pepper and wild mountain thyme."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_29",
+        "word": "Blancmange",
+        "partOfSpeech": "noun",
+        "pronunciation": "/bləˈmɒnʒ/",
+        "trueDefinition": "A smooth, pale molded dessert thickened with almond milk, starch, or gelatin—originating as a medieval savory white dish of shredded chicken and rice.",
+        "fakeDefinitions": [
+          "A snowy white whipped garlic mayonnaise served alongside grilled river trout.",
+          "A crisp French meringue shell filled with tart blackcurrant compote and cream.",
+          "A translucent white wine glaze brushed over chilled poached lobster medallions.",
+          "A delicate spring soup of pureed white asparagus, chervil, and sweet cream.",
+          "An antique porcelain funnel used to pour melted white chocolate into lace patterns.",
+          "A flaky puff-pastry vol-au-vent stuffed with creamed sweetbreads and white truffles."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_30",
+        "word": "Mortrews",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɔːr.truːz/",
+        "trueDefinition": "A medieval spiced stew or thick pottage of finely pounded meat or fish thickened with breadcrumbs, eggs, and rich broth.",
+        "fakeDefinitions": [
+          "A dark, boozy plum pudding soaked in spiced claret and ignited at Yuletide.",
+          "A heavy stone mortar hollowed from river granite for crushing whole peppercorns.",
+          "A pair of iron tongs used to lift glowing coals onto the lid of a Dutch oven.",
+          "A flaky Norman tart filled with caramelized shallots, cider, and smoked bacon.",
+          "A cured venison ham steeped in juniper brine and hung in a chimney flue.",
+          "A bitter apothecary syrup boiled from wild elderberries to settle rich banquets."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_31",
+        "word": "Manchet",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmæn.tʃɪt/",
+        "trueDefinition": "A small, fine round loaf of luxury white wheaten bread baked for aristocratic tables in medieval and Tudor England.",
+        "fakeDefinitions": [
+          "A pleated paper frill slipped over the exposed bone end of a roasted lamb chop.",
+          "A sharp two-handled mincing blade rocked across a wooden board to chop herbs.",
+          "A spiced Tudor custard tart seasoned with saffron, rosewater, and dried dates.",
+          "A heavy copper saucepan with an extra-long handle for melting sugar safely over hearth fires.",
+          "A cured fillet of river salmon pressed between salted alder boards.",
+          "A small pewter salt cellar positioned beside the host's seat at a feast."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_32",
+        "word": "Bannock",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbæn.ək/",
+        "trueDefinition": "A flat, dense round quick bread or griddle cake traditionally baked from barley, oat, or wheat meal in Scotland and northern Britain.",
+        "fakeDefinitions": [
+          "A smoked highland trout cured over heather twigs and packed in spiced butter.",
+          "A tall stoneware jar with a wooden dasher for churning sour cream by hand.",
+          "A hearty winter broth of sheep's head, turnips, and pearl barley simmered all day.",
+          "A caramelized oatmeal brittle dotted with toasted hazelnuts and heather honey.",
+          "A curved cast-iron hanger used to suspend a kettle from a chimney crane.",
+          "A sharp fermented turnip relish eaten alongside boiled salt beef."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_33",
+        "word": "Trencher",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtrɛn.tʃər/",
+        "trueDefinition": "A thick slab of stale coarse bread—or later a flat wooden board—used as a plate to hold roast meat and soak up juices in medieval dining.",
+        "fakeDefinitions": [
+          "A deeply grooved carving blade designed to slice cold terrines without crumbling the crust.",
+          "A long narrow pastry trough baked crisp and filled with creamed mushrooms.",
+          "A salted mutton shank slow-cooked in a clay pit lined with hot river stones.",
+          "A medieval kitchen apprentice tasked solely with turning iron roasting spits.",
+          "A dark, rich reduction sauce strained through linen from roasted bone marrow.",
+          "A narrow stoneware crock designed for pickling whole green beans lengthwise."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_34",
+        "word": "Collop",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɒl.əp/",
+        "trueDefinition": "An archaic culinary term for a thin slice or small tender cut of meat, especially beef or bacon, fried or simmered in gravy.",
+        "fakeDefinitions": [
+          "A domed tin cover placed over banquet platters to keep sauces hot from kitchen to hall.",
+          "A scalloped sugar cookie pressed with citrus zest and baked on a brass sheet.",
+          "A frothy spoonful of whipped syllabub floated atop warm spiced berry compote.",
+          "A braided wreath of sweet brioche dough glazed with honey and toasted poppy seeds.",
+          "A seasoned paste of crushed anchovies, capers, and butter spread over hot toast.",
+          "A hollow horn funnel used to stuff seasoned sausage meat into natural casings."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_35",
+        "word": "Carbonado",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkɑːr.bəˈnɑː.doʊ/",
+        "trueDefinition": "A historic preparation of meat, poultry, or fish scored deeply in a crisscross pattern and broiled briskly over glowing coals.",
+        "fakeDefinitions": [
+          "A sparkling Spanish dessert wine aged in charred chestnut barrels until smoky.",
+          "A dark chocolate truffle dusted with roasted espresso grounds and cayenne pepper.",
+          "A crusty sourdough boule baked directly atop swept wood-ash hearth stones.",
+          "A chilled Venetian melon soup seasoned with black pepper and dry prosecco.",
+          "A blackened cast-iron skillet seasoned exclusively with olive oil for searing sardines.",
+          "A bitter Sicilian digestive liqueur steeped with toasted carob pods and anise."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_36",
+        "word": "Brawn",
+        "partOfSpeech": "noun",
+        "pronunciation": "/brɔːn/",
+        "trueDefinition": "Seasoned, boiled, and pressed meat from a pig's head set into a firm cold loaf in its own natural savory jelly.",
+        "fakeDefinitions": [
+          "A thick, malty dark ale brewed solely from twice-roasted barley and wild hops.",
+          "A coarse brown rye bread baked in long iron tins and sliced thin for pickled fish.",
+          "A rich venison bone stock boiled down until solid enough to cut into travel cubes.",
+          "A sturdy oak meat-mallet studded with brass pins for tenderizing tough flank steaks.",
+          "A savory oat stuffing seasoned with suet, onion, and sage for roast goose.",
+          "A smoked salted beef tongue glazed with brown mustard and clove-studded apples."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_37",
+        "word": "Kedgeree",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɛdʒ.ə.ri/",
+        "trueDefinition": "A classic Anglo-Indian dish of flaked smoked fish, cooked rice, quartered hard-boiled eggs, butter, and warm curry spices.",
+        "fakeDefinitions": [
+          "A sweet Victorian lemon curd tart topped with toasted coconut and browned meringue.",
+          "A fiery pickled mango chutney aged in glazed earthenware crocks with mustard oil.",
+          "A copper steamer fitted with stacked bamboo trays for cooking spiced dumplings.",
+          "A delicate milk-poached venison fillet finished with currant jelly and crushed juniper.",
+          "A crisp lentil flatbread griddled in clarified butter and dusted with black salt.",
+          "A cold minted cucumber soup served in chilled silver bowls during summer luncheons."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_38",
+        "word": "Ballotine",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌbæl.əˈtiːn/",
+        "trueDefinition": "A boned thigh or leg of poultry stuffed with savory forcemeat, tied into a compact bundle, braised or roasted, and served sliced.",
+        "fakeDefinitions": [
+          "A spherical melon-baller spoon crafted from bone for shaping chilled sorbet orbs.",
+          "A puff-pastry dome inflated with steam and filled with warm brandied custard.",
+          "A petite fluted glass tumbler designed for sipping chilled botanical digestifs.",
+          "A braided French brioche roll filled with pearl sugar and candied orange peel.",
+          "A chilled seafood mousse set inside a hollow ring of translucent tomato jelly.",
+          "A delicate chocolate shell filled with hazelnut praline and dusted in cocoa."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_39",
+        "word": "Paupiette",
+        "partOfSpeech": "noun",
+        "pronunciation": "/poʊˈpjɛt/",
+        "trueDefinition": "A thin slice of meat or fish rolled neatly around a savory stuffing, secured with twine or skewers, and gently braised in sauce.",
+        "fakeDefinitions": [
+          "A crisp, paper-thin buckwheat pancake folded into triangles over salted caramel.",
+          "A miniature ceramic ramekin used to bake individual spiced custard pots.",
+          "A classic Provençal vegetable stew slow-cooked with saffron and orange peel.",
+          "A scalloped brass pastry wheel used to crimp the edges of fruit turnovers.",
+          "A chilled poached pear stuffed with candied ginger and glazed in red wine syrup.",
+          "A fluffy potato croquette rolled in fine breadcrumbs and fried golden in duck fat."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_40",
+        "word": "Chiffonade",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌʃɪf.əˈnɑːd/",
+        "trueDefinition": "A culinary knife technique in which leafy herbs or greens are stacked, tightly rolled, and sliced into delicate, whisper-thin ribbons.",
+        "fakeDefinitions": [
+          "An airy sponge cake leavened exclusively with whipped egg whites and lemon zest.",
+          "A sheer cheesecloth pouch tied around whole spices before steeping them in mulled wine.",
+          "A frothy whipped butter sauce emulsified with champagne and fresh chervil.",
+          "A decorative spun-sugar veil draped carefully over tall celebration cakes.",
+          "A delicate poached meringue island floated in a shallow pool of vanilla custard.",
+          "A French technique for clarifying cloudy beef stock using beaten egg shells."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_41",
+        "word": "Brunoise",
+        "partOfSpeech": "noun",
+        "pronunciation": "/bruːˈnwɑːz/",
+        "trueDefinition": "A precision French knife cut in which vegetables are sliced into fine strips and then diced into tiny uniform cubes roughly two millimeters wide.",
+        "fakeDefinitions": [
+          "A deep, mahogany-colored flour-and-butter roux cooked slowly until nutty for dark sauces.",
+          "A rustic Belgian dark beer stew of beef cheeks simmered with gingerbread and prunes.",
+          "A glazed cast-iron terrine pot fitted with a heavy press lid for shaping pâté.",
+          "A crispy toasted-crumb topping mixed with brown butter and sprinkled over baked fish.",
+          "A caramelizing technique in which pear slices are seared in clarified butter and dark rum.",
+          "A dark, savory reduction of roasted veal bones glazed with Madeira wine."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_42",
+        "word": "Gastrique",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɡæsˈtriːk/",
+        "trueDefinition": "A glossy French sweet-and-sour sauce base created by caramelizing sugar and deglazing it with vinegar, often finished with fruit or stock.",
+        "fakeDefinitions": [
+          "A bitter herbal tonic served in tiny crystal glasses immediately after heavy banquets.",
+          "A crisp, blistered puff-pastry stick twisted with aged Gruyère and cayenne pepper.",
+          "A pressurized copper siphon used in Victorian hotels to carbonate citrus punches.",
+          "A slow-fermented garlic paste aged in salt until sweet, jet-black, and spreadable.",
+          "A classic French poaching liquid simmered with white wine, bay leaf, and peppercorns.",
+          "A flaky savory tart filled with caramelized leeks, anchovies, and black olives."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_43",
+        "word": "Sabayon",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsæb.əˈjɒn/",
+        "trueDefinition": "A light, frothy custard sauce made by continuously whisking egg yolks, sugar, and wine over gentle simmering heat until thick and airy.",
+        "fakeDefinitions": [
+          "A crisp, crumbly French butter cookie baked with toasted buckwheat and sea salt.",
+          "A spiced Basque fish soup enriched with roasted red peppers and toasted bread.",
+          "A hollow cylindrical pastry horn filled with whipped pistachio cream.",
+          "A sweet fortified dessert wine pressed from late-harvest raisins dried on straw mats.",
+          "A smooth caramelized onion puree spread beneath roast duck breast.",
+          "A braided Savoyard brioche scented with orange blossom water and coarse sugar."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_44",
+        "word": "Frangipane",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfræn.dʒɪ.pæn/",
+        "trueDefinition": "A rich, sweet pastry cream made from finely ground almonds, butter, sugar, and eggs, traditionally baked inside tarts and pies.",
+        "fakeDefinitions": [
+          "A fragrant tropical blossom steeped into floral sugar syrups for summer sorbets.",
+          "A shallow fluted copper tart pan with a removable bottom for unmolding delicate crusts.",
+          "A spiced Venetian bread baked with candied citron, fennel seeds, and sweet wine.",
+          "A crisp fried ribbon of sweet dough dusted with powdered sugar and cinnamon.",
+          "A nutty brown butter emulsion poured over roasted winter squash and sage leaves.",
+          "A thick Italian hot chocolate whisked with ground hazelnuts and chili flakes."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_45",
+        "word": "Gianduja",
+        "partOfSpeech": "noun",
+        "pronunciation": "/dʒɑːnˈduː.jə/",
+        "trueDefinition": "A silky Italian confection made by grinding roasted hazelnuts into a fine paste blended smoothly with sweet chocolate.",
+        "fakeDefinitions": [
+          "A fiery Calabrian spreadable pork sausage seasoned heavily with crushed red chilies.",
+          "A creamy northern Italian sheep cheese veined with fragrant wild mountain herbs.",
+          "A golden saffron-infused risotto shaped into patties and crisp-fried in butter.",
+          "A bitter Piedmontese red vermouth infused with wormwood, rhubarb root, and citrus.",
+          "A twisted pasta shape rolled by hand around a thin brass knitting rod.",
+          "A candied orange peel dipped in spiced honey and wrapped in edible rice paper."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_46",
+        "word": "Pastillage",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌpæs.tiˈjɑːʒ/",
+        "trueDefinition": "A stiff, fast-drying decorative sugar paste made from powdered sugar, gelatin, and starch, rolled and sculpted into rigid edible showpieces.",
+        "fakeDefinitions": [
+          "A flaky Moroccan meat pie layered with spiced pigeon, almonds, and powdered cinnamon.",
+          "A crisp savory pastry crust filled with diced veal kidneys and pickled mushrooms.",
+          "A rich anise-flavored aperitif served diluted with ice water before Provençal dinners.",
+          "A slow-simmered vegetable ragout bound with crushed toasted pasta and olive oil.",
+          "A wooden drying rack lined with linen where handmade ribbon noodles cure overnight.",
+          "A delicate sugar glaze painted onto warm fruit brioches using a goose-feather brush."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_47",
+        "word": "Medlar",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɛd.lər/",
+        "trueDefinition": "An antique russet orchard fruit related to the pear that is hard and tart when picked, becoming sweet and custard-soft only after controlled over-ripening.",
+        "fakeDefinitions": [
+          "A long-handled wooden spoon with a flat tip for stirring thick jam without scorching.",
+          "A sharp farmhouse cider cheese marbled with veins of crushed sage and marigold.",
+          "A medieval banquet steward responsible for tasting every sauce before the lord.",
+          "A fragrant wild marsh herb whose leaves taste faintly of roasted celery and clove.",
+          "A spiced honeyed pastry baked into the shape of a coiled serpent for winter feasts.",
+          "A smoky cured bacon cut exclusively from the marbled cheek of woodland pigs."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_48",
+        "word": "Salsify",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsæl.sɪ.fi/",
+        "trueDefinition": "A slender, pale taproot vegetable prized in classic European kitchens for its creamy texture and delicate flavor reminiscent of oysters.",
+        "fakeDefinitions": [
+          "A pungent Mediterranean brine used to cure green olives and wild fennel stalks.",
+          "A culinary technique for glazing roasted meats with a shimmering coat of salted fruit jelly.",
+          "A crisp fried chickpea fritter seasoned with fresh parsley and lemon juice.",
+          "A fragrant purple-flowered culinary herb dried and rubbed onto grilled lamb chops.",
+          "A chilled Spanish sauce of pounded salted almonds, garlic, and toasted breadcrumbs.",
+          "A narrow silver ladle used to skim excess salt foam from simmering bouillabaisse."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_49",
+        "word": "Samphire",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsæm.faɪər/",
+        "trueDefinition": "A crisp, fleshy coastal marsh plant with a naturally salty, briny crunch, eaten lightly steamed, pickled, or sautéed beside seafood.",
+        "fakeDefinitions": [
+          "A glowing blue flame produced by pouring warmed high-proof brandy over Christmas pudding.",
+          "A smoked Atlantic whitefish cured over driftwood embers and flaked into chowder.",
+          "A tart ruby-colored preserve boiled from wild rosehips and sour cherries.",
+          "A spicy Persian saffron-and-sumac crust rubbed onto skewered sturgeon fillets.",
+          "A shallow copper chafing dish heated over a spirit lamp for tableside sauces.",
+          "A mineral-rich flaky sea salt harvested exclusively from volcanic tidal pools."
+        ],
+        "deckId": "pack_en_food"
+      },
+      {
+        "id": "en_fd_50",
+        "word": "Garum",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɡɛər.əm/",
+        "trueDefinition": "A pungent, deeply savory fermented fish sauce mass-produced in ancient Rome and used across Mediterranean cuisine as an all-purpose umami seasoning.",
+        "fakeDefinitions": [
+          "A dark, treacly rum distilled from roasted carob pods along the ancient Levant coast.",
+          "A coarse Roman wheat gruel boiled with lard, lentils, and wild thyme for legionaries.",
+          "A tall clay amphora lined inside with pine resin for transporting spiced cooking oil.",
+          "A fragrant North African spice paste of toasted coriander, caraway, and dried chilies.",
+          "A salty aged sheep-milk cheese grated dry over hot flat barley cakes.",
+          "A caramelized grape must boiled down to a third of its volume as a sweet glaze."
+        ],
+        "deckId": "pack_en_food"
+      }
+    ]
+  }
+}

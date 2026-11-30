@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_vintage",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_vintage",
+    "name": "Victorian & Vintage Parlors",
+    "description": "Delightfully eccentric old-fashioned words from dusty parlors, coaches, and antique dictionaries.",
+    "emoji": "🎩",
+    "accentColorIndex": 6,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_vin_01",
+        "word": "Absquatulate",
+        "partOfSpeech": "verb",
+        "pronunciation": "/æbˈskwɒt.jʊ.leɪt/",
+        "trueDefinition": "To leave abruptly, decamp in haste, or make off secretly to avoid trouble or debt.",
+        "fakeDefinitions": [
+          "To sit awkwardly on a parlor footstool far too low for one's formal tailcoat.",
+          "To settle a tavern wager by flipping an obsolete silver sixpence into a tankard.",
+          "To haggle indignantly with a cabman over an extra penny of bridge toll.",
+          "To crouch politely behind an opera box curtain to adjust a slipping monocle.",
+          "To dismiss a boring parlor guest with an excessively elaborate bow and flourish.",
+          "To press dried botanical specimens flat between heavy leather-bound atlases."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_02",
+        "word": "Mumpsimus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmʌmp.sɪ.məs/",
+        "trueDefinition": "A stubborn person who clings to an outdated custom or erroneous belief even after being shown it is wrong.",
+        "fakeDefinitions": [
+          "A sulky parlor guest who refuses to speak after losing a single hand of whist.",
+          "An antique velvet neck-warmer wrapped tightly around the jaw during winter coach rides.",
+          "A minor Victorian tonic brewed from licorice root and vinegar to cure hoarseness.",
+          "A pompous Latin schoolmaster who mispronounces classical poetry with total authority.",
+          "A heavy brass snuffbox fitted with a hidden spring latch to foil pickpockets.",
+          "A drowsy post-dinner silence that descends on gentlemen over aged port."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_03",
+        "word": "Quidnunc",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkwɪd.nʌŋk/",
+        "trueDefinition": "An inquisitive busybody who constantly craves and spreads the latest gossip and news.",
+        "fakeDefinitions": [
+          "A silver coin clipped slightly along its edge by unscrupulous nineteenth-century moneychangers.",
+          "A pocket-sized almanac listing coaching timetables, moon phases, and county fairs.",
+          "A quick, decisive gavel strike signaling the closing bid at an estate auction.",
+          "An elderly night watchman paid a shilling to call out the weather every half hour.",
+          "A stiff linen collar starched so heavily that the wearer cannot glance downward.",
+          "A puzzling riddle printed weekly in the back pages of a London gentlemen's gazette."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_04",
+        "word": "Jentacular",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/dʒɛnˈtæk.jʊ.lər/",
+        "trueDefinition": "Of or relating to breakfast, especially an early morning meal.",
+        "fakeDefinitions": [
+          "Pertaining to the polite nodding exchanged between strangers passing on a garden promenade.",
+          "Crafted with delicately notched ivory handles suited for formal dessert forks.",
+          "Prone to sudden bouts of nostalgia upon hearing an antique music box.",
+          "Arranged in neat alternating rows of gentlemen and ladies along a banquet table.",
+          "Worn exclusively during brisk autumn carriage outings in the countryside.",
+          "Relating to the brief polite pause before opening a wax-sealed calling letter."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_05",
+        "word": "Lucubration",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌluː.kjʊˈbreɪ.ʃən/",
+        "trueDefinition": "Laborious nighttime study, or a ponderous, overly scholarly piece of writing produced by lamplight.",
+        "fakeDefinitions": [
+          "The meticulous polishing of mahogany parlor tables with beeswax and turpentine.",
+          "A lavish midnight supper served to guests returning late from a winter masquerade ball.",
+          "The soft smoky halo cast across a wallpapered ceiling by an untrimmed oil wick.",
+          "An overly ceremonial speech thanking a minor duke for opening a parish bridge.",
+          "The oiling of creaky stagecoach springs prior to a muddy cross-country journey.",
+          "A formal evening promenade taken strictly with parasols folded and gloves buttoned."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_06",
+        "word": "Gasconade",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɡæs.kəˈneɪd/",
+        "trueDefinition": "Extravagant boasting, vainglorious bragging, or blustering talk.",
+        "fakeDefinitions": [
+          "A flickering row of iron streetlamps lit by hand at dusk along a Victorian boulevard.",
+          "A sparkling lemon-and-brandy punch ladled from cut-glass bowls at summer garden fetes.",
+          "An ornate ironwork balcony overhanging a narrow cobblestone square.",
+          "A brisk, swaggering military march played by brass bands outside palace gates.",
+          "A sudden draft of coal smoke blown backward down a chilly drawing-room chimney.",
+          "A flashy crimson waistcoat favored by young cavalry officers on furlough."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_07",
+        "word": "Sciolism",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsaɪ.ə.lɪz.əm/",
+        "trueDefinition": "Superficial, pretentious, or shallow show-off knowledge masquerading as genuine expertise.",
+        "fakeDefinitions": [
+          "The fashionable Victorian pastime of collecting pressed ferns inside embossed scrapbooks.",
+          "A philosophical insistence on rising before dawn to bathe in unheated spring water.",
+          "The art of cutting miniature silhouette portraits from black paper in under two minutes.",
+          "An elaborate etiquette code governing the exact folding of visiting cards.",
+          "A school of landscape painting devoted exclusively to moonlit cathedral ruins.",
+          "The habit of peppering everyday letters with unnecessary French theater phrases."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_08",
+        "word": "Pococurante",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌpoʊ.koʊ.kjʊˈræn.ti/",
+        "trueDefinition": "Indifferent, nonchalant, or caring very little about anything.",
+        "fakeDefinitions": [
+          "Financially stretched thin while still maintaining the outward appearance of wealth.",
+          "Delicately spiced with nutmeg, cloves, and candied peel for winter punch.",
+          "Executed at a brisk, showy harpsichord tempo meant to dazzle parlor listeners.",
+          "Excessively fussy about the exact angle at which a cravat is knotted.",
+          "Mildly scandalous by the strict standards of provincial country assemblies.",
+          "Decorated with tiny dried currants arranged in floral rings atop a plum cake."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_09",
+        "word": "Snickersnee",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsnɪk.ər.sniː/",
+        "trueDefinition": "A large, wicked-looking knife or cut-and-thrust combat blade.",
+        "fakeDefinitions": [
+          "A stifled, impolite giggle escaped behind a lace handkerchief during a dull sermon.",
+          "A clever sleight-of-hand card trick performed for wagers in coaching inns.",
+          "A sudden uncontrollable sneezing fit brought on by overly strong scented snuff.",
+          "A crooked backstreet tailor notorious for cutting wool coats two inches short.",
+          "A tiny silver shears kept on a chatelaine belt strictly for trimming candlewicks.",
+          "A sly sideways glance exchanged between two rivals across a ballroom floor."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_10",
+        "word": "Crapulous",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈkræp.jʊ.ləs/",
+        "trueDefinition": "Suffering from sickness, sluggishness, or misery caused by excessive eating or drinking.",
+        "fakeDefinitions": [
+          "Shabbily patched together from mismatched scraps of moth-eaten upholstery.",
+          "Given to muttering dark complaints about rising carriage fares and bad weather.",
+          "Thickly coated with black London soot from decades of coal-burning grates.",
+          "Covered in fine crackling varnish lines typical of neglected oil portraits.",
+          "Prone to cheating clumsily at backgammon by nudging the board with a knee.",
+          "Excessively sentimental over tragic serialized novels published in weekly pamphlets."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_11",
+        "word": "Velleity",
+        "partOfSpeech": "noun",
+        "pronunciation": "/vəˈliː.ɪ.ti/",
+        "trueDefinition": "A faint wish or slight inclination that is far too weak to prompt any actual effort or action.",
+        "fakeDefinitions": [
+          "The soft, velvety sheen prized on freshly brushed beaver-felt top hats.",
+          "A delicate lace veil pinned beneath a bonnet to shield the complexion from coal dust.",
+          "The swift, effortless glide of a well-sprung hansom cab along wet paving stones.",
+          "A polite white lie told to decline an invitation to a tedious country weekend.",
+          "The faint perfume of lavender sachets tucked inside heirloom linen chests.",
+          "A brief, polite curtsy offered to a minor dignitary of uncertain rank."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_12",
+        "word": "Callipygian",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌkæl.ɪˈpɪdʒ.i.ən/",
+        "trueDefinition": "Having notably well-shaped or shapely buttocks.",
+        "fakeDefinitions": [
+          "Possessing an unusually melodious singing voice suited to parlor madrigals.",
+          "Written in sweeping, ornate copperplate penmanship with lavish flourishes.",
+          "Inclined to raise prized homing pigeons inside attic dovecotes.",
+          "Adorned with miniature painted porcelain plaques inset into rosewood cabinets.",
+          "Uncommonly graceful when stepping down from a high carriage without assistance.",
+          "Remarkably skilled at reciting ancient Greek epigrams entirely from memory."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_13",
+        "word": "Wamble",
+        "partOfSpeech": "verb",
+        "pronunciation": "/ˈwɒm.bəl/",
+        "trueDefinition": "To feel queasy or churn uncomfortably in the stomach, or to walk with an unsteady, rolling gait.",
+        "fakeDefinitions": [
+          "To stroll aimlessly through a botanical conservatory while reciting bad poetry.",
+          "To wager small brass tokens recklessly in an unlicensed parlor dice game.",
+          "To mumble politely through an introduction when unable to recall a baron's title.",
+          "To rattle loose coins inside a coat pocket to signal impatience to a butler.",
+          "To rock gently in a wicker veranda chair while fanning oneself in summer heat.",
+          "To fold an oversized broadsheet newspaper noisily inside a crowded railway car."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_14",
+        "word": "Zoilist",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈzoʊ.ɪ.lɪst/",
+        "trueDefinition": "A harsh, petty, and carping critic who relentlessly finds fault with every work.",
+        "fakeDefinitions": [
+          "An eccentric Victorian naturalist who keeps exotic lizards in a heated drawing room.",
+          "A passionate collector of antique magic-lantern slides depicting foreign ruins.",
+          "A zealous reformer who campaigns to ban brass bands from public parks on Sundays.",
+          "A skilled clockmaker specializing in ornate astronomical mantelpiece timepieces.",
+          "An amateur astrologer hired to cast horoscopes for society debutantes.",
+          "A devoted opera patron who insists on sitting in the exact same balcony seat every season."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_15",
+        "word": "Frigorific",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌfrɪɡ.əˈrɪf.ɪk/",
+        "trueDefinition": "Causing or producing intense cold or chilling sensations.",
+        "fakeDefinitions": [
+          "Extravagantly adorned with gilded scrollwork, tassels, and carved cherubs.",
+          "Startlingly loud and brassy, like an amateur bugler practicing in an alley.",
+          "Stiffly formal and unsmiling in the presence of socially inferior visitors.",
+          "Overly fond of rich, butter-laden pastries served alongside afternoon cocoa.",
+          "Prone to trembling nervously whenever called upon to deliver a dinner toast.",
+          "Scented heavily with camphor and cloves to preserve winter fur cloaks."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_16",
+        "word": "Tarantism",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtær.ən.tɪz.əm/",
+        "trueDefinition": "A historical dancing mania marked by an uncontrollable urge to dance wildly, once superstitiously blamed on spider bites.",
+        "fakeDefinitions": [
+          "An aristocratic craze for breeding oversized Italian hounds as carriage escorts.",
+          "The dramatic habit of fainting onto a velvet settee at the slightest distressing news.",
+          "A rigid system of etiquette dictating which glove must be removed before shaking hands.",
+          "An obsessive fear of catching chills from sitting near an uncurtained parlor window.",
+          "A spirited folk violin technique played at dizzying speed in country taverns.",
+          "The Victorian fad of keeping ornate glass terrariums filled with tropical ferns."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_17",
+        "word": "Xertz",
+        "partOfSpeech": "verb",
+        "pronunciation": "/zɜːrts/",
+        "trueDefinition": "To gulp down food or drink quickly and greedily.",
+        "fakeDefinitions": [
+          "To flick a speck of lint sharply off a wool lapel with two gloved fingers.",
+          "To play a brief, discordant flourish on a parlor pianoforte to wake a dozing guest.",
+          "To dodge nimbly out of the path of a splashing horse-drawn omnibus.",
+          "To cross out a debtor's name vigorously from a shopkeeper's ledger.",
+          "To spin a pocket watch idly by its gold chain while pondering a chess move.",
+          "To snip the waxed seal off an urgent telegram with a silver letter opener."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_18",
+        "word": "Stultiloquence",
+        "partOfSpeech": "noun",
+        "pronunciation": "/stʌlˈtɪl.ə.kwəns/",
+        "trueDefinition": "Foolish, senseless, or absurdly babbling speech.",
+        "fakeDefinitions": [
+          "A stiff, stilted manner of walking adopted in tightly laced Victorian corsets.",
+          "The art of throwing one's voice across a crowded music hall without moving the lips.",
+          "A hushed, reverent tone reserved exclusively for touring ancestral portrait galleries.",
+          "The deliberate slowing of speech to make mundane gossip sound deeply philosophical.",
+          "A grand Latin inscription carved onto the marble pedestal of a civic statue.",
+          "The clipped, impatient phrasing used to save pennies when dispatching a telegraph."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_19",
+        "word": "Fopdoodle",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfɒp.duː.dəl/",
+        "trueDefinition": "A vain, foolish simpleton or an insignificant, pretentious dandy.",
+        "fakeDefinitions": [
+          "A whimsical ink sketch scribbled in the corner of a formal ball invitation.",
+          "A tiny frosted sponge cake served on paper doilies beside China tea.",
+          "An elaborate silk ribbon bow pinned awkwardly onto a gentleman's evening pump.",
+          "A fluffy, pampered lapdog carried inside a velvet muff during winter walks.",
+          "A brief, silly comic interlude performed between acts of a serious tragedy.",
+          "A decorative gilt mirror angled beside a fireplace to reflect candlelight."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_20",
+        "word": "Gongoozler",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɡɒnˈɡuːz.lər/",
+        "trueDefinition": "An idle, curious spectator who stares vacantly at passing canal boats or everyday street goings-on.",
+        "fakeDefinitions": [
+          "A brass-lunged town crier hired to announce lost pocket watches and estate sales.",
+          "A clumsy servant who strikes the dinner gong three minutes before the roast is ready.",
+          "An amateur sleuth who follows suspicious strangers through foggy London lanes.",
+          "A gluttonous diner who lingers beside the buffet table until every pastry vanishes.",
+          "A traveling peddler who sells novelty tin whistles and painted paper pinwheels.",
+          "A boisterous coach driver who blows a copper horn needlessly at every crossroads."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_21",
+        "word": "Groke",
+        "partOfSpeech": "verb",
+        "pronunciation": "/ɡroʊk/",
+        "trueDefinition": "To stare intently and wistfully at someone while they are eating in the hope of being offered a share.",
+        "fakeDefinitions": [
+          "To poke noisily at dying hearth embers with an iron poker until sparks scatter.",
+          "To grumble under one's breath while forced to sit through an amateur violin recital.",
+          "To lean heavily on a silver-topped walking stick to appear far older than one's years.",
+          "To haggle stubbornly over the price of a bruised cabbage at a rainy market stall.",
+          "To squint suspiciously through an opera glass at a rival's newly acquired jewels.",
+          "To snore in deep, frog-like bursts inside a stuffy first-class railway compartment."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_22",
+        "word": "Hircine",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈhɜːr.saɪn/",
+        "trueDefinition": "Resembling a goat, especially in strong odor, shaggy beard, or stubborn demeanor.",
+        "fakeDefinitions": [
+          "Damp and chilly in the manner of an unheated country stone manor.",
+          "Sharply sarcastic in polite parlor banter while maintaining a serene smile.",
+          "Stitched from coarse, scratchy wool cloth reserved for rural workhouse uniforms.",
+          "Uncommonly nimble when leaping over muddy puddles in narrow city alleys.",
+          "Crowned with thick, unruly curls that refuse to submit to pomade or brush.",
+          "Possessing a hoarse, booming laugh audible from the opposite end of a tavern."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_23",
+        "word": "Hugger-mugger",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhʌɡ.ər.mʌɡ.ər/",
+        "trueDefinition": "A state of muddled confusion, disorderly secrecy, or clandestine haste.",
+        "fakeDefinitions": [
+          "A cozy, oversized pewter tankard fitted with two handles for sharing mulled ale.",
+          "An overly affectionate distant relative who insists on pinching every guest's cheeks.",
+          "A crowded, over-furnished parlor where visitors cannot walk without bumping tables.",
+          "A thick quilted tea cozy embroidered with pastoral scenes to keep pots piping hot.",
+          "A noisy, jostling scuffle among street urchins chasing a dropped halfpenny.",
+          "A warm woolen lap rug tucked tightly around passengers on an open winter coach."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_24",
+        "word": "Jabbernowl",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdʒæb.ər.naʊl/",
+        "trueDefinition": "A dull-witted blockhead, numbskull, or slow-thinking fool.",
+        "fakeDefinitions": [
+          "A garrulous barber who chatters relentlessly while wielding an open straight razor.",
+          "An ornate carved wooden owl perched atop a Victorian scholar's reading lectern.",
+          "A rambling, unintelligible toast delivered by an over-refreshed banquet chairman.",
+          "A noisy mechanical clockwork bird that chirps erratically every quarter hour.",
+          "A crooked, overhanging attic gable frequented by nesting chimney swifts.",
+          "A thick, tangled wig worn slightly tilted by an aging courtroom magistrate."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_25",
+        "word": "Lalochezia",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌlæl.əˈkiː.zi.ə/",
+        "trueDefinition": "The emotional relief or release of pain and tension gained by uttering vulgar or profane language.",
+        "fakeDefinitions": [
+          "A faint melodic lisp cultivated deliberately by fashionable eighteenth-century aristocrats.",
+          "The polite art of changing an awkward conversation topic without anyone noticing.",
+          "A sudden fit of giggling brought on by inhaling smelling salts too enthusiastically.",
+          "The breathless, rapid-fire recitation of genealogy charts by proud country squires.",
+          "A lingering hoarseness contracted after shouting bids all afternoon at a horse fair.",
+          "The habit of humming operatic arias absentmindedly while reading the morning gazette."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_26",
+        "word": "Lickspittle",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈlɪk.spɪt.əl/",
+        "trueDefinition": "A servile flatterer, sycophant, or obsequious toady who fawns shamelessly over powerful people.",
+        "fakeDefinitions": [
+          "A tiny porcelain saucer kept beside a writing desk to moisten postage stamps.",
+          "A miser who scrapes every last crumb off a trencher with a pocketknife.",
+          "A damp, sputtering tallow candle that refuses to stay lit in a drafty hallway.",
+          "A scruffy tavern hound trained to beg politely for gravy-soaked crusts.",
+          "An apprentice chimney sweep notorious for leaving sooty fingerprints on parlor doors.",
+          "A bitter herbal lozenge sucked by public orators before long parliamentary debates."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_27",
+        "word": "Maungy",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈmɔːn.dʒi/",
+        "trueDefinition": "Peevish, whiny, and fretfully ill-tempered, especially during damp or humid weather.",
+        "fakeDefinitions": [
+          "Threadbare and bald in patches like an antique hearthrug chewed by moths.",
+          "Excessively oily and over-buttered in the manner of cheap coaching-inn toast.",
+          "Slightly tarnished around the scalloped rim despite vigorous silver polishing.",
+          "Drowsy and heavy-lidded after an overly generous afternoon helping of suet pudding.",
+          "Stained a dull brownish yellow from decades of sitting beside a tobacco jar.",
+          "Awkwardly mismatched in sleeve length after being altered by an unskilled tailor."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_28",
+        "word": "Mubble-fubbles",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmʌb.əl.fʌb.əlz/",
+        "trueDefinition": "A sudden fit of low spirits, melancholy, or mild gloominess without any clear cause.",
+        "fakeDefinitions": [
+          "Tangled knots of loose lace trim that snag repeatedly on parlor chair buttons.",
+          "A clumsy, tongue-tied stutter that strikes young suitors during formal proposals.",
+          "The tiny air bubbles trapped inside hand-blown Georgian window glass.",
+          "Small, chewy spiced sugar drops sold in twisted paper cones at winter fairs.",
+          "Muffled whispering overheard through thin wainscoted walls in a boarding house.",
+          "A collection of dusty porcelain figurines crowding every inch of a mantelpiece."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_29",
+        "word": "Ninnyhammer",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈnɪn.i.hæm.ər/",
+        "trueDefinition": "A foolish, gullible simpleton, clumsy dolt, or easily duped blockhead.",
+        "fakeDefinitions": [
+          "A tiny silver-headed mallet used to crack walnuts politely at a Victorian dinner table.",
+          "An excitable auctioneer who bangs his gavel down before bidders finish raising paddles.",
+          "A heavy brass door knocker shaped like a grinning jester's head.",
+          "A stubborn blacksmith's apprentice who consistently strikes cold iron instead of hot.",
+          "A loud wooden clapper swung by night watchmen to summon help in an emergency.",
+          "A clumsy parlor carpenter hired to hang portraits who invariably cracks the plaster."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_30",
+        "word": "Nodcock",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈnɒd.kɒk/",
+        "trueDefinition": "A naive fool or silly, unthinking simpleton.",
+        "fakeDefinitions": [
+          "A drowsy gentleman whose head bobs steadily forward during a lengthy opera overture.",
+          "An iron weathervane shaped like a crowing rooster mounted atop a coach house.",
+          "A polite, brisk tip of the hat exchanged between acquaintances on a crowded bridge.",
+          "A jaunty feather plume bobbing atop a military shako during parade drills.",
+          "A weighted tin toy bird that dips its beak perpetually into a parlor water glass.",
+          "A timid butler who agrees enthusiastically with every contradictory order from his master."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_31",
+        "word": "Omphaloskepsis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɒm.fə.loʊˈskɛp.sɪs/",
+        "trueDefinition": "Contemplation of one's own navel as an aid to meditation, or excessively self-absorbed brooding.",
+        "fakeDefinitions": [
+          "The Victorian medical belief that wearing tight brass waist buckles caused melancholy.",
+          "An elaborate parlor optical illusion produced using angled mirrors and candle flames.",
+          "A pompous scholarly skepticism toward newly excavated ancient Greek pottery.",
+          "The circular arrangement of chairs around a central brass brazier in winter halls.",
+          "A chronic indecisiveness displayed when selecting wallpaper patterns for a drawing room.",
+          "The practice of reading one's future in the circular ripples of a tea saucer."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_32",
+        "word": "Pantechnicon",
+        "partOfSpeech": "noun",
+        "pronunciation": "/pænˈtɛk.nɪ.kɒn/",
+        "trueDefinition": "A large enclosed moving van used to transport household furniture, originally named after a grand Victorian London warehouse and bazaar.",
+        "fakeDefinitions": [
+          "A sprawling illustrated encyclopedia explaining every trade from clockmaking to glassblowing.",
+          "A multi-bladed brass folding pocket tool prized by nineteenth-century gentlemen travelers.",
+          "An ornate mechanical orchestrion capable of imitating an entire symphony without musicians.",
+          "A heated glass conservatory housing rare tropical orchids alongside mechanical fountains.",
+          "A grand exhibition hall built of cast iron and glass to display steam-powered curiosities.",
+          "A colossal mahogany writing desk containing forty-two hidden compartments and secret drawers."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_33",
+        "word": "Perissology",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌpɛr.ɪˈsɒl.ə.dʒi/",
+        "trueDefinition": "The rhetorical fault of using superfluous, redundant words where fewer would express the meaning clearly.",
+        "fakeDefinitions": [
+          "The pseudoscientific Victorian study of judging character from the curve of one's eyebrows.",
+          "An antique system of shorthand invented specifically for transcribing courtroom trials.",
+          "The painstaking art of cataloging pressed seaweed specimens into bound albums.",
+          "A formal etiquette treatise governing the seating order of widowed countesses.",
+          "The scholarly debate over whether ancient Greek tragedies were chanted or sung.",
+          "A parlor guessing game in which players define obscure Latin roots without a dictionary."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_34",
+        "word": "Poltroon",
+        "partOfSpeech": "noun",
+        "pronunciation": "/pɒlˈtruːn/",
+        "trueDefinition": "An utter, contemptible coward lacking any trace of courage.",
+        "fakeDefinitions": [
+          "A gaudy silk balloon released over fairgrounds to advertise traveling circuses.",
+          "A bloated, overstuffed leather armchair reserved exclusively for the eldest club member.",
+          "A plump stewed capon served beneath a silver cloche at Yuletide banquets.",
+          "A clumsy country fiddler who plays the same lively reel slightly flat all evening.",
+          "A striped canvas awning stretched above a seaside promenade tea pavilion.",
+          "A boastful retired colonel who exaggerates skirmishes over every glass of sherry."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_35",
+        "word": "Popinjay",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɒp.ɪn.dʒeɪ/",
+        "trueDefinition": "A vain, chattering fop who struts about in overly showy clothes.",
+        "fakeDefinitions": [
+          "A bright brass spring-loaded corkscrew that pops champagne stoppers with a loud snap.",
+          "A noisy mechanical jack-in-the-box painted like a seventeenth-century magistrate.",
+          "A cheerful street ballad hawked on broadsheets outside theater doors after opening night.",
+          "A gaudy feather duster dyed scarlet and turquoise for sweeping gilded picture frames.",
+          "A sugary candied almond tinted bright emerald for decorating Victorian wedding cakes.",
+          "A painted wooden target mounted on a tall pole for countryside archery contests."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_36",
+        "word": "Quacksalver",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkwæk.sæl.vər/",
+        "trueDefinition": "A charlatan or fraudulent healer who hawks bogus remedies and ointments with loud boasting.",
+        "fakeDefinitions": [
+          "A gleaming silver tray carried by a footman solely to present calling cards and letters.",
+          "A roadside tavern keeper who waters down cider with rain barrel water.",
+          "A noisy mechanical decoy duck carved from cork for estate pond hunts.",
+          "An eccentric apothecary who insists crushed eggshells cure every ailment from gout to grief.",
+          "A gilded decorative dish placed beneath a dripping bedside wax candle.",
+          "A fast-talking street auctioneer who sells tarnished brass watches as solid gold."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_37",
+        "word": "Rumbustious",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/rʌmˈbʌs.tʃəs/",
+        "trueDefinition": "Boisterous, unruly, and exuberantly rowdy in manner.",
+        "fakeDefinitions": [
+          "Richly soaked in dark Jamaican rum and aged in a tin box until Christmas Eve.",
+          "Built with heavy, creaking oak beams that groan whenever a coach rolls past outside.",
+          "Extravagantly wide across the hips due to layered whalebone hoop petticoats.",
+          "Overly pungent with stale pipe smoke, wet wool, and roasted chestnuts.",
+          "Given to rambling, thunderous speeches that rattle the teacups on the sideboard.",
+          "Clumsily repaired with iron straps and oversized brass rivets."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_38",
+        "word": "Scaramouche",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌskær.əˈmuːʃ/",
+        "trueDefinition": "A boastful, cowardly rascal or stock theatrical buffoon who flees at the first sign of danger.",
+        "fakeDefinitions": [
+          "A dramatic waxed handlebar mustache curled tightly upward at both tips.",
+          "A narrow velvet mask worn on an ivory stick at Venetian carnival masquerades.",
+          "A sudden noisy street brawl that erupts outside a theater over a disputed cab.",
+          "A sweeping black wool cloak lined with crimson silk for theatrical villains.",
+          "A delicate almond-and-pistachio pastry dusted thickly with powdered sugar.",
+          "A nimble pickpocket who works exclusively among crowds departing midnight operas."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_39",
+        "word": "Slubberdegullion",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌslʌb.ər.dɪˈɡʌl.jən/",
+        "trueDefinition": "A filthy, slovenly, or good-for-nothing wretch.",
+        "fakeDefinitions": [
+          "A thick, lumpy porridge served lukewarm to reluctant boarding-school pupils.",
+          "A muddy, splashing stagecoach wheel that drenches well-dressed pedestrians.",
+          "An overly oily soup broth skimmed hastily in a noisy dockside chophouse.",
+          "A clumsy apprentice painter who spills varnish onto a freshly laid Persian carpet.",
+          "A soggy, half-melted lump of cheap tallow pooled at the foot of a candlestick.",
+          "A loud, wet slurping noise frowned upon fiercely in polite dining rooms."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_40",
+        "word": "Smellfungus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsmɛl.fʌŋ.ɡəs/",
+        "trueDefinition": "A chronically gloomy faultfinder and discontented grumbler who complains about every place he visits.",
+        "fakeDefinitions": [
+          "A damp, musty cellar odor prized by connoisseurs inspecting vintage wine vaults.",
+          "An amateur forager who insists every wild woodland mushroom is fatally poisonous.",
+          "A pungent dried puffball burned in antique hearths to drive mosquitoes from parlors.",
+          "A finicky houseguest who sniffs every linen napkin suspiciously before unfolding it.",
+          "A velvet-lined smelling-salts vial carved in the whimsical shape of a toadstool.",
+          "A moldy ledger book preserved solely to settle century-old parish boundary disputes."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_41",
+        "word": "Snudge",
+        "partOfSpeech": "noun",
+        "pronunciation": "/snʌdʒ/",
+        "trueDefinition": "A tightfisted miser, or a sneaky hanger-on who skulks around hoping for free scraps or favors.",
+        "fakeDefinitions": [
+          "A small black smudge of coal soot accidentally wiped across a gentleman's nose.",
+          "A subtle elbow nudge delivered under a banquet table to silence an indiscreet spouse.",
+          "A short, stubby clay tobacco pipe tucked hastily into a waistcoat pocket.",
+          "A cramped wooden cubbyhole beneath the stairs where housemaids polish boots.",
+          "A drowsy winter cat curled tightly inside the fender directly in front of the fire.",
+          "A worn leather wedge jammed beneath a rattling sash window during windstorms."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_42",
+        "word": "Spiflicate",
+        "partOfSpeech": "verb",
+        "pronunciation": "/ˈspɪf.lɪ.keɪt/",
+        "trueDefinition": "To crush, confound, or completely overwhelm someone with a decisive blow or scolding.",
+        "fakeDefinitions": [
+          "To spruce up a faded frock coat hastily with ink and a stiff clothes brush.",
+          "To splash an overly generous cloud of lavender cologne onto a silk handkerchief.",
+          "To split a single modest tavern bill into absurdly intricate fractions among six guests.",
+          "To dazzle a quiet drawing room by arriving wearing an outrageously bright cravat.",
+          "To seal an urgent love letter with far too much dripping crimson wax.",
+          "To polish brass carriage lanterns until they gleam brighter than the headlamps."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_43",
+        "word": "Squiffy",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈskwɪf.i/",
+        "trueDefinition": "Slightly tipsy from drink, or tilted slightly askew.",
+        "fakeDefinitions": [
+          "Crisply starched and freshly pressed in the manner of a gentleman's evening shirtfront.",
+          "Suspiciously frugal when asked to contribute a coin toward the coachman's tip.",
+          "Pungent with pickled walnuts and sharp malt vinegar.",
+          "Prone to squinting critically at oil paintings from less than six inches away.",
+          "Awkwardly squeaky when crossing a quiet polished ballroom floor in new boots.",
+          "Nervously darting one's eyes toward the door during a tedious poetry reading."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_44",
+        "word": "Tatterdemalion",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌtæt.ər.dɪˈmeɪl.jən/",
+        "trueDefinition": "A ragged, unkempt person dressed in worn-out, tattered clothes.",
+        "fakeDefinitions": [
+          "A tattered silk regimental banner hung reverently from a cathedral rafters beam.",
+          "A sprawling gothic melodrama featuring six ghosts, two shipwrecks, and a lost will.",
+          "A noisy troupe of traveling puppeteers setting up stalls at a muddy autumn fair.",
+          "A heavily moth-eaten tapestry kept solely because it depicts an obscure ancestor.",
+          "A frantic, breathless street runner hired to carry urgent stock-exchange notes.",
+          "An elaborate patchwork quilt stitched from discarded ballroom gowns."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_45",
+        "word": "Termagant",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɜːr.mə.ɡənt/",
+        "trueDefinition": "A harsh-tempered, overbearing, or perpetually scolding woman.",
+        "fakeDefinitions": [
+          "A heavy wool winter cape fastened at the throat with twin brass clasps.",
+          "A fierce northern grouse hunted across heather moors every August.",
+          "A strict boarding-school bell rung sharply at six every morning without fail.",
+          "A sharp-tongued legal clause inserted into marriage settlements to guard dowries.",
+          "An antique iron stove notorious for scorching hearthrugs when stoked too high.",
+          "A rigid whalebone stay sewn down the center of a formal riding bodice."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_46",
+        "word": "Thersitical",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/θɜːrˈsɪt.ɪ.kəl/",
+        "trueDefinition": "Loudly abusive, scurrilous, and bitterly fault-finding in speech.",
+        "fakeDefinitions": [
+          "Consumed with an unquenchable thirst for iced lemonade at summer garden parties.",
+          "Decorated with classical Greek laurel wreaths carved into dark walnut moldings.",
+          "Stubbornly theatrical in gesture even when ordering simple buttered toast.",
+          "Relating to the formal Thursday evening salon held in Georgian townhouses.",
+          "Stiffly upright in posture from years of military drill instruction.",
+          "Excessively prone to quoting obscure Roman satirists at polite dinners."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_47",
+        "word": "Tittynope",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɪt.i.noʊp/",
+        "trueDefinition": "A tiny leftover scrap or small remaining portion of food or drink left on a plate or in a cup.",
+        "fakeDefinitions": [
+          "A polite, brisk refusal uttered when offered a second helping of cold blancmange.",
+          "A miniature porcelain thimble collected as a souvenir from seaside resorts.",
+          "A jaunty little ribbon knot pinned onto the crown of a lady's morning cap.",
+          "A trivial whispered piece of drawing-room scandal too small to repeat aloud.",
+          "The tiny silver bell rung softly beside a teapot to summon more hot water.",
+          "A short, bouncy dance hop performed at the lively close of a country reel."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_48",
+        "word": "Ultracrepidarian",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌʌl.trəˌkrɛp.ɪˈdɛər.i.ən/",
+        "trueDefinition": "A person who habitually voices confident opinions on subjects completely beyond their own knowledge or competence.",
+        "fakeDefinitions": [
+          "A master shoemaker who crafts custom riding boots exclusively for titled nobility.",
+          "A zealous Victorian mountaineer who insists on climbing peaks in formal tweed.",
+          "An ardent believer in extreme early rising who greets the dawn at four o'clock.",
+          "A meticulous librarian who categorizes pamphlets down to the exact paper weight.",
+          "A collector who pays absurd sums for miniature portraits painted on ivory.",
+          "A gentleman who travels everywhere with an oversized leather trunk of spare cravats."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_49",
+        "word": "Valetudinarian",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌvæl.ɪˌtjuː.dɪˈnɛər.i.ən/",
+        "trueDefinition": "A person of weak constitution who is obsessively anxious about their own health and minor ailments.",
+        "fakeDefinitions": [
+          "A head manservant responsible for supervising an estate's entire wardrobe and luggage.",
+          "A sentimental guest who lingers for twenty minutes delivering tearful farewells on the doorstep.",
+          "An aristocratic scholar who writes exhaustive histories of forgotten provincial dukedoms.",
+          "A meticulous butler who polishes every silver spoon according to a strict weekly ledger.",
+          "A retired schoolmaster who grades his friends' personal letters in red ink.",
+          "A devoted patron of seaside mineral spas who visits four resorts every autumn."
+        ],
+        "deckId": "pack_en_vintage"
+      },
+      {
+        "id": "en_vin_50",
+        "word": "Dandiprat",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdæn.di.præt/",
+        "trueDefinition": "A tiny, insignificant person, or an obsolete sixteenth-century English silver coin worth three halfpence.",
+        "fakeDefinitions": [
+          "A clumsy stumble taken by an overdressed gentleman descending wet opera steps.",
+          "A miniature ivory comb carried in a waistcoat pocket specifically for tidying sideburns.",
+          "A cheeky young street urchin who mimics wealthy dandies' swagger for pennies.",
+          "A frothy, sweetened custard tart sold warm from baskets outside coaching inns.",
+          "A tiny decorative brass stirrup hung beside a hearth purely as a good-luck charm.",
+          "A frivolous parlor wager settled with a single spin of an ivory teetotum."
+        ],
+        "deckId": "pack_en_vintage"
+      }
+    ]
+  }
+}

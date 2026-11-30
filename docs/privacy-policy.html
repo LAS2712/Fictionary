@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Fictionary</title>
+  <style>
+    :root {
+      --bg: #fff9f2;
+      --card: #ffffff;
+      --ink: #1a1433;
+      --muted: #5d547a;
+      --accent: #6c3bff;
+      --border: #ebe3ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #130f24;
+        --card: #1e1838;
+        --ink: #f7f4ff;
+        --muted: #c5bce3;
+        --accent: #9b7bff;
+        --border: #2e2554;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 12px 32px rgba(26, 20, 51, 0.06);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      color: var(--accent);
+    }
+    .updated {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+    }
+    p, li { color: var(--ink); }
+    ul { padding-left: 20px; }
+    code {
+      background: var(--border);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Fictionary Privacy Policy</h1>
+    <p class="updated">Effective Date: November 27, 2026</p>
+
+    <p>
+      <strong>Fictionary</strong> is an offline-first party word game. We respect your privacy and designed the app
+      so that you can play without creating an account or sharing personal information.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>We do not collect, store, sell, or transmit any personal data to external servers.</strong>
+    </p>
+    <ul>
+      <li>No user accounts or sign-ins are required.</li>
+      <li>No advertising SDKs, analytics trackers, or crash-reporting third-party SDKs are included.</li>
+      <li>Player names, scores, language preferences, downloaded word packs, and custom decks are stored locally on your device.</li>
+    </ul>
+
+    <h2>2. Local Wi-Fi (Multi-Phone Mode)</h2>
+    <p>
+      When you choose to play Multi-Phone Mode, Fictionary uses your local Wi-Fi network (Network Service Discovery / LAN TCP sockets)
+      to connect players in the same room. Game state and temporary player display names are exchanged directly between devices on your
+      local network and are not sent to any remote server.
+    </p>
+
+    <h2>3. Optional External Word Pack Links</h2>
+    <p>
+      Fictionary includes built-in decks and bundled expansion packs that work completely offline. If you manually enter a custom
+      <code>https://</code> catalog or pack URL inside the Pack Store, the app makes a standard HTTP GET request directly to the URL you
+      provided to download that JSON deck file.
+    </p>
+
+    <h2>4. Device Permissions</h2>
+    <p>Fictionary requests only standard network permissions needed for optional local Wi-Fi multiplayer and optional pack downloads:</p>
+    <ul>
+      <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, and <code>CHANGE_WIFI_MULTICAST_STATE</code>.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Because Fictionary does not collect personal information from any user, it does not knowingly collect personal data from children.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      If we update Fictionary in the future (for example, to add optional online features or Google Play Billing), we will update this
+      privacy policy before releasing those changes.
+    </p>
+
+    <h2>7. Optional Bug Reports &amp; Contact</h2>
+    <p>
+      If you voluntarily tap <strong>Report a Bug</strong> inside Fictionary Beta, the app prepares a draft email addressed to
+      <code>insayt.info@gmail.com</code> containing the description you type plus basic technical diagnostics (app version, active language,
+      device model, and Android version). Nothing is sent automatically—you can review and edit the email before sending.
+    </p>
+    <p>
+      For any privacy questions, contact us at <a href="mailto:insayt.info@gmail.com">insayt.info@gmail.com</a>.
+    </p>
+
+    <footer>&copy; 2026 Fictionary</footer>
+  </main>
+</body>
+</html>

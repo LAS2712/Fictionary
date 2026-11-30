@@ -1,0 +1,413 @@
+{
+  "id": "builtin_en_curiosities",
+  "name": "Curiosities & Oddities",
+  "description": "A starter mix of delightful, weird, and hilarious real English words for instant party play.",
+  "emoji": "🎭",
+  "accentColorIndex": 1,
+  "isBuiltIn": true,
+  "languageCode": "en",
+  "source": "BUILT_IN",
+  "packVersion": 1,
+  "words": [
+    {
+      "id": "en_cur_01",
+      "word": "Snollygoster",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈsnɒl.i.ɡɒs.tər/",
+      "trueDefinition": "A shrewd, unprincipled person, especially a politician guided by personal gain rather than principle.",
+      "fakeDefinitions": [
+        "A person who loudly clears their throat during the quietest passage of a live play.",
+        "An unruly dog that habitually hides muddy shoes beneath living-room furniture.",
+        "A collector who hoards mismatched antique doorknobs with no intention of using them.",
+        "A mischievous prankster who swaps salt for sugar on restaurant tables.",
+        "An amateur weather forecaster who insists every breeze predicts a blizzard.",
+        "A clumsy banquet guest who spills gravy on the tablecloth and blames the waiter."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_02",
+      "word": "Collywobbles",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈkɒl.i.wɒb.əlz/",
+      "trueDefinition": "A fluttering, uneasy sensation in the stomach caused by nervousness, anxiety, or mild indigestion.",
+      "fakeDefinitions": [
+        "The unsteady side-to-side wobble of a shopping cart with one bent front wheel.",
+        "A fit of uncontrollable giggling triggered during a solemn ceremony.",
+        "Loose, mismatched cobblestone pavers that clatter underfoot in old alleyways.",
+        "The dizzy spinning sensation felt immediately after stepping off a carousel.",
+        "A stack of precariously balanced dinner plates carried through a crowded dining room.",
+        "The sudden shiver that runs down one's spine upon hearing chalk scrape across slate."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_03",
+      "word": "Callithump",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈkæl.ɪ.θʌmp/",
+      "trueDefinition": "A boisterous, comical mock parade or noisy serenade performed with tin pans, horns, kettles, and whistles.",
+      "fakeDefinitions": [
+        "A booming, overly theatrical sneeze that startles everyone in an adjacent room.",
+        "The muffled groaning sound emitted by old radiators when steam first enters the pipes.",
+        "A pompous Latin motto carved above the entrance of a minor civic building.",
+        "The rhythmic humming noise a person unconsciously makes while eating something delicious.",
+        "An awkwardly long silence that descends on a dinner table after a tactless remark.",
+        "The hollow thumping echo heard when knocking on a plaster wall to locate a stud."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_04",
+      "word": "Cachinnate",
+      "partOfSpeech": "verb",
+      "pronunciation": "/ˈkæk.ɪ.neɪt/",
+      "trueDefinition": "To laugh loudly, immoderately, or convulsively.",
+      "fakeDefinitions": [
+        "To pace nervously back and forth across a room while waiting for an overdue guest.",
+        "To stack coins neatly into towers of identical height out of sheer boredom.",
+        "To whisper rapid side remarks behind a cupped hand during a formal lecture.",
+        "To drum one's fingernails impatiently against a tabletop in a steady gallop.",
+        "To mimic a celebrity's voice badly in hopes of impressing new acquaintances.",
+        "To sniff suspiciously at every dish on a buffet table before taking a single bite."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_05",
+      "word": "Bumfuzzle",
+      "partOfSpeech": "verb",
+      "pronunciation": "/ˈbʌm.fʌz.əl/",
+      "trueDefinition": "To confuse, fluster, or throw someone into a state of comic bewilderment.",
+      "fakeDefinitions": [
+        "To stuff an overfull suitcase shut by sitting heavily on the lid.",
+        "To mumble a half-remembered tune under one's breath while searching for lost keys.",
+        "To wrap a gift clumsily using far too much adhesive tape and crumpled paper.",
+        "To fall asleep upright in an armchair while insisting one is still watching the movie.",
+        "To overdress absurdly for a casual backyard picnic.",
+        "To fumble nervously with loose coins at the front of a long checkout line."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_06",
+      "word": "Cattywampus",
+      "partOfSpeech": "adjective",
+      "pronunciation": "/ˌkæt.iˈwɒm.pəs/",
+      "trueDefinition": "Positioned askew, awry, or diagonally out of proper alignment.",
+      "fakeDefinitions": [
+        "Unreasonably proud of a minor skill that nobody else finds impressive.",
+        "Prone to curling up in warm sunlit patches immediately after a large lunch.",
+        "Suspiciously cheerful early in the morning before anyone else has had coffee.",
+        "Noisily indignant over a petty rule infraction during a friendly board game.",
+        "Cluttered with dozens of mismatched novelty mugs collected from roadside diners.",
+        "Overly cautious when stepping across wet pavement in freshly polished shoes."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_07",
+      "word": "Dudgeon",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈdʌdʒ.ən/",
+      "trueDefinition": "A state of offended pride, indignation, or resentful anger.",
+      "fakeDefinitions": [
+        "A damp, low-ceilinged cellar room reserved exclusively for storing winter turnips.",
+        "A clumsy, heavy-footed waltz performed by someone who cannot keep time.",
+        "The stubborn reluctance to admit one is lost while refusing to ask for directions.",
+        "A thick, lumpy wool mitten knitted hastily from leftover scraps of yarn.",
+        "The brief burst of panic felt upon realizing one has forgotten a close friend's birthday.",
+        "A battered leather satchel crammed with unpaid receipts and dried-out pens."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_08",
+      "word": "Flibbertigibbet",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˌflɪb.ə.tiˈdʒɪb.ɪt/",
+      "trueDefinition": "A frivolous, flighty, or excessively talkative person who flits restlessly from one topic to another.",
+      "fakeDefinitions": [
+        "A wind-up tin toy that spins wildly in circles before toppling onto its side.",
+        "A person who repeatedly presses an elevator call button even though it is already lit.",
+        "An elaborate tongue-twister recited rapidly to test whether someone is sober.",
+        "A tiny, ornate trinket bought impulsively at a flea market and immediately regretted.",
+        "A nervous dinner host who rearranges place cards three times before guests arrive.",
+        "An overly intricate board game whose rulebook takes longer to read than to play."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_09",
+      "word": "Amphigory",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈæm.fɪ.ɡɒr.i/",
+      "trueDefinition": "A piece of writing or verse that appears superficially meaningful at first glance but is actually complete nonsense.",
+      "fakeDefinitions": [
+        "A rambling, two-sided debate in which both speakers accidentally argue the exact same point.",
+        "An overly dramatic excuse invented on the spot to avoid attending a cousin's recital.",
+        "A circular seating arrangement designed so no guest feels seated at the foot of the table.",
+        "A collection of contradictory proverbs quoted back-to-back to win an argument.",
+        "A formal apology letter phrased so cleverly that it subtly blames the recipient.",
+        "An ornate family crest cobbled together from unrelated animals and Latin puns."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_10",
+      "word": "Maffick",
+      "partOfSpeech": "verb",
+      "pronunciation": "/ˈmæf.ɪk/",
+      "trueDefinition": "To celebrate boisterously, noisily, and extravagantly in public.",
+      "fakeDefinitions": [
+        "To sneak quietly out of a dull party without saying goodbye to the host.",
+        "To haggle relentlessly over a five-cent discount at a neighborhood yard sale.",
+        "To rearrange someone else's bookshelves uninvited while house-sitting.",
+        "To exaggerate a minor head cold into a heroic brush with mortality.",
+        "To eavesdrop shamelessly on neighboring tables while pretending to read a menu.",
+        "To applaud enthusiastically at the end of a movie even when nobody else joins in."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_11",
+      "word": "Bloviate",
+      "partOfSpeech": "verb",
+      "pronunciation": "/ˈbloʊ.vi.eɪt/",
+      "trueDefinition": "To speak at excessive length in an inflated, pompous, or empty manner.",
+      "fakeDefinitions": [
+        "To inflate an air mattress halfway before giving up and sleeping on the couch.",
+        "To puff out one's cheeks indignantly when accused of eating the last pastry.",
+        "To drift off into a daydream mid-sentence while nodding politely at a coworker.",
+        "To over-season a simple soup until nobody can identify the original ingredients.",
+        "To gesture so wildly while telling a story that one knocks over a water glass.",
+        "To loiter near a bakery window solely to enjoy the warm scent of fresh rolls."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_12",
+      "word": "Farrago",
+      "partOfSpeech": "noun",
+      "pronunciation": "/fəˈrɑː.ɡoʊ/",
+      "trueDefinition": "A confused, jumbled mixture or chaotic hodgepodge of unrelated things.",
+      "fakeDefinitions": [
+        "A theatrical Spanish dance step performed exclusively at the finale of a wedding reception.",
+        "An overconfident tourist who insists on pronouncing foreign street names loudly and wrongly.",
+        "A lengthy, meandering farewell speech delivered from a train platform.",
+        "A vintage gambling game played with painted beans and an inverted top hat.",
+        "The dramatic clearing of a throat meant to command instant silence in a meeting.",
+        "A secret shortcut through side alleys that somehow takes twice as long as the main road."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_13",
+      "word": "Hornswoggle",
+      "partOfSpeech": "verb",
+      "pronunciation": "/ˈhɔːrn.swɒɡ.əl/",
+      "trueDefinition": "To swindle, hoodwink, or get the better of someone through clever deception.",
+      "fakeDefinitions": [
+        "To honk a car horn rhythmically to summon a friend who is already running late.",
+        "To wedge an oversized sofa diagonally into a stairwell until it will move neither way.",
+        "To wrestle clumsily with a stubborn umbrella blown inside out by a sudden gust.",
+        "To boast endlessly about catching a trophy fish with no photographs to prove it.",
+        "To tangle a strand of holiday lights so thoroughly that it must be discarded.",
+        "To interrupt a storytelling relative by correcting an unimportant date or detail."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_14",
+      "word": "Bibble",
+      "partOfSpeech": "verb",
+      "pronunciation": "/ˈbɪb.əl/",
+      "trueDefinition": "To eat or drink noisily, or to tipple frequently in small amounts.",
+      "fakeDefinitions": [
+        "To collect free promotional pens from every hotel lobby and bank counter one visits.",
+        "To murmur cheerful nonsense words to a neighbor's cat through a closed window.",
+        "To fold a paper napkin repeatedly into tiny geometric triangles while waiting for food.",
+        "To misquote a famous proverb with absolute confidence during a toast.",
+        "To bounce lightly on the balls of one's feet while waiting in a ticket queue.",
+        "To doodle elaborate castles in the margins of an otherwise serious notebook."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_15",
+      "word": "Tergiversate",
+      "partOfSpeech": "verb",
+      "pronunciation": "/ˈtɜːr.dʒɪ.vər.seɪt/",
+      "trueDefinition": "To evade giving a direct answer, repeatedly change sides, or make conflicting statements to dodge commitment.",
+      "fakeDefinitions": [
+        "To read the final chapter of a mystery novel first so the suspense will not cause stress.",
+        "To flip a restaurant menu back and forth ten times before ordering the exact same dish as usual.",
+        "To pace backwards three steps whenever a stray cat crosses a garden path.",
+        "To translate a simple joke into three languages until the punchline disappears entirely.",
+        "To rearrange living-room chairs into a semicircle just to make conversation feel formal.",
+        "To practice a witty comeback in the shower hours after an argument has ended."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_16",
+      "word": "Pettifog",
+      "partOfSpeech": "verb",
+      "pronunciation": "/ˈpɛt.i.fɒɡ/",
+      "trueDefinition": "To quibble, bicker, or wrangle over trivial details in a petty or underhanded manner.",
+      "fakeDefinitions": [
+        "To breathe heavily onto one's eyeglasses and wipe them dramatically before reading a bill.",
+        "To pamper a house pet with elaborate home-cooked meals while eating toast oneself.",
+        "To lose track of a simple errand after stopping to chat with three neighbors along the way.",
+        "To hoard small hotel soap bars in a bathroom drawer for years without unwrapping them.",
+        "To stall at the door by remembering five minor anecdotes while wearing a winter coat.",
+        "To smudge fresh ink accidentally across the corner of a carefully addressed birthday card."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_17",
+      "word": "Ugsome",
+      "partOfSpeech": "adjective",
+      "pronunciation": "/ˈʌɡ.səm/",
+      "trueDefinition": "Inspiring loathing, dread, or shuddering disgust.",
+      "fakeDefinitions": [
+        "Awkwardly affectionate in a way that involves unexpectedly prolonged bear hugs.",
+        "Stubbornly resistant to throwing away chipped mugs or unmatched Tupperware lids.",
+        "Slightly damp and musty from spending an entire summer locked inside a cedar chest.",
+        "Comically oversized for the tiny room or shelf in which it has been placed.",
+        "Grumpily monosyllabic until at least two cups of strong tea have been consumed.",
+        "Covered in an inexplicable layer of sticky residue after a children's birthday party."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_18",
+      "word": "Cacoethes",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˌkæk.oʊˈiː.θiːz/",
+      "trueDefinition": "An irresistible, compulsive urge to do something inadvisable, mischievous, or foolish.",
+      "fakeDefinitions": [
+        "A shrill, off-key whistling habit practiced unconsciously in public elevators.",
+        "An irrational superstition about stepping on the cracks between sidewalk paving stones.",
+        "A chronic inability to recall the name of someone introduced less than ten seconds ago.",
+        "The sudden urge to straighten crooked picture frames inside a stranger's house.",
+        "A mild stage fright that strikes exclusively when asked to sign a greeting card.",
+        "An obsessive fascination with reading the tiny ingredient labels on shampoo bottles."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_19",
+      "word": "Hobbledehoy",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈhɒb.əl.di.hɔɪ/",
+      "trueDefinition": "An awkward, gangly, or clumsy adolescent youth who has not yet grown into their limbs.",
+      "fakeDefinitions": [
+        "A rickety wooden pushcart used to haul mismatched junk to a neighborhood swap meet.",
+        "A cheerful folk song sung loudly to pass the time on a muddy country walk.",
+        "An eccentric uncle who insists on performing amateur card tricks at every family holiday.",
+        "A lopsided, homemade scarecrow assembled from old raincoats and broom handles.",
+        "A hasty, half-baked shortcut taken while assembling flat-pack furniture without instructions.",
+        "A stubborn mule that refuses to cross a puddle unless led by its favorite bucket."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_20",
+      "word": "Gowk",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ɡaʊk/",
+      "trueDefinition": "A foolish, gullible simpleton or awkward dolt, and historically a dialect name for the cuckoo.",
+      "fakeDefinitions": [
+        "The loud squawking noise made by a rusty screen door swung open too quickly.",
+        "A curious bystander who cranes their neck to inspect a minor fender bender.",
+        "A lumpy knot of tangled yarn discovered halfway through knitting a scarf.",
+        "An awkward, overly loud throat-clearing meant to alert someone that their fly is unzipped.",
+        "A clumsily carved wooden spoon whose bowl tilts slightly to one side.",
+        "The startled gasp uttered when accidentally biting into an unexpected lemon seed."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_21",
+      "word": "Logorrhea",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˌlɒɡ.əˈriː.ə/",
+      "trueDefinition": "A tendency toward extreme, uncontrollable, and often incoherent talkativeness.",
+      "fakeDefinitions": [
+        "An impulsive habit of writing excessively detailed diary entries about mundane errands.",
+        "A stubborn reluctance to discard stacked back-issues of old travel magazines.",
+        "The awkward pause that occurs when two speakers try to yield the floor simultaneously.",
+        "An uncanny knack for inventing elaborate acronyms for ordinary household chores.",
+        "The urge to correct minor grammatical errors on hand-lettered neighborhood flyers.",
+        "A sudden flood of nostalgia triggered by smelling freshly sharpened wooden pencils."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_22",
+      "word": "Panjandrum",
+      "partOfSpeech": "noun",
+      "pronunciation": "/pænˈdʒæn.drəm/",
+      "trueDefinition": "A pompous official or self-important person who claims or assumes grand authority.",
+      "fakeDefinitions": [
+        "A massive copper frying pan large enough to cook breakfast for an entire scout troop.",
+        "A noisy street parade featuring makeshift percussion instruments and kazoo bands.",
+        "A bafflingly complicated parlor riddle passed down through generations of boarding schools.",
+        "A plush, overstuffed ottoman placed squarely in the center of a crowded sitting room.",
+        "An elaborate multi-tiered serving tray stacked with dainty tea sandwiches.",
+        "A booming bass drum struck once to signal last call in an antique music hall."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_23",
+      "word": "Donnybrook",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈdɒn.i.brʊk/",
+      "trueDefinition": "A wild, chaotic free-for-all brawl, melee, or uproarious public scuffle.",
+      "fakeDefinitions": [
+        "A rambling, sentimental ballad sung arm-in-arm at the close of an autumn harvest festival.",
+        "A narrow stone footbridge built just wide enough for one sheep cart at a time.",
+        "An overly elaborate wager placed over an inconsequential game of pub darts.",
+        "A sudden downpour that ruins an outdoor garden party within thirty seconds.",
+        "A traditional checkered wool tweed woven exclusively for countryside hunting caps.",
+        "A secret family recipe guarded jealously despite tasting remarkably ordinary."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_24",
+      "word": "Flapdoodle",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈflæp.duː.dəl/",
+      "trueDefinition": "Foolish talk, pretentious nonsense, or empty, silly chatter.",
+      "fakeDefinitions": [
+        "A floppy, wide-brimmed felt hat favored by eccentric amateur painters.",
+        "A hastily sketched cartoon drawn on the back of a coffee-shop receipt.",
+        "The loose fabric flap stitched over a raincoat pocket to keep out windblown drizzle.",
+        "A whimsical, improvised melody hummed while tossing pancakes in a skillet.",
+        "A clumsy card shuffle that sends half the deck cascading onto the carpet.",
+        "An overexcited golden retriever that greets every mail carrier like a long-lost hero."
+      ],
+      "deckId": "builtin_en_curiosities"
+    },
+    {
+      "id": "en_cur_25",
+      "word": "Roorback",
+      "partOfSpeech": "noun",
+      "pronunciation": "/ˈrʊər.bæk/",
+      "trueDefinition": "A fabricated, defamatory story or malicious false rumor circulated for political advantage.",
+      "fakeDefinitions": [
+        "The sudden jolting recoil of a spring-loaded recliner released too hastily.",
+        "A loud, echoing snore that wakes the sleeper himself in mid-breath.",
+        "A steep, hairpin driveway switchback dreaded by visiting delivery drivers.",
+        "An indignant counter-complaint filed immediately after receiving a noise warning.",
+        "The stiff leather strap buckled across the rear luggage rack of a vintage roadster.",
+        "A dramatic double-take performed when spotting a former teacher in a grocery aisle."
+      ],
+      "deckId": "builtin_en_curiosities"
+    }
+  ]
+}

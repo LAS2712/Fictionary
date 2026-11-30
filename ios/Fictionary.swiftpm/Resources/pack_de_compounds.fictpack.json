@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_compounds",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_compounds",
+    "name": "Wortmonster & Sprachwitz",
+    "description": "Geniale deutsche Zusammensetzungen, skurrile Gefühlsbegriffe und ironische Wortschöpfungen.",
+    "emoji": "🧩",
+    "accentColorIndex": 1,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_cmp_01",
+        "word": "Kummerspeck",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkʊmɐˌʃpɛk/",
+        "trueDefinition": "Zusätzliche Pfunde oder Übergewicht, das man sich aus Frust, Traurigkeit oder Liebeskummer angegessen hat.",
+        "fakeDefinitions": [
+          "Ein besonders fetter, stark geräucherter Bauchspeck, der früher nur in strengen Notwintern angeschnitten wurde.",
+          "Die dicke, harte Rinde an überreifem Bergkäse, die vor dem Servieren mühsam abgeschnitten werden muss.",
+          "Ein alter Bauernausdruck für wertlose Vorräte, die wegen schlechter Lagerung im Keller ranzig geworden sind.",
+          "Eine trübe Fettschicht auf einer misslungenen Fleischbrühe, die sich nicht mehr abschöpfen lässt.",
+          "Ein deftiges Trostgericht aus gebratenen Kartoffeln und Speckwürfeln bei oberbayerischen Leichenschmäusen.",
+          "Die spöttische Bezeichnung für einen geizigen Wirt, der seinen Gästen nur zähes Fett serviert."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_02",
+        "word": "Drachenfutter",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdʁaxn̩ˌfʊtɐ/",
+        "trueDefinition": "Scherzhafte Bezeichnung für ein kleines Versöhnungsgeschenk wie Blumen oder Pralinen, das ein reumütiger Partner nach einer Verspätung oder einem Fehltritt mitbringt.",
+        "fakeDefinitions": [
+          "Eine extrem scharfe Gewürzmischung aus getrockneten Chilischoten und schwarzem Pfeffer für Wintereintöpfe.",
+          "Besonders leichtes, windbeständiges Papier, mit dem im Herbst selbstgebaute Flugdrachen bespannt werden.",
+          "Ein kräftiger Kräuterschnaps aus dem Alpenraum, der bei rauen Winternächten von innen wärmen soll.",
+          "Trockenes Kleinholz aus harzigen Kiefernzapfen zum raschen Anfeuern eines kalten Kachelofens.",
+          "Eine historische Bezeichnung für wertlose Kupfermünzen, die Gaukler auf Jahrmärkten unter das Volk warfen.",
+          "Ein derber, knuspriger Malzriegel, der früher auf Jahrmärkten neben gebrannten Mandeln verkauft wurde."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_03",
+        "word": "Handschuhschneeballwerfer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhantʃuːʃneːbalˌvɛʁfɐ/",
+        "trueDefinition": "Ironisches Spottwort für einen übervorsichtigen, verweichlichten Menschen, der selbst die kleinste Unannehmlichkeit meidet.",
+        "fakeDefinitions": [
+          "Ein kunstvoll gearbeiteter Spielzeugkatapult aus dem neunzehnten Jahrhundert für höfische Winterfeste.",
+          "Eine scherzhafte Bezeichnung für jemanden, der beim Streit zwar kräftig austeilt, aber nie selbst getroffen wird.",
+          "Ein früherer Berufsstand in Kurorten, der wohlhabenden Wintergästen den Schnee von den Kutschen räumte.",
+          "Ein ungeschickter Torwart im Wintersport, der selbst harmlose Schüsse nicht sicher festhalten kann.",
+          "Eine humorvolle Umschreibung für jemanden, der bei einer hitzigen Debatte nur mit höflichen Floskeln angreift.",
+          "Ein altes Kinderspielzeug aus gepolstertem Leder, mit dem man im Zimmer ungefährlich Zielwerfen übte."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_04",
+        "word": "Schattenparker",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃatn̩ˌpaʁkɐ/",
+        "trueDefinition": "Scherzhafte Bezeichnung für einen bequemen, übertrieben empfindlichen Menschen, der jeder Anstrengung oder Unannehmlichkeit ausweicht.",
+        "fakeDefinitions": [
+          "Ein misstrauischer Beobachter, der bei großen Festen stets unbemerkt am dunklen Rand des Saales bleibt.",
+          "Ein heimlicher Nachahmer, der den Erfolg eines berühmten Vorbilds ohne eigene Leistung ausnutzt.",
+          "Eine umgangssprachliche Bezeichnung für Autofahrer, die verbotenerweise auf schmalen Gehwegen abstellen.",
+          "Ein besonders vorsichtiger Gärtner, der selbst robuste Pflanzen ausschließlich unter schützenden Bäumen ansetzt.",
+          "Ein abwertendes Wort für einen Büroangestellten, der seine Arbeit unauffällig auf Kollegen abwälzt.",
+          "Eine veraltete Bezeichnung für einen Kutscher, der vor herrschaftlichen Häusern stundenlang im Verborgenen wartete."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_05",
+        "word": "Beckenrandschwimmer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɛkn̩ʁantˌʃvɪmɐ/",
+        "trueDefinition": "Spöttischer Ausdruck für einen zaghaften, übertrieben sicherheitsbedachten Menschen, der niemals ein echtes Risiko eingeht.",
+        "fakeDefinitions": [
+          "Ein geselliger Badegast, der stundenlang am Rand steht und ununterbrochen andere Leute beobachtet.",
+          "Eine ironische Bezeichnung für einen Politiker, der sich in jeder Debatte genau in der Mitte hält.",
+          "Ein unentschlossener Kaufinteressent, der monatelang Angebote vergleicht, aber niemals wirklich zugreift.",
+          "Ein strenger Bademeister, der das Schwimmbecken selbst im Hochsommer niemals persönlich betritt.",
+          "Ein spöttisches Wort für jemanden, der an einem schwierigen Projekt nur die allereinfachsten Ränder bearbeitet.",
+          "Ein vorsichtiger Segler, der bei der kleinsten Brise sofort wieder in Sichtweite des Hafens zurückkehrt."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_06",
+        "word": "Turnbeutelvergesser",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʊʁnbɔɪ̯tl̩fɛɐ̯ˌɡɛsɐ/",
+        "trueDefinition": "Ironisches Spottwort für jemanden, der sich gern mit durchsichtigen Ausreden vor körperlicher Anstrengung oder unangenehmen Pflichten drückt.",
+        "fakeDefinitions": [
+          "Ein zerstreuter Reisender, der bei jeder Abfahrt ausgerechnet das wichtigste Gepäckstück im Hotel lässt.",
+          "Eine scherzhafte Bezeichnung für einen älteren ehemaligen Sportler, der nur noch von alten Erfolgen spricht.",
+          "Ein unzuverlässiger Handwerker, der auf der Baustelle regelmäßig sein entscheidendes Werkzeug vermisst.",
+          "Ein leichtgläubiger Mensch, der im Alltag immer wieder dieselben kleinen Fehler gutmütig wiederholt.",
+          "Eine humorvolle Umschreibung für jemanden, der zu jedem Treffen auffällig unpassend gekleidet erscheint.",
+          "Ein verträumter Schüler, der im Unterricht hervorragend aufpasst, aber alle praktischen Termine durcheinanderbringt."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_07",
+        "word": "Sitzfleisch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzɪt͡sˌflaɪ̯ʃ/",
+        "trueDefinition": "Geduld, Zähigkeit und Ausdauer, lange und konzentriert an einer trockenen, mühsamen oder langwierigen Aufgabe dranzubleiben.",
+        "fakeDefinitions": [
+          "Ein besonders zartes Stück Rindfleisch aus der Hüfte, das stundenlang bei kleiner Hitze geschmort wird.",
+          "Die scherzhafte Bezeichnung für die bequeme Polsterung alter hölzerner Wirtshausbänke.",
+          "Die Neigung eines Gastes, noch lange nach dem offiziellen Ende einer Feier einfach nicht aufzubrechen.",
+          "Ein alter Ausdruck der Schneider für eine doppelte Stoffverstärkung an strapazierten Reithosen.",
+          "Eine schmerzhafte Verspannung im unteren Rücken nach einer mehrstündigen Fahrt in der Postkutsche.",
+          "Die dicke, gepolsterte Lederauflage auf den Hockern früherer Buchhalter und Schreiber."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_08",
+        "word": "Schnapsidee",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃnapsʔiˌdeː/",
+        "trueDefinition": "Plötzlicher, völlig abwegiger oder unausgegorener Einfall, der im ersten Moment originell, bei nüchterner Betrachtung aber absurd erscheint.",
+        "fakeDefinitions": [
+          "Ein überraschend genialer Geistesblitz, der einem erst spät am Abend in geselliger Runde zufällt.",
+          "Ein geheimer Hausrezeptvorschlag für das Ansetzen besonders milder Obstbrände aus Fallobst.",
+          "Eine leichtsinnige Wette unter Freunden, bei der am Ende eine ganze Runde Getränke bezahlt werden muss.",
+          "Ein kurzes, verlegenes Gespräch zwischen zwei Nachbarn über einen längst vergessenen kleinen Streit.",
+          "Eine altmodische Werbeaktion kleiner Gaststätten zur Einführung neuer Hausmarken im Winter.",
+          "Ein übermütiger Trinkspruch, der spontan aus dem Stegreif gereimt und am Tisch vorgetragen wird."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_09",
+        "word": "Verschlimmbessern",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/fɛɐ̯ˈʃlɪmˌbɛsɐn/",
+        "trueDefinition": "Etwas in gutem Glauben verbessern oder korrigieren wollen, es dabei jedoch versehentlich noch schlechter machen als zuvor.",
+        "fakeDefinitions": [
+          "Eine ohnehin schon unerfreuliche Nachricht durch maßlose Übertreibung noch dramatischer darstellen.",
+          "Einen offensichtlichen Fehler im Nachhinein mit blumigen Ausreden als kluge Absicht verkaufen.",
+          "Eine abgenutzte Sache nur oberflächlich überstreichen, damit alte Mängel für Käufer unsichtbar bleiben.",
+          "Ein altes, bewährtes Gesetz durch immer neue Ausnahmeregelungen absichtlich schwer verständlich machen.",
+          "Einen leicht beschädigten Gegenstand aus Ungeduld wegwerfen, statt ihn einfach zu reparieren.",
+          "Einen kleinen Streit unter Bekannten durch ungeschicktes Einmischen in eine dauerhafte Fehde verwandeln."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_10",
+        "word": "Fremdschämen",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/ˈfʁɛmtˌʃɛːmən/",
+        "trueDefinition": "Starke Peinlichkeit und Scham empfinden, weil eine andere Person sich unbeholfen, taktlos oder lächerlich verhält.",
+        "fakeDefinitions": [
+          "Sich aus übertriebener Höflichkeit vor völlig unbekannten Menschen unnötig für kleine Dinge entschuldigen.",
+          "Eine unangenehme eigene Blamage rasch einem abwesenden Bekannten in die Schuhe schieben.",
+          "Bei einem Besuch im Ausland aus Unsicherheit über lokale Bräuche auffällig still und zurückhaltend bleiben.",
+          "Ein schüchternes Erröten bekommen, sobald man von Fremden unerwartet gelobt oder angesprochen wird.",
+          "Die peinlichen Missgeschicke anderer Menschen heimlich sammeln, um sie später als Anekdote zu erzählen.",
+          "Sich aus falschem Stolz weigern, in einer unbekannten Stadt nach dem richtigen Weg zu fragen."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_11",
+        "word": "Torschlusspanik",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtoːɐ̯ʃlʊsˌpaːnɪk/",
+        "trueDefinition": "Drängende Angst, eine wichtige Lebensphase oder eine letzte günstige Gelegenheit unwiederbringlich zu verpassen.",
+        "fakeDefinitions": [
+          "Die hektische Eile von Reisenden auf einem Bahnhof kurz vor dem Schließen der Zugtüren.",
+          "Eine plötzliche Nervosität bei Mannschaftssportlern in den letzten Minuten kurz vor dem Abpfiff.",
+          "Die historische Furcht mittelalterlicher Händler, vor Einbruch der Dunkelheit nicht mehr in die Stadt zu gelangen.",
+          "Ein unüberlegter Spontankauf in den letzten Minuten kurz vor Ladenschluss eines Kaufhauses.",
+          "Die plötzliche Scheu vor dem endgültigen Abschluss eines langfristigen Vertrags unmittelbar vor der Unterschrift.",
+          "Ein hektischer Aufbruch von Besuchern aus einem Museum unmittelbar vor dem Abschließen der Säle."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_12",
+        "word": "Erklärungsnot",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɛɐ̯ˈklɛːʁʊŋsˌnoːt/",
+        "trueDefinition": "Unangenehme Situation, in der jemand für ein offensichtliches Versäumnis, einen Fehler oder Widerspruch keine überzeugende Rechtfertigung findet.",
+        "fakeDefinitions": [
+          "Der vorübergehende Verlust der Stimme bei einem Redner kurz vor einem wichtigen öffentlichen Vortrag.",
+          "Ein Mangel an klaren Fachbegriffen in einer Sprache zur Beschreibung einer völlig neuen Erfindung.",
+          "Die Verlegenheit eines Lehrers, wenn ihm auf eine überraschende Kinderfrage keine einfache Antwort einfällt.",
+          "Eine gesetzliche Bestimmung, wonach Verträge bei unklarem Wortlaut zugunsten des Käufers ausgelegt werden.",
+          "Der Zeitdruck eines Übersetzers, einen schwierigen ausländischen Text ohne Wörterbuch rasch wiederzugeben.",
+          "Die ratlose Stille im Publikum nach einem ungewöhnlich schwer verständlichen modernen Theaterstück."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_13",
+        "word": "Fernweh",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfɛʁnˌveː/",
+        "trueDefinition": "Tiefe, sehnsüchtige Lust, die gewohnte Umgebung zu verlassen und ferne Länder oder unbekannte Orte zu entdecken.",
+        "fakeDefinitions": [
+          "Ein leichter, drückender Kopfschmerz nach dem stundenlangen Blick durch ein schlecht eingestelltes Fernglas.",
+          "Die stille Trauer um einen guten Freund, der vor vielen Jahren in einen anderen Erdteil ausgewandert ist.",
+          "Eine besondere Form der Kurzsichtigkeit, bei der weiter entfernte Gegenstände nur noch verschwommen erscheinen.",
+          "Die unruhige Müdigkeit von Reisenden nach der Überquerung mehrerer Zeitzonen in kurzer Zeit.",
+          "Ein altes poetisches Wort für das leise Echo von Kirchenglocken über weitläufigen Gebirgstälern.",
+          "Die unerklärliche Abneigung mancher Menschen gegen weite, völlig offene Landschaften ohne Schutz."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_14",
+        "word": "Waldeinsamkeit",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvaltʔaɪ̯nzaːmˌkaɪ̯t/",
+        "trueDefinition": "Friedvolles, romantisches Gefühl ruhiger Abgeschiedenheit und tiefer Verbundenheit mit der Natur inmitten eines stillen Waldes.",
+        "fakeDefinitions": [
+          "Eine einzelne, sehr alte Eiche, die nach dem Abholzen des übrigen Waldes allein auf einer Lichtung steht.",
+          "Die gesetzliche Schutzvorschrift, wonach abgelegene Forstwege abends nicht mehr befahren werden dürfen.",
+          "Eine plötzliche Orientierungslosigkeit von Wanderern beim Verlust des markierten Pfades im dichten Unterholz.",
+          "Ein altes Försterwort für stille Winterwochen, in denen selbst das Wild sich kaum noch zeigt.",
+          "Die kühle, würzige Luftschicht in tiefen Nadelwäldern kurz nach einem kräftigen Sommergewitter.",
+          "Ein kleines, einsames Jagdhaus weit abseits der nächsten Ortschaft ohne Anschluss an feste Straßen."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_15",
+        "word": "Kopfkino",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkɔpfˌkiːno/",
+        "trueDefinition": "Lebhafte, filmartige Bilderfolge in der eigenen Fantasie, die durch eine Bemerkung, Sorge oder Erzählung unwillkürlich ausgelöst wird.",
+        "fakeDefinitions": [
+          "Ein winziges, tragbares Betrachtungsgerät aus dem frühen zwanzigsten Jahrhundert für kleine Bildstreifen.",
+          "Das angenehme Gefühl beim Einschlafen, wenn man den vergangenen Tag noch einmal in Ruhe durchgeht.",
+          "Eine scherzhafte Bezeichnung für die erste Reihe im Kinosaal, in der man den Nacken stark zurücklegen muss.",
+          "Ein aufwendiger Vortrag ohne Bilder, bei dem der Redner allein mit Gesten ganze Szenen nachspielt.",
+          "Das plötzliche Auftauchen alter Kindheitserinnerungen beim Riechen eines längst vergessenen Geruchs.",
+          "Eine humorvolle Umschreibung für eine Brille mit besonders großen, auffällig runden Gläsern."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_16",
+        "word": "Brückentag",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbʁʏkn̩ˌtaːk/",
+        "trueDefinition": "Einzelner Werktag zwischen einem gesetzlichen Feiertag und einem Wochenende, den viele Berufstätige als Urlaubstag für ein langes Wochenende nutzen.",
+        "fakeDefinitions": [
+          "Ein jährlicher Prüftermin, an dem Ingenieure sämtliche Flussbrücken einer Stadt auf Winterschäden untersuchen.",
+          "Der letzte Tag einer wichtigen Verhandlung, an dem eine endgültige Einigung zwischen beiden Seiten erzielt wird.",
+          "Ein historischer Markttag, an dem Händler zollfrei direkt auf den großen Steinbrücken einer Handelsstadt feilboten.",
+          "Ein einzelner milder, sonniger Frühlingstag mitten zwischen zwei langen Perioden mit Regenwetter.",
+          "Der erste Arbeitstag nach einem langen Urlaub, an dem man erst langsam wieder in den Alltag hineinfindet.",
+          "Ein traditionelles Sommerfest zweier Nachbargemeinden auf beiden Seiten eines gemeinsamen Grenzflusses."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_17",
+        "word": "Luftschloss",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈlʊftˌʃlɔs/",
+        "trueDefinition": "Schönes, hochfliegendes Wunschbild oder utopischer Plan ohne jede realistische Aussicht auf Verwirklichung.",
+        "fakeDefinitions": [
+          "Ein leichtes, offenes Gartenhaus auf einem steilen Hügel mit freiem Rundblick über die Landschaft.",
+          "Ein künstlich aufblasbares Festzelt in Form einer mittelalterlichen Burg für Kinderfeste und Jahrmärkte.",
+          "Ein historisches mechanisches Türschloss, das durch einen verborgenen Druckluftkanal aus der Ferne geöffnet wurde.",
+          "Eine mächtige, turmartig aufgetürmte Schönwetterwolke über den Alpen am späten Sommernachmittag.",
+          "Ein prächtiger barocker Pavillon, der ausschließlich für Musikaufführungen unter freiem Himmel errichtet wurde.",
+          "Eine spöttische Bezeichnung für ein schlecht isoliertes Herrenhaus, durch dessen Fenster ständig Zugluft pfeift."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_18",
+        "word": "Traumtänzer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʁaʊ̯mˌtɛnt͡sɐ/",
+        "trueDefinition": "Realitätsferner Schwärmer, der seinen Illusionen nachhängt und die nüchternen Gegebenheiten des Alltags verkennt.",
+        "fakeDefinitions": [
+          "Ein Mensch, der im tiefen Schlaf aufsteht und mit geschlossenen Augen sicher durch das ganze Haus geht.",
+          "Ein besonders eleganter Tänzer auf festlichen Bällen, der scheinbar mühelos über das Parkett schwebt.",
+          "Ein reisender Künstler im neunzehnten Jahrhundert, der in Hypnosevorstellungen scheinbar im Schlaf musizierte.",
+          "Eine scherzhafte Bezeichnung für einen Morgenmuffel, der vor dem ersten Kaffee noch halb abwesend wirkt.",
+          "Ein Dichter der Romantik, der seine Verse ausschließlich nach nächtlichen Träumen aufschrieb.",
+          "Ein unvorsichtiger Fußgänger, der völlig in Gedanken versunken ohne Blick nach links und rechts die Straße überquert."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_19",
+        "word": "Wortklauber",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvɔʁtˌklaʊ̯bɐ/",
+        "trueDefinition": "Übermäßig spitzfindiger Mensch, der jedes einzelne Wort pedantisch auf die Goldwaage legt und darüber den eigentlichen Sinn verfehlt.",
+        "fakeDefinitions": [
+          "Ein leidenschaftlicher Sammler seltener Mundartbegriffe und vergessener Redewendungen für alte Wörterbücher.",
+          "Ein geschickter Kreuzworträtsellöser, der selbst die schwierigsten Begriffe aus dem Stegreif zusammensetzt.",
+          "Ein vergesslicher Erzähler, der mitten im Satz immer wieder lange nach dem einfachsten Ausdruck sucht.",
+          "Ein scharfzüngiger Redner, der mit wenigen, genau gewählten Sätzen jedes Gegenargument entkräftet.",
+          "Ein ehemaliger Schriftsetzer, der im Bleisatz einzelne Metallbuchstaben blitzschnell aus dem Kasten griff.",
+          "Ein literarischer Nachahmer, der heimlich besonders gelungene Formulierungen aus fremden Büchern übernimmt."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_20",
+        "word": "Haarspalter",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhaːɐ̯ˌʃpaltɐ/",
+        "trueDefinition": "Kleinlicher Rechthaber, der unwichtige Nebensächlichkeiten endlos zerredet und künstliche Unterschiede herbeikonstruiert.",
+        "fakeDefinitions": [
+          "Ein historisches Feinschneidemesser mit hauchdünner Klinge für alte Perückenmacher und Barbiere.",
+          "Ein außergewöhnlich präziser Handwerker, der Bauteile auf den Bruchteil eines Millimeters genau fertigt.",
+          "Ein scharfer, eiskalter Nordwind im Hochgebirge, der selbst durch die dichteste Wollmütze dringt.",
+          "Ein spöttischer Ausdruck für einen voreiligen Friseur, der stets deutlich mehr abschneidet als vereinbart.",
+          "Ein besonders feiner Kamm aus Horn zum gleichmäßigen Ziehen schnurgerader Scheitel.",
+          "Ein kritischer Buchprüfer, der selbst winzige Centbeträge tagelang durch sämtliche Konten verfolgt."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_21",
+        "word": "Paragraphenreiter",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/paʁaˈɡʁaːfn̩ˌʁaɪ̯tɐ/",
+        "trueDefinition": "Stur auf dem bloßen Buchstaben von Gesetzen und Vorschriften beharrender Bürokrat ohne Sinn für Vernunft oder lebensnahe Lösungen.",
+        "fakeDefinitions": [
+          "Ein kleiner Metallclip mit farbiger Fahne, der in dicken Gesetzbüchern wichtige Textstellen markiert.",
+          "Ein gewiefter Anwalt, der durch geschicktes Kombinieren alter Gesetze aussichtslose Prozesse gewinnt.",
+          "Ein berittener Bote früherer Landesgerichte, der neue Verordnungen von Dorf zu Dorf überbrachte.",
+          "Ein überaus belesener Student der Rechtswissenschaft, der ganze Gesetzbücher auswendig aufsagen kann.",
+          "Ein streitlustiger Nachbar, der selbst wegen eines überhängenden Zweiges sofort das Amtsgericht anruft.",
+          "Ein satirischer Spitzname für einen Journalisten, der ausschließlich über trockene Parlamentsdebatten berichtet."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_22",
+        "word": "Amtsschimmel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈamt͡sˌʃɪml̩/",
+        "trueDefinition": "Spöttische Bezeichnung für schwerfällige, übertrieben umständliche und weltfremde Behördenbürokratie.",
+        "fakeDefinitions": [
+          "Ein muffiger, grauer Belag auf jahrzehntealten Papierakten in feuchten Kellern historischer Rathäuser.",
+          "Ein festlich geschmücktes weißes Pferd, das früher bei Umzügen vor der Kutsche des Bürgermeisters ging.",
+          "Ein altgedienter Verwaltungsbeamter, der seine Amtsstube seit dreißig Jahren kaum noch verlassen hat.",
+          "Ein schwerer Stempelkasten aus Holz, in dem sämtliche Siegel einer kleinen Gemeindeverwaltung lagern.",
+          "Eine scherzhafte Bezeichnung für die blasse Gesichtsfarbe von Angestellten nach langer Schreibtischarbeit.",
+          "Ein unleserlicher, mehrfach überstempelter Vermerk auf einem jahrelang liegen gebliebenen Bauantrag."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_23",
+        "word": "Fachchinesisch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfaxçiˌneːzɪʃ/",
+        "trueDefinition": "Für Laien nahezu unverständliche Ausdrucksweise voller spezieller Fachbegriffe, Fremdwörter und technischer Abkürzungen.",
+        "fakeDefinitions": [
+          "Eine historische Sammlung von Porzellanmarken, mit denen europäische Händler asiatische Ware bestimmten.",
+          "Eine besonders feine, eng gesetzte Handschrift, die man erst mit viel Übung flüssig entziffern kann.",
+          "Ein scherzhafter Begriff für die ungewöhnlich umständliche Bedienungsanleitung schlecht übersetzter Geräte.",
+          "Ein kurzlebiges Geheimalphabet aus dem neunzehnten Jahrhundert für den schnellen Austausch von Börsenkursen.",
+          "Die blumige, überhöfliche Ausdrucksweise in historischen diplomatischen Schreiben an fremde Höfe.",
+          "Eine humorvolle Bezeichnung für die rasche Zeichensprache unter Händlern auf lauten Großmärkten."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_24",
+        "word": "Kauderwelsch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkaʊ̯dɐˌvɛlʃ/",
+        "trueDefinition": "Verworrene, kaum verständliche Redeweise oder ein unentwirrbares Gemisch aus fremden Brocken und fehlerhafter Sprache.",
+        "fakeDefinitions": [
+          "Ein besonders lautes, aufgeregtes Schnattern großer Gänse- oder Truthahnscharen auf einem Bauernhof.",
+          "Ein historisches Tauschgeschäft zwischen Wanderhändlern an der Grenze ohne Verwendung von Münzgeld.",
+          "Eine deftige Gemüsesuppe aus mehreren Resten, die im Südwesten Deutschlands im Winter gekocht wurde.",
+          "Eine sehr alte, kaum noch gesprochene Gebirgsmundart aus wenigen abgelegenen Alpentälern.",
+          "Ein völlig verknotetes Durcheinander aus bunten Garnresten in einem unordentlichen Nähkorb.",
+          "Die rasche, undeutliche Schreibweise von Ärzten auf handgeschriebenen Rezepten aus früherer Zeit."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_25",
+        "word": "Rotwelsch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁoːtˌvɛlʃ/",
+        "trueDefinition": "Historische Geheimsprache von Fahrenden, Bettlern und Gaunern mit eigenem Wortschatz, aus der viele Wörter in die Alltagssprache gelangten.",
+        "fakeDefinitions": [
+          "Ein kräftiger, leicht herber Rotwein aus steilen Weinbergen entlang der deutsch-französischen Grenze.",
+          "Eine lebhafte, von wilden Gesten begleitete Erzählweise reisender Marktschreier auf Herbstmessen.",
+          "Eine historische Bezeichnung für die verschlüsselte Handelssprache mittelalterlicher Färber und Tuchmacher.",
+          "Ein rötlicher, besonders fester Wirsingkohl, der im Spätherbst auf süddeutschen Wochenmärkten angeboten wird.",
+          "Eine übertrieben blumige Liebeserklärung voller altmodischer Ausdrücke aus vergangenen Jahrhunderten.",
+          "Die zornige, vor Wut kaum noch verständliche Schimpfrede eines übervorteilten Jahrmarktbesuchers."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_26",
+        "word": "Jägerlatein",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈjɛːɡɐlaˌtaɪ̯n/",
+        "trueDefinition": "Maßlos übertriebene, stark ausgeschmückte oder frei erfundene Erzählungen über angeblich sensationelle Jagderlebnisse.",
+        "fakeDefinitions": [
+          "Die strenge, jahrhundertealte Fachsprache der Waidmänner für Körperteile, Spuren und Verhalten des Wildes.",
+          "Eine kurze Folge tradierter Hornsignale, mit denen Treiber und Schützen im Wald miteinander kommunizieren.",
+          "Die wissenschaftlichen Doppelnamen einheimischer Waldtiere in amtlichen Forst- und Jagdprüfungen.",
+          "Ein kleines handliches Bestimmungsbuch für Tierspuren im Schnee, das jeder Jungjäger mit sich führt.",
+          "Die wortkarge, aus wenigen Handzeichen bestehende Verständigung zweier Beobachter auf einem Hochsitz.",
+          "Ein geselliger Trinkspruch nach einer erfolgreichen Herbstjagd, der traditionell in Versform gesprochen wird."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_27",
+        "word": "Seemannsgarn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzeːmansˌɡaʁn/",
+        "trueDefinition": "Fantasievolle, stark aufgebauschte oder frei erfundene Abenteuergeschichten aus der Seefahrt, die kaum der Wahrheit entsprechen.",
+        "fakeDefinitions": [
+          "Ein besonders reißfestes, mit Wachs getränktes Hanfgarn zum Ausbessern schwerer Segeltücher auf See.",
+          "Eine grobe, wasserabweisende Schafwolle, aus der in Küstendörfern warme Fischerpullover gestrickt werden.",
+          "Die feine, salzige Spur aus weißem Schaum, die ein schnell fahrendes Schiff meilenweit hinter sich lässt.",
+          "Ein dünner, verknoteter Faden, an dem Matrosen früher ihre täglichen Tage auf See zählten.",
+          "Die mündlich überlieferten Wetterregeln alter Kapitäne über Wolkenformen und plötzliche Sturmzeichen.",
+          "Ein kunstvolles Geflecht aus farbigen Kordeln, mit dem Seeleute Messergriffe und Seesäcke verzierten."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_28",
+        "word": "Küchenlatein",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkʏçn̩laˌtaɪ̯n/",
+        "trueDefinition": "Fehlerhaftes, holpriges Latein oder die ungenaue, spaßhaft verballhornte Verwendung gelehrt klingender Fremdwörter.",
+        "fakeDefinitions": [
+          "Die überlieferten französischen Fachausdrücke der gehobenen Gastronomie auf festlichen Speisekarten.",
+          "Die unleserlichen Abkürzungen, mit denen Kellner in vollen Gaststätten eilig Bestellungen notieren.",
+          "Die alten botanischen Namen für seltene Heil- und Würzkräuter in mittelalterlichen Klostergärten.",
+          "Ein scherzhafter Ausdruck für geheimnisvolle Mengenangaben wie eine Prise oder nach Gefühl in alten Rezepten.",
+          "Die schnelle, für Außenstehende kaum verständliche Kommandosprache in einer großen Hotelküche.",
+          "Eine Sammlung humorvoller Sprüche, die früher auf bestickten Wandtüchern über dem Herd hingen."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_29",
+        "word": "Eselsbrücke",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈeːzl̩sˌbʁʏkə/",
+        "trueDefinition": "Einprägsamer Merkspruch, Reim oder gedanklicher Umweg, mit dessen Hilfe man sich schwer merkbare Tatsachen leicht einprägt.",
+        "fakeDefinitions": [
+          "Eine besonders schmale, steile Steinbrücke mit niedrigen Stufen in alten Gebirgsdörfern für Lasttiere.",
+          "Ein ungeschickter, offensichtlicher Themenwechsel, mit dem jemand eine peinliche Pause im Gespräch überbrückt.",
+          "Eine provisorische Holzbohle über einen schlammigen Graben, die nur unter großem Gleichgewichtsgefühl begehbar ist.",
+          "Ein übermäßig einfaches Hilfsmittel für Schüler, das im Unterricht eigentlich streng verboten ist.",
+          "Der letzte, rettende Hinweis eines Prüfers, um einen stockenden Prüfling doch noch auf die richtige Antwort zu bringen.",
+          "Eine flache, gepflasterte Furt durch einen seichten Bach, die nur bei niedrigem Wasserstand genutzt werden kann."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_30",
+        "word": "Milchmädchenrechnung",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmɪlçmɛːtçənˌʁɛçnʊŋ/",
+        "trueDefinition": "Naive, allzu optimistische Kalkulation, die wesentliche Risiken, Folgekosten oder realistische Hindernisse völlig außer Acht lässt.",
+        "fakeDefinitions": [
+          "Eine besonders einfache, ehrliche Abrechnung auf einem Zettel ohne komplizierte kaufmännische Formeln.",
+          "Ein kleiner, alltäglicher Rechenfehler beim Zusammenzählen kleiner Münzbeträge auf dem Wochenmarkt.",
+          "Die historische Methode auf dem Land, gelieferte Mengen durch einfache Kerben auf einem Holzstab festzuhalten.",
+          "Eine überraschend sparsame Haushaltsplanung, mit der man trotz kleinem Einkommen gut über den Monat kommt.",
+          "Die spöttische Bezeichnung für eine auffällig überhöhte Rechnung in einem schlichten Ausflugslokal.",
+          "Ein mathematisches Scherzrätsel aus alten Schulbüchern, das trotz einfacher Zahlen fast jeder falsch löst."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_31",
+        "word": "Sisyphusarbeit",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈziːzyfʊsˌʔaʁbaɪ̯t/",
+        "trueDefinition": "Extrem mühsame, sich immer wiederholende Tätigkeit, die trotz größter Anstrengung nie dauerhaft zum Abschluss kommt.",
+        "fakeDefinitions": [
+          "Eine außergewöhnlich feine, millimetergenaue Handarbeit, die ruhige Finger und viel Fingerspitzengefühl erfordert.",
+          "Eine schwere körperliche Arbeit im Steinbruch, bei der riesige Blöcke ohne Maschinen bewegt werden.",
+          "Ein besonders kühnes Bauprojekt, das nach jahrelanger Planung unerwartet im letzten Moment gelingt.",
+          "Eine langweilige, aber völlig einfache Sortiertätigkeit, bei der man nebenbei problemlos abschalten kann.",
+          "Eine heimlich verrichtete Nachtarbeit, deren Ergebnisse erst am nächsten Morgen sichtbar werden.",
+          "Eine gemeinsame Kraftanstrengung vieler Helfer, um ein scheinbar unlösbares Problem an einem einzigen Tag zu lösen."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_32",
+        "word": "Danaergeschenk",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdaːnaɐɡəˌʃɛŋk/",
+        "trueDefinition": "Scheinbar großzügige Gabe, die dem Beschenkten in Wahrheit Schaden, lästige Pflichten oder böses Unheil bringt.",
+        "fakeDefinitions": [
+          "Ein überaus kostbares Gastgeschenk, mit dem verfeindete Herrscher in der Antike feierlich Frieden schlossen.",
+          "Eine unverhoffte kleine Erbschaft von einem weitläufigen Verwandten, den man kaum persönlich kannte.",
+          "Ein unpassendes, geschmackloses Geschenk, das der Empfänger aus Höflichkeit sofort weiterverschenkt.",
+          "Eine feierliche Ehrenauszeichnung, die erst viele Jahre nach dem eigentlichen Verdienst verliehen wird.",
+          "Ein besonders großes, auffällig verpacktes Präsent, dessen Inhalt sich als völlig wertloser Scherz entpuppt.",
+          "Eine großzügige Spende an eine Stadt, die ausdrücklich ohne Nennung des Gebers überreicht wird."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_33",
+        "word": "Pyrrhussieg",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpʏʁʊsˌziːk/",
+        "trueDefinition": "Zu teuer erkaufter Erfolg, bei dem die eigenen Verluste oder Schäden so groß sind, dass der Gewinn praktisch einer Niederlage gleichkommt.",
+        "fakeDefinitions": [
+          "Ein völlig überraschender Triumph eines krassen Außenseiters gegen einen haushohen Favoriten.",
+          "Ein knapper Sieg in allerletzter Sekunde, der nur durch einen glücklichen Zufall zustande kam.",
+          "Ein glanzvoller Erfolg, der ohne jeden Widerstand errungen wurde, weil der Gegner vorher aufgab.",
+          "Ein vorübergehender Vorteil in einem langen Streit, der bereits am nächsten Tag wieder verloren geht.",
+          "Ein umstrittener Gewinn, der nachträglich wegen eines kleinen Regelverstoßes wieder aberkannt wird.",
+          "Ein historischer Schlachterfolg, der durch den geschickten Einsatz von Brandpfeilen entschieden wurde."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_34",
+        "word": "Schildbürgerstreich",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃɪltbʏʁɡɐˌʃtʁaɪ̯ç/",
+        "trueDefinition": "Absurd umständliche oder verblüffend törichte Handlung, die aus falsch verstandenem Eifer oder fehlendem Überblick entsteht.",
+        "fakeDefinitions": [
+          "Ein harmloser, gutmütiger Streich unter Nachbarn in der Nacht vor dem ersten Mai.",
+          "Eine übertrieben strenge Verordnung einer Kleinstadt, die sämtliche Bürger aus Protest ignorieren.",
+          "Ein genialer, unkonventioneller Einfall, mit dem einfache Handwerker gelehrte Experten überlisten.",
+          "Die mutwillige Verdrehung von Wegweisern und Ortsschildern durch übermütige Jugendliche.",
+          "Eine pompöse Einweihungsfeier für ein winziges, völlig unbedeutendes städtisches Bauwerk.",
+          "Ein langer, erbitterter Rechtsstreit zweier Nachbardörfer über den Verlauf eines schmalen Feldwegs."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_35",
+        "word": "Zwickmühle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡svɪkˌmyːlə/",
+        "trueDefinition": "Ausweglos erscheinende Lage, in der jede verfügbare Entscheidung unweigerlich unangenehme Folgen nach sich zieht.",
+        "fakeDefinitions": [
+          "Eine kleine handbetriebene Kaffeemühle aus Gusseisen, die fest an der Tischkante eingeklemmt wird.",
+          "Ein besonders kniffliges Rätsel mit zwei scheinbar widersprüchlichen Hinweisen, die sich doch auflösen lassen.",
+          "Eine enge, unübersichtliche Straßenkreuzung, an der Fahrzeuge häufig gegenseitig den Weg blockieren.",
+          "Eine historische Wassermühle an einem schmalen Bach, die nur mit stark gebündelter Strömung lief.",
+          "Ein geschicktes Ausfragen eines Zeugen, bis dieser sich unbemerkt selbst in Widersprüche verstrickt.",
+          "Eine scherzhafte Bezeichnung für ein gedrängtes Gespräch zwischen zwei streitenden Familienmitgliedern."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_36",
+        "word": "Holzweg",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhɔlt͡sˌveːk/",
+        "trueDefinition": "Irrtümliche Annahme oder falscher Denkansatz, der ebenso wie ein im Wald endender Wirtschaftsweg nicht ans Ziel führt.",
+        "fakeDefinitions": [
+          "Ein besonders einfacher, direkter Lösungsweg ohne elegante Feinheiten, der aber dennoch zuverlässig funktioniert.",
+          "Ein befestigter Steg aus schweren Eichenbohlen durch unwegsame Moor- und Sumpfgebiete.",
+          "Eine veraltete, mühsame Arbeitsmethode, an der ältere Handwerker trotz moderner Maschinen festhalten.",
+          "Ein langsamer, beschwerlicher Aufstieg in einem Beruf ohne einflussreiche Förderer im Hintergrund.",
+          "Ein langer, gerader Pfad durch dichte Nadelwälder, der nur im Winter bei gefrorenem Boden befahrbar ist.",
+          "Ein unbeholfener Versuch, ein schwieriges Gespräch mit steifen, auswendig gelernten Sätzen zu retten."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_37",
+        "word": "Eiertanz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaɪ̯ɐˌtant͡s/",
+        "trueDefinition": "Überaus vorsichtiges, gewundenes Ausweichen in einer heiklen Angelegenheit, um nirgends anzuecken oder einen Fehler zu begehen.",
+        "fakeDefinitions": [
+          "Ein übermütiger, rascher Volkstanz auf süddeutschen Frühlingsmärkten unmittelbar nach Ostern.",
+          "Ein langes, ungeduldiges Hin- und Hertreten von Wartenden vor einer verschlossenen Tür bei Kälte.",
+          "Die umständliche, übertrieben sorgfältige Zubereitung einer eigentlich völlig schlichten Speise.",
+          "Ein geschicktes Jonglierstück historischer Gaukler mit rohen Hühnereiern auf engen Marktplätzen.",
+          "Ein plötzliches, hektisches Durcheinander in einer Küche, wenn ein Gericht kurz vor dem Anbrennen steht.",
+          "Die peinlich berührte Unruhe eines Redners, der seine vorbereiteten Notizen im falschen Augenblick verliert."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_38",
+        "word": "Augenwischerei",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaʊ̯ɡn̩vɪʃəˌʁaɪ̯/",
+        "trueDefinition": "Bewusste Täuschung oder geschickte Ablenkung, durch die unangenehme Tatsachen beschönigt oder verschleiert werden.",
+        "fakeDefinitions": [
+          "Das auffällige, übertriebene Vortäuschen tiefer Rührung bei einer feierlichen Ansprache.",
+          "Eine unsaubere, eilige Reinigung von Fenstern, bei der im Sonnenlicht überall Schlieren zurückbleiben.",
+          "Das hartnäckige Wegsehen vor offensichtlichen Problemen aus reiner Bequemlichkeit.",
+          "Ein flinker Fingertrick von Taschenspielern, der das Publikum gezielt auf die falsche Hand lenkt.",
+          "Die ermüdende, stundenlange Arbeit an winzigen Schriften bei viel zu schwacher Beleuchtung.",
+          "Eine spöttische Bezeichnung für übertrieben aufwendige Kosmetik ohne erkennbare Wirkung."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_39",
+        "word": "Bauernfängerei",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/baʊ̯ɐnfɛŋəˈʁaɪ̯/",
+        "trueDefinition": "Dreistes Übervorteilen gutgläubiger oder unerfahrener Menschen durch plumpe Tricks, irreführende Angebote und falsche Versprechungen.",
+        "fakeDefinitions": [
+          "Ein altes Brettspiel aus ländlichen Wirtshäusern, bei dem Holzfiguren in die Ecke gedrängt werden müssen.",
+          "Die übertrieben herzliche Anwerbung junger Arbeitskräfte vom Land für große städtische Fabriken.",
+          "Ein geschickter Schachzug zu Beginn der Partie, mit dem der Gegner rasch seine vorderste Figur verliert.",
+          "Das listige Anlocken von Besuchern auf einen Jahrmarkt durch kostenlose Kostproben am Eingang.",
+          "Eine historische Steuerpraxis, bei der ländliche Händler an Stadttoren doppelt zur Kasse gebeten wurden.",
+          "Eine scherzhafte Bezeichnung für das gesellige Einsammeln von Gästen auf dem Heimweg ins Wirtshaus."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_40",
+        "word": "Rosinenpickerei",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʁoˈziːnənˌpɪkəʁaɪ̯/",
+        "trueDefinition": "Eigennütziges Heraussuchen ausschließlich der angenehmsten oder vorteilhaftesten Teile einer Aufgabe bei gleichzeitiger Ablehnung der Pflichten.",
+        "fakeDefinitions": [
+          "Eine übertrieben pingelige Prüfung von Lebensmitteln auf dem Wochenmarkt, bis kein Stück gut genug ist.",
+          "Die sorgfältige Auswahl besonders gelungener Textstellen für eine lobende Buchbesprechung.",
+          "Eine spöttische Bezeichnung für jemanden, der beim Essen stundenlang jede kleine Zutat aussortiert.",
+          "Das geschickte Aufspüren seltener Schnäppchen auf einem großen, unübersichtlichen Flohmarkt.",
+          "Ein geduldiges, aber wenig lohnendes Sammeln winziger Geldvorteile durch endlose Vergleiche.",
+          "Die mühsame Feinarbeit in Bäckereien, verdorbene Trockenfrüchte vor dem Backen von Hand auszusondern."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_41",
+        "word": "Lobhudelei",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/loːphuːdəˈlaɪ̯/",
+        "trueDefinition": "Übertriebene, kriecherische und unaufrichtige Schmeichelei gegenüber höhergestellten Personen in der Hoffnung auf Vorteile.",
+        "fakeDefinitions": [
+          "Ein übermütiges, lautes Prahlen mit den eigenen, meist stark übertriebenen Erfolgen am Stammtisch.",
+          "Ein langes, feierliches Ehrenlied, das bei historischen Stadtfesten dem regierenden Fürsten gesungen wurde.",
+          "Das oberflächliche, eilige Abhaken von Dankesworten am Ende einer zähen Vereinsversammlung.",
+          "Ein überschwängliches, aber aufrichtiges Schwärmen begeisterter Zuschauer nach einem gelungenen Konzert.",
+          "Eine humorvolle kleine Spottrede auf einen Jubilar, die voller liebevoller Seitenhiebe steckt.",
+          "Das ständige, unaufgeforderte Herumkommandieren eines selbsternannten Experten bei einer Gruppenarbeit."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_42",
+        "word": "Speichellecker",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃpaɪ̯çl̩ˌlɛkɐ/",
+        "trueDefinition": "Abwertende Bezeichnung für einen unterwürfigen Schmeichler, der Mächtigen aus Berechnung nach dem Mund redet.",
+        "fakeDefinitions": [
+          "Ein geiziger Gast, der bis auf den letzten Tropfen selbst noch die Ränder seines Tellers sauber wischt.",
+          "Ein spöttischer Ausdruck für jemanden, der beim Anblick fremder Leckereien kaum seine Gier verbergen kann.",
+          "Ein geschwätziger Zuträger, der heimlich jede vertrauliche Bemerkung sofort an Vorgesetzte weitergibt.",
+          "Ein übereifriger Briefträger oder Schreiber früherer Zeiten, der zahllose Marken und Umschläge befeuchtete.",
+          "Ein unmanierlicher Esser, der durch laute Geräusche am festlich gedeckten Tisch auffällt.",
+          "Ein falscher Freund, der zwar charmant plaudert, in der Not aber spurlos verschwindet."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_43",
+        "word": "Prügelknabe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpʁyːɡl̩ˌknaːbə/",
+        "trueDefinition": "Jemand, der stellvertretend für die Fehler anderer die volle Schuld, Kritik oder Strafe einstecken muss.",
+        "fakeDefinitions": [
+          "Ein besonders rauflustiger Junge auf dem Schulhof, der bei jeder kleinen Meinungsverschiedenheit Streit sucht.",
+          "Ein gutmütiger, kräftiger Helfer, der in einer Gruppe stets die schwersten Kisten allein tragen muss.",
+          "Eine ausgestopfte Übungspuppe aus Leder, an der frühere Fechter ihre Hiebe trainierten.",
+          "Ein frecher Lehrling, der ständig vorlaute Antworten gibt und dadurch den Meister zur Weißglut treibt.",
+          "Ein mutiger Verteidiger, der sich bei Auseinandersetzungen schützend vor schwächere Freunde stellt.",
+          "Ein spöttischer Name für den unglücklichsten Spieler in einer Kartenspielrunde, der jede Partie verliert."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_44",
+        "word": "Lückenbüßer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈlʏkn̩ˌbyːsɐ/",
+        "trueDefinition": "Person oder Sache, die nur vorübergehend und mangels einer besseren Alternative als Notlösung oder Ersatz herangezogen wird.",
+        "fakeDefinitions": [
+          "Ein geduldiger Handwerker, der nach großen Umbauten die letzten kleinen Risse und Spalten ausbessert.",
+          "Ein einzelner großer Zahn, der nach dem Verlust eines Nachbarzahns schräg in den freien Raum wächst.",
+          "Ein kurzer, unverbindlicher Zeitungsartikel, der im Drucksatz genau eine leere Spalte ausfüllt.",
+          "Ein strenger Lehrer, der Schüler in den Ferien gezielt ihre versäumten Kenntnisse nachholen lässt.",
+          "Ein verspäteter Gast, der sich unauffällig auf den letzten freien Platz ganz am Rand der Tafel quetscht.",
+          "Ein geschickter Spieler, der bei einem Brettspiel blitzschnell jede offene Stelle in der gegnerischen Reihe nutzt."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_45",
+        "word": "Mauerblümchen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmaʊ̯ɐˌblyːmçən/",
+        "trueDefinition": "Schüchterne, unauffällige Person, die bei geselligen Anlässen im Hintergrund bleibt und kaum beachtet oder zum Tanz aufgefordert wird.",
+        "fakeDefinitions": [
+          "Eine zarte, aber zähe Zierpflanze, die selbst in winzigen Ritzen alter Stadtmauern üppig gedeiht.",
+          "Ein liebevoller Kosename für einen verschlossenen Nachbarn, der nur über den Gartenzaun hinweg plaudert.",
+          "Ein kleines, kaum sichtbares Verzierungsdetail in der Malerei alter barocker Festsaalwände.",
+          "Ein unerwartetes Talent, das lange im Verborgenen blieb und plötzlich alle Zuschauer überrascht.",
+          "Eine spöttische Bezeichnung für jemanden, der sich bei Gruppengesprächen stur jeder neuen Meinung verweigert.",
+          "Ein schlichter, altmodischer Wandschmuck aus getrockneten Wiesenblumen in ländlichen Stuben."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_46",
+        "word": "Nesthäkchen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈnɛstˌhɛːkçən/",
+        "trueDefinition": "Das jüngste Kind einer Familie, das meist besonders liebevoll umsorgt und ein wenig länger verwöhnt wird als die älteren Geschwister.",
+        "fakeDefinitions": [
+          "Ein kleiner, gebogener Metallhaken zum sicheren Aufhängen künstlicher Nistkästen an dünnen Ästen.",
+          "Ein äußerst häuslicher Mensch, der selbst im Urlaub am liebsten gar nicht erst verreisen möchte.",
+          "Das letzte, noch nicht flügge Küken im Nest, das von den Eltern allein zurückgelassen wird.",
+          "Ein liebevolles Wort für einen Großvater, der am liebsten immer alle Enkelkinder um sich versammelt.",
+          "Ein kleines, weiches Kuschelkissen, das Kinder vor dem Einschlafen fest im Arm halten.",
+          "Ein spöttischer Spitzname für einen jungen Erwachsenen, der auch mit dreißig noch im Elternhaus wohnt."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_47",
+        "word": "Spätzünder",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃpɛːtˌt͡sʏndɐ/",
+        "trueDefinition": "Mensch, der bestimmte Fähigkeiten, Einsichten oder einen Witz erst deutlich später begreift oder entfaltet als andere.",
+        "fakeDefinitions": [
+          "Ein defekter Feuerwerkskörper, der erst lange nach dem Abbrennen der Zündschnur plötzlich losgeht.",
+          "Ein ausgesprochener Nachtmensch, der erst spät am Abend richtig wach und arbeitsfähig wird.",
+          "Eine scherzhafte Bezeichnung für einen alten Motor, der im Winter erst nach mehreren Versuchen anspringt.",
+          "Ein Gast, der stets als Letzter auf einer Feier eintrifft, dann aber bis zum Morgen bleibt.",
+          "Ein ruhiger Mensch, der lange geduldig schweigt, dann aber mit einem einzigen Satz die Runde erobert.",
+          "Ein spöttisches Wort für jemanden, der bei einer spannenden Diskussion erst Stunden später das beste Argument findet."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_48",
+        "word": "Pantoffelkino",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/panˈtɔfl̩ˌkiːno/",
+        "trueDefinition": "Scherzhafte, leicht altmodische Bezeichnung für das gemütliche Fernsehen zu Hause auf dem Sofa anstelle eines Kinobesuchs.",
+        "fakeDefinitions": [
+          "Ein winziges, familiär geführtes Vorstadtkino mit besonders bequemen, alten Polstersesseln.",
+          "Das unterhaltsame Beobachten der Nachbarn vom eigenen Fenster aus mit einem Kissen auf dem Fensterbrett.",
+          "Ein privater Diaabend im Wohnzimmer, bei dem Verwandte stundenlang alte Urlaubsfotos vorführen.",
+          "Eine humorvolle Bezeichnung für einen seichten Liebesfilm, der sich nur für ruhige Sonntagnachmittage eignet.",
+          "Das leise Mitlesen und Kommentieren spannender Zeitungsberichte am Frühstückstisch im Morgenmantel.",
+          "Ein mobiles Kleinkino in Kurorten, das Gäste direkt im gemütlichen Aufenthaltsraum unterhielt."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_49",
+        "word": "Drahtesel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdʁaːtˌʔeːzl̩/",
+        "trueDefinition": "Humorvoller, leicht altmodischer Ausdruck für ein einfaches Fahrrad.",
+        "fakeDefinitions": [
+          "Ein knarrendes, schwer beladenes Lastenmofa älterer Bauart mit offenem Metallgepäckträger.",
+          "Ein störrischer, kaum noch zu reparierender alter Fernseher mit verbogener Zimmerantenne.",
+          "Ein hölzernes Gestell mit gespannten Drähten, auf dem früher auf dem Land Wäsche oder Heu getrocknet wurde.",
+          "Ein schwerfälliger alter Handkarren mit dünnen Metallspeichen für den Transport von Milchkrügen.",
+          "Eine spöttische Bezeichnung für einen veralteten Telegraphenapparat in kleinen Landpostämtern.",
+          "Ein einfacher Metallständer in Werkstätten, auf dem lange Kabelrollen beim Abwickeln eingehängt werden."
+        ],
+        "deckId": "pack_de_compounds"
+      },
+      {
+        "id": "de_cmp_50",
+        "word": "Federfuchser",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfeːdɐˌfʊksɐ/",
+        "trueDefinition": "Spöttische Bezeichnung für einen kleinlichen Schreibtischarbeiter oder pedantischen Bürokraten, der sich in unwichtigen Einzelheiten verliert.",
+        "fakeDefinitions": [
+          "Ein geschickter Kalligraf, der selbst die schmalsten Ränder alter Urkunden mit kunstvollen Schnörkeln verziert.",
+          "Ein misstrauischer Geflügelhändler auf dem Wochenmarkt, der jedes einzelne Tier misstrauisch gegen das Licht prüft.",
+          "Ein spöttisches Wort für einen eifrigen Zeitungskritiker, der jedes neue Buch gnadenlos verreißt.",
+          "Ein unruhiger Schläfer, der jede Nacht sein weiches Daunenkissen immer wieder neu aufschütteln muss.",
+          "Ein alter Handwerksausdruck für einen Polsterer, der feine Stahlfedern in antiken Sesseln verspannt.",
+          "Ein übertrieben sparsamer Schreiber, der seine abgenutzte Schreibfeder noch monatelang weiterbenutzt."
+        ],
+        "deckId": "pack_de_compounds"
+      }
+    ]
+  }
+}

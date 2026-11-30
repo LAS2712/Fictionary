@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_vintage",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_vintage",
+    "name": "Veraltete Perlen & Salonwörter",
+    "description": "Vergessene, charmante Wörter aus dem 18. und 19. Jahrhundert, die ein Comeback verdienen.",
+    "emoji": "🎩",
+    "accentColorIndex": 6,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_vin_01",
+        "word": "Kleinod",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈklaɪ̯nʔoːt/",
+        "trueDefinition": "Ein kostbares Schmuckstück oder ein besonders wertvolles, sorgsam gehütetes Gut.",
+        "fakeDefinitions": [
+          "Ein winziges Bleigewicht zum Austarieren feiner Apothekerwaagen.",
+          "Ein kleines, abgelegenes Waldstück am Rand eines adeligen Landguts.",
+          "Ein knapp bemessenes Trinkgeld für den Nachtwächter einer Kleinstadt.",
+          "Ein schmaler Seiteneingang in einem barocken Theater für Musiker.",
+          "Ein zierliches Tintenfässchen aus geschliffenem Bergkristall.",
+          "Ein kurzes Gedicht von genau vier Zeilen in einem Poesiealbum."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_02",
+        "word": "Labsal",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈlaːpzaːl/",
+        "trueDefinition": "Eine wohltuende Erquickung, körperliche Stärkung oder ein seelischer Trost.",
+        "fakeDefinitions": [
+          "Ein heller Festsaal in einem Badekurort, in dem Heilwasser ausgeschenkt wurde.",
+          "Ein dicker Kräuterumschlag aus Leinen zur Behandlung müder Pferdehufe.",
+          "Ein altes Hohlmaß für frische Milch auf süddeutschen Wochenmärkten.",
+          "Eine schwere Samtvorhänge-Kordel mit vergoldeten Quasten im Salon.",
+          "Ein feines Salzgemisch zum Konservieren von Wildbret in Eiskellern.",
+          "Ein gedämpftes Abendgespräch bei Kerzenschein nach einem langen Ball."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_03",
+        "word": "Mühsal",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmyːzaːl/",
+        "trueDefinition": "Schwere, langwierige körperliche oder seelische Anstrengung und Plage.",
+        "fakeDefinitions": [
+          "Der feine Mehlstaub, der sich an den Balken einer alten Wassermühle absetzt.",
+          "Eine steuerliche Abgabe, die Bauern für die Nutzung der Dorfmühle zahlten.",
+          "Ein hölzerner Schaber zum Reinigen abgenutzter Mühlsteine.",
+          "Ein niedriger Warteraum in einem Amtshaus ohne Sitzgelegenheiten.",
+          "Ein schwerer Eisenriegel, mit dem Stadttore vor Einbruch der Nacht gesichert wurden.",
+          "Ein veralteter Rechtsbegriff für das langsame Vorankommen auf verschneiten Poststraßen."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_04",
+        "word": "Drangsal",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdʁaŋzaːl/",
+        "trueDefinition": "Schwere Bedrängnis, quälende Not oder anhaltende Pein.",
+        "fakeDefinitions": [
+          "Ein eng bestuhlter Vorraum, in dem Bittsteller vor einer Audienz warteten.",
+          "Der starke Zugwind in den schmalen Gassen einer mittelalterlichen Festung.",
+          "Ein schwerer Ledergurt zum Festzurren von Reisekoffern auf Kutschendächern.",
+          "Eine hektische Versammlung von Kaufleuten kurz vor Schließung der Börse.",
+          "Ein hohes eisernes Gittertor, das zwei herrschaftliche Parks voneinander trennte.",
+          "Ein steiler, gepflasterter Hohlweg, auf dem Fuhrwerke bremsen mussten."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_05",
+        "word": "Trübsal",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʁyːpzaːl/",
+        "trueDefinition": "Tiefe Niedergeschlagenheit, anhaltender Kummer oder dunkle Schwermut.",
+        "fakeDefinitions": [
+          "Der Bodensatz aus Hefe und Schalen am Grund eines alten Weinfasses.",
+          "Ein blinder, milchig gewordener Spiegel aus dem 18. Jahrhundert.",
+          "Ein dichter Herbstnebel, der sich in den Tälern rund um Kurorte sammelt.",
+          "Ein abgedunkeltes Hinterzimmer in einer Apotheke zur Lagerung lichtempfindlicher Tinkturen.",
+          "Ein matter Lack aus Leinöl, mit dem alte Ölgemälde versiegelt wurden.",
+          "Ein grauer Wollstoff von geringer Güte für die Wintermäntel von Dienstboten."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_06",
+        "word": "Tand",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/tant/",
+        "trueDefinition": "Wertloser, meist auffällig glitzernder Kleinkram oder nichtiger Zierrat.",
+        "fakeDefinitions": [
+          "Eine schmale Messingleiste am unteren Rand einer schweren Salon-Tür.",
+          "Ein schnelles Gesellschaftsspiel mit elfenbeinernen Spielsteinen und Würfeln.",
+          "Ein leichter Damenhandschuh aus fein gelochtem Ziegenleder für den Sommer.",
+          "Ein kurzes Zwischenspiel auf dem Cembalo zwischen zwei Tänzen.",
+          "Eine kleine Kupfermünze, die früher auf Jahrmärkten als Einsatz diente.",
+          "Ein zarter Seidenfaden zum Einfassen von Monogrammen auf Taschentüchern."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_07",
+        "word": "Lorgnette",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/lɔʁˈnjɛtə/",
+        "trueDefinition": "Eine an einem verzierten Stiel befestigte Klappbrille, die vor die Augen gehalten wird.",
+        "fakeDefinitions": [
+          "Ein winziges Riechfläschchen aus Silber, das an einer Brosche getragen wurde.",
+          "Ein schmaler, gestickter Fächer aus Schildpatt und schwarzer Spitze.",
+          "Eine kleine Seitenloge im Opernhaus mit besonders steilem Blick auf die Bühne.",
+          "Ein gedrechseltes Stäbchen zum Umrühren von heißer Trinkschokolade im Salon.",
+          "Ein spitz zulaufender Damenhut mit Schleier für herbstliche Ausfahrten.",
+          "Ein kleiner Taschenspiegel mit doppeltem Klappdeckel aus Perlmutt."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_08",
+        "word": "Zwicker",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡svɪkɐ/",
+        "trueDefinition": "Eine bügellose Brille, die mithilfe eines federnden Stegs auf den Nasenrücken geklemmt wird.",
+        "fakeDefinitions": [
+          "Eine kleine Messingzange zum Abknipsen verkohlter Kerzendochte.",
+          "Ein flinker Straßenjunge, der in großen Städten Botschaften zwischen Büros trug.",
+          "Ein eiserner Verschluss an alten Lederaktentaschen von Advokaten.",
+          "Ein spitzer Griffel zum Markieren von Karten bei Gesellschaftsspielen.",
+          "Ein enger, knöpfbarer Stehkragen aus gestärktem Leinen für Herren.",
+          "Ein winziger Korkenzieher, der in einem Spazierstockgriff verborgen war."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_09",
+        "word": "Pelerine",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/peləˈʁiːnə/",
+        "trueDefinition": "Ein ärmelloser, etwa bis zu den Ellenbogen oder Hüften reichender Schulterumhang.",
+        "fakeDefinitions": [
+          "Ein hohes, schmales Trinkglas für süße Dessertweine im 19. Jahrhundert.",
+          "Eine gepuderte Damenperücke mit seitlich herabfallenden Korkenzieherlocken.",
+          "Ein langsamer Gesellschaftstanz zu dritt aus der Zeit des Biedermeier.",
+          "Eine schmale Spitzengardine, die nur die obere Hälfte eines Fensters verdeckt.",
+          "Ein kleiner Reisekoffer aus gewachstem Segeltuch mit Messingbeschlägen.",
+          "Eine duftende Pomade aus Bienenwachs und Veilchenöl für Herrenbärte."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_10",
+        "word": "Krinoline",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kʁinoˈliːnə/",
+        "trueDefinition": "Ein weit ausladender Reifrock des 19. Jahrhunderts mit versteifendem Untergestell aus Stahlreifen oder Rosshaar.",
+        "fakeDefinitions": [
+          "Ein zartes Saiteninstrument, das im Salon wie eine kleine Harfe auf dem Schoß gespielt wurde.",
+          "Eine geschwungene Zierleiste aus vergoldetem Stuck über hohen Flügeltüren.",
+          "Ein feiner französischer Likör aus bitteren Orangenblüten und Zimtrinde.",
+          "Eine geflochtene Haarnadel aus Schildpatt zum Feststecken großer Hochsteckfrisuren.",
+          "Ein gestreifter Möbelstoff aus Baumwolle und Seide für Biedermeier-Stühle.",
+          "Ein gedrechselter Ständer aus Mahagoni zum Aufhängen von Taschenuhren am Bett."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_11",
+        "word": "Gamasche",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡaˈmaʃə/",
+        "trueDefinition": "Eine knöpfbare Stoff- oder Lederhülle, die über Schuh und Knöchel gegen Schmutz und Kälte getragen wird.",
+        "fakeDefinitions": [
+          "Ein großer lederner Geldbeutel, den Postkutscher quer über der Brust trugen.",
+          "Eine steife, gefältelte Halskrause aus weißem Batist für Gerichtsschreiber.",
+          "Ein schwerer Messingklopfer in Löwenform an herrschaftlichen Haustüren.",
+          "Eine gepolsterte Fußbank, die Damen bei langen Kutschfahrten nutzten.",
+          "Ein schmaler Teppichläufer aus Kokosfaser für herrschaftliche Treppenhäuser.",
+          "Ein dekorativer Knoten aus Seidenschnur an der Schulter einer Uniform."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_12",
+        "word": "Pantine",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/panˈtiːnə/",
+        "trueDefinition": "Ein einfacher Holzschuh mit dicker Holzsohle und einer Kappe aus Leder über dem Vorderfuß.",
+        "fakeDefinitions": [
+          "Ein flaches Kännchen aus Zinn zum Erwärmen von Rasierwasser über einer Spiritusflamme.",
+          "Eine bewegliche Gliederpuppe aus Pappe, die an Fäden zum Tanzen gebracht wurde.",
+          "Ein bunt bedrucktes Halstuch, das Dienstmädchen an Sonntagen trugen.",
+          "Ein kleiner runder Beistelltisch mit drei geschwungenen Beinen für den Teekessel.",
+          "Eine schmale Schublade unter einem Schreibtisch für Siegellack und Petschaft.",
+          "Ein süßes Mandelgebäck, das in Wiener Kaffeehäusern zur heißen Milch gereicht wurde."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_13",
+        "word": "Kanapee",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kanaˈpeː/",
+        "trueDefinition": "Ein gepolstertes, meist elegant geschwungenes Sofa mit Rücken- und Armlehnen.",
+        "fakeDefinitions": [
+          "Ein prächtiger Stoffbaldachin über einem herrschaftlichen Himmelbett.",
+          "Ein tragbarer Sonnenschirm aus geölter Seide für Spaziergänge im Schlosspark.",
+          "Ein schmaler Balkon aus Schmiedeeisen vor den oberen Fenstern eines Stadthauses.",
+          "Eine kleine Kaffeemühle aus Messing mit seitlicher Handkurbel für den Tisch.",
+          "Ein kunstvoll gefalteter Liebesbrief ohne Umschlag, verschlossen mit rotem Wachs.",
+          "Ein mit Samt bezogener Kasten zum sicheren Aufbewahren eines Zylinders."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_14",
+        "word": "Vertiko",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvɛʁtiko/",
+        "trueDefinition": "Ein halbhoher, schmaler Zier- und Aufbewahrungsschrank der Gründerzeit mit zwei Türen und oft einem Aufsatz.",
+        "fakeDefinitions": [
+          "Ein senkrecht stehender Briefständer aus poliertem Nussbaumholz für den Schreibtisch.",
+          "Ein altes Vermessungsgerät mit Pendel zum Prüfen schiefer Fachwerkwände.",
+          "Ein schwindelerregender Rundtanz, der um 1870 auf Wiener Bällen modern war.",
+          "Ein steil abfallender Dachgiebel mit reich geschnitztem Holzwerk.",
+          "Eine hohe Standuhr ohne Gewichte, die über eine verborgene Stahlfeder lief.",
+          "Ein gestreifter Herrenmantel mit doppelter Knopfreihe aus schwerem Kammgarn."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_15",
+        "word": "Kredenz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kʁeˈdɛnt͡s/",
+        "trueDefinition": "Ein stattlicher Anrichteschrank im Speisezimmer zur Aufbewahrung von Geschirr, Besteck und Tischwäsche.",
+        "fakeDefinitions": [
+          "Ein schriftliches Empfehlungsschreiben für einen Gesandten an einem fremden Hof.",
+          "Ein kleines silbernes Probierschälchen, mit dem Vorkoster Speisen prüften.",
+          "Eine tiefe Verbeugung beim Betreten eines herrschaftlichen Ballsaals.",
+          "Ein geprägter Schuldschein aus Büttenpapier mit zwei Wachssiegeln.",
+          "Ein hoher Lehnstuhl mit rotem Brokatbezug für den Hausherrn bei Tisch.",
+          "Ein feierlicher Trinkspruch, der vor dem ersten Gang eines Festmahls gesprochen wurde."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_16",
+        "word": "Schatulle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʃaˈtʊlə/",
+        "trueDefinition": "Ein kostbar gearbeitetes, meist abschließbares Kästchen für Schmuck, Briefe oder Geld.",
+        "fakeDefinitions": [
+          "Ein schmaler, schattiger Laubengang aus beschnittenen Hainbuchen im Barockgarten.",
+          "Eine kleine Reisekutsche mit dunklen Ledervorhängen statt Glasfenstern.",
+          "Ein gefüttertes Samtäschchen für eine silberne Schnupftabakdose.",
+          "Eine schmale Schiebetür zwischen Speisezimmer und Anrichte für die Dienerschaft.",
+          "Ein flacher Teller aus bemaltem Porzellan für Visitenkarten im Hausflur.",
+          "Ein feiner Schleier aus schwarzem Tüll, der unter einem Damenhut befestigt war."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_17",
+        "word": "Necessaire",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/nesɛˈsɛːɐ̯/",
+        "trueDefinition": "Ein handliches, übersichtlich eingerichtetes Behältnis oder Etui für Näh-, Schreib- oder Pflegeutensilien.",
+        "fakeDefinitions": [
+          "Ein unverzichtbarer Anstandsbesuch bei den Nachbarn innerhalb von drei Tagen nach einem Umzug.",
+          "Ein kleines Vorzimmer neben dem Ballsaal, in dem Mäntel und Schirme abgelegt wurden.",
+          "Ein schriftlicher Reisepass mit Stempeln aller durchquerten Fürstentümer.",
+          "Ein eiserner Fußwärmer mit glühender Holzkohle für winterliche Kirchenbänke.",
+          "Eine schlichte Alltagskleidung aus grauem Wollstoff ohne jeden Spitzenbesatz.",
+          "Ein schmaler Wandspiegel neben der Haustür zum letzten Prüfen von Hut und Kragen."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_18",
+        "word": "Batzen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbat͡sn̩/",
+        "trueDefinition": "Eine historische süddeutsche und schweizerische Silbermünze sowie umgangssprachlich ein größerer Geldbetrag.",
+        "fakeDefinitions": [
+          "Ein schwerer Lederhandschuh, mit dem Kutscher bei Frost die Zügel hielten.",
+          "Ein dickes Wachssiegel, das auf wichtige Kaufverträge gedrückt wurde.",
+          "Ein klobiger Holzhammer zum Einschlagen von Zapfen in alte Weinfässer.",
+          "Ein prall gefülltes Federkissen für den Kutschbock einer Postkutsche.",
+          "Ein breiter, runder Filzhut, wie ihn süddeutsche Viehhändler auf Märkten trugen.",
+          "Ein grobes Stück Kernseife aus Talg und Holzasche für die große Wäsche."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_19",
+        "word": "Gulden",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʊldn̩/",
+        "trueDefinition": "Eine traditionsreiche historische Gold- und später Silbermünze im deutschsprachigen Raum.",
+        "fakeDefinitions": [
+          "Ein mit Blattgold verzierter Bilderrahmen aus dem 18. Jahrhundert.",
+          "Ein feierlicher Ehrenplatz rechts neben dem Gastgeber bei einer Festtafel.",
+          "Ein mit Goldfäden besticktes Band, das Bürgermeister bei Festzügen trugen.",
+          "Ein schwerer Schlüsselbund aus vergoldetem Messing am Gürtel einer Haushälterin.",
+          "Ein besonderes Vorrecht wohlhabender Bürger, eine eigene Loge im Theater zu halten.",
+          "Ein dünnes Blatt aus gehämmertem Messing zum Verzieren von Buchrücken."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_20",
+        "word": "Dukaten",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/duˈkaːtn̩/",
+        "trueDefinition": "Eine historische europäische Goldmünze von besonders hohem Feingehalt und dauerhafter Wertbeständigkeit.",
+        "fakeDefinitions": [
+          "Ein schmaler, mit Bäumen gesäumter Reitweg durch einen fürstlichen Jagdwald.",
+          "Eine reich verzierte Urkunde, mit der einem Bürger ein Adelstitel verliehen wurde.",
+          "Ein zweistöckiger Taubenschlag aus Sandstein auf dem Hof eines Gutshauses.",
+          "Ein kostbarer schwerer Vorhangstoff aus gewebter Seide mit eingewebtem Wappen.",
+          "Ein kleiner silberner Löffel zum Abmessen von losem Tee aus einer Teedose.",
+          "Ein bewaffneter Begleiter, der Geldtransporte zwischen Handelsstädten schützte."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_21",
+        "word": "Droschke",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdʁɔʃkə/",
+        "trueDefinition": "Eine leichte, gegen Bezahlung zu mietende Pferdekutsche für Fahrten innerhalb der Stadt.",
+        "fakeDefinitions": [
+          "Ein kleiner hölzerner Handkarren zum Ausliefern von Kohlen in Hinterhöfen.",
+          "Eine gepolsterte Bank im Wartesaal eines alten Kopfbahnhofs.",
+          "Ein enger Durchgang zwischen zwei Bürgerhäusern, der nur zu Fuß passierbar war.",
+          "Eine grobe, mit Stroh gefüllte Fußmatte vor dem Eingang eines Gasthofs.",
+          "Ein lauter Warnruf der Nachtwächter bei herannahendem Gewitter.",
+          "Ein eiserner Schuhabkratzer neben den steinernen Stufen einer Stadtvilla."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_22",
+        "word": "Landauer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈlandaʊ̯ɐ/",
+        "trueDefinition": "Eine repräsentative vierrädrige Kutsche mit zwei gegenüberliegenden Sitzen und einem zweigeteilten, aufklappbaren Verdeck.",
+        "fakeDefinitions": [
+          "Ein weit geschnittener Lodenmantel für herbstliche Ausritte über Land.",
+          "Ein schwerer eiserner Pflug, der erstmals von vier Pferden zugleich gezogen wurde.",
+          "Ein wohlhabender Gutsbesitzer, der nur im Winter in die Residenzstadt zog.",
+          "Ein massiver Eichentisch mit ausziehbaren Platten für große Familienfeste.",
+          "Ein langer Spazierstock mit verdecktem Fernrohr im silbernen Knauf.",
+          "Ein süßlicher Weißwein aus der Pfalz, der in bauchigen Tonkrügen gelagert wurde."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_23",
+        "word": "Sänfte",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzɛnftə/",
+        "trueDefinition": "Ein geschlossener, gepolsterter Tragesessel zwischen zwei Stangen, in dem vornehme Personen von Trägern befördert wurden.",
+        "fakeDefinitions": [
+          "Ein sanft ansteigender Kiesweg in einem Landschaftspark für ältere Spaziergänger.",
+          "Ein weiches Unterkissen aus Schwanendaunen für die Rückwand einer Reisekutsche.",
+          "Eine beruhigende Kräutermischung, die bei Seekrankheit auf Dampfschiffen gereicht wurde.",
+          "Ein niedriger Hocker mit Samtbezug zum Anziehen hoher Reitstiefel.",
+          "Ein leises, getragenes Klavierstück zum Ausklang eines Hauskonzerts.",
+          "Eine feine Bürste aus Ziegenhaar zum Abstauben seidener Zylinderhüte."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_24",
+        "word": "Kemenate",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/keməˈnaːtə/",
+        "trueDefinition": "Ein mit einem Kamin heizbarer Wohnraum in einer Burg oder einem mittelalterlichen Steinhaus, oft das Gemach der Damen.",
+        "fakeDefinitions": [
+          "Eine steinerne Vorratskammer unter dem Burgturm für eingesalzenes Fleisch.",
+          "Ein kunstvoll geschmiedetes Kamingitter mit dem Familienwappen in der Mitte.",
+          "Ein langer, dunkler Wehrgang direkt unter dem Dach einer Stadtmauer.",
+          "Eine schmale Wendeltreppe aus Sandstein, die ausschließlich der Dienerschaft vorbehalten war.",
+          "Ein rundes Türmchen auf dem Burgdach, in dem die Wetterfahne verankert war.",
+          "Eine schwere Truhe aus Eichenholz, in der die Winterpelze einer Burgfamilie lagerten."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_25",
+        "word": "Pechnase",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpɛçˌnaːzə/",
+        "trueDefinition": "Ein kleiner vorspringender Erker an einer Burgmauer mit einer Bodenöffnung, durch die Angreifer von oben abgewehrt wurden.",
+        "fakeDefinitions": [
+          "Ein rußgeschwärzter Vorsprung am Rand einer Schusterwerkstatt zum Trocknen von Leder.",
+          "Ein scherzhafter Spitzname für einen ständigen Unglücksraben beim Kartenspiel.",
+          "Ein gebogener eiserner Haken zum Auskratzen von Baumharz aus alten Fässern.",
+          "Eine kleine Ausbuchtung an der Spitze alter Lederschuhe gegen Abnutzung.",
+          "Ein verrußter Rauchfang aus Kupfer direkt über dem offenen Herd einer Burgküche.",
+          "Ein schmaler Felsvorsprung an einer steilen Passstraße, an dem Wagen oft hängenblieben."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_26",
+        "word": "Häscher",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhɛʃɐ/",
+        "trueDefinition": "Ein früherer Gerichts- oder Polizeidiener, der Verdächtige und Flüchtige aufspürte und festnahm.",
+        "fakeDefinitions": [
+          "Ein flinker Küchenjunge, der mit zwei Messern Kräuter und Fleisch für Pasteten hackte.",
+          "Ein aufdringlicher Händler, der Reisende vor dem Stadttor am Ärmel festhielt.",
+          "Ein abgerichteter Jagdhund, der auf das Aufstöbern von Hasen im Unterholz spezialisiert war.",
+          "Ein langer Stock mit eiserner Schlinge zum Einfangen entlaufener Schafe.",
+          "Ein geschickter Kartenspieler, der immer im letzten Moment den höchsten Stich gewann.",
+          "Ein Gehilfe im Theater, der rasch fallende Vorhänge mit Gegengewichten bremste."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_27",
+        "word": "Büttel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbʏtl̩/",
+        "trueDefinition": "Ein niederer Gerichts- oder Gemeindediener früherer Jahrhunderte, der Vorladungen zustellte und Strafen vollzog.",
+        "fakeDefinitions": [
+          "Ein dickbauchiger Tonkrug mit schmalem Hals zum Transportieren von Essig.",
+          "Ein runder Holzbottich, in dem in herrschaftlichen Waschküchen Lauge angesetzt wurde.",
+          "Ein junger Gehilfe eines Fassbinders, der die eisernen Fassreifen erhitzte.",
+          "Ein dicker Lederbeutel für Briefe, den berittene Postboten am Sattel befestigten.",
+          "Ein breiter Holzstößel zum Feststampfen von Sauerkraut in hohen Steinguttöpfen.",
+          "Ein ausruferischer Straßenverkäufer, der auf Wochenmärkten frische Heringe anpries."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_28",
+        "word": "Schultheiß",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃʊlthaɪ̯s/",
+        "trueDefinition": "Der historische Vorsteher eines Dorfes oder einer Stadt, der zugleich richterliche und verwaltende Aufgaben hatte.",
+        "fakeDefinitions": [
+          "Ein strenger Buchprüfer, der im Auftrag eines Kaufmanns offene Schulden eintrieb.",
+          "Ein besonders starkes Festbier, das zur Einweihung eines neuen Rathauses gebraut wurde.",
+          "Ein langer eichener Prügel, mit dem früher das Getreidemaß glattgestrichen wurde.",
+          "Ein hoher Beamter im Finanzministerium, der die Staatsschulden verwaltete.",
+          "Ein alter Titel für den dienstältesten Lehrer einer städtischen Lateinschule.",
+          "Ein feierlicher Eid, mit dem Kaufleute die Echtheit ihrer Gewichte beschworen."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_29",
+        "word": "Bänkelsänger",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɛŋkl̩ˌzɛŋɐ/",
+        "trueDefinition": "Ein fahrender Sänger auf Jahrmärkten, der auf einer Holzbank stehend zu gemalten Bildtafeln schaurige Moritaten vortrug.",
+        "fakeDefinitions": [
+          "Ein wohlhabender Bankier, der in seiner Freizeit in bürgerlichen Männerchören mitsang.",
+          "Ein Kirchenchorsänger, der während der Messe auf der letzten Bank im Seitenschiff saß.",
+          "Ein Straßenmusiker, der seine Lieder ausschließlich auf schattigen Parkbänken vortrug.",
+          "Ein witziger Festredner, der bei Zunftbanketten Spottverse auf die Meister dichtete.",
+          "Ein handwerklicher Drechsler, der geschwungene Holzlehnen für Kirchenbänke fertigte.",
+          "Ein kleiner Singvogel, der früher in geschnitzten Käfigen in Wirtshäusern gehalten wurde."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_30",
+        "word": "Kolporteur",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kɔlpɔʁˈtøːɐ̯/",
+        "trueDefinition": "Ein umherziehender Händler, der Bücher, Kalender und Lieferungsromane von Haus zu Haus verkaufte.",
+        "fakeDefinitions": [
+          "Ein schwerer Eisenträger, der im Hafen große Kohlensäcke auf Dampfschiffe lud.",
+          "Ein geschwätziger Salonbesucher, der die neuesten Gerüchte in der Stadt verbreitete.",
+          "Ein handwerklicher Ausbesserer von gesprungenem Porzellan mittels feiner Metallklammern.",
+          "Ein städtischer Aufseher, der an den Zollschranken den Inhalt von Frachtwagen prüfte.",
+          "Ein Gehilfe in einer Druckerei, der die frisch bedruckten Zeitungsbögen zum Trocknen aufhängte.",
+          "Ein fahrender Künstler, der auf Märkten rasche Scherenschnitte von Vorbeigehenden anfertigte."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_31",
+        "word": "Höker",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhøːkɐ/",
+        "trueDefinition": "Ein kleiner Markt- oder Straßenhändler, der Lebensmittel und alltägliche Waren in geringen Mengen feilbot.",
+        "fakeDefinitions": [
+          "Ein niedriger dreibeiniger Schemel, auf dem Schuster bei der Arbeit saßen.",
+          "Ein buckliger Dachbalken, der die schräge Last eines hohen Giebels abfing.",
+          "Ein knurriger Wächter, der nachts vor den Lagerräumen am Hafen auf einem Fass wachte.",
+          "Ein gebogener Metallhaken zum Herausziehen heißer Kuchenbleche aus dem Backofen.",
+          "Ein veralteter Ausdruck für eine kleine Bodenwelle auf unbefestigten Landstraßen.",
+          "Ein gedrungener Zugochse, der auf steilen Weinbergen vor Karren gespannt wurde."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_32",
+        "word": "Kommis",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kɔˈmiː/",
+        "trueDefinition": "Ein kaufmännischer Angestellter oder Handlungsgehilfe in einem Kontor oder Ladengeschäft.",
+        "fakeDefinitions": [
+          "Ein kleines, amtlich beglaubigtes Begleitschreiben für wertvolle Postpakete.",
+          "Ein strenger Ausschuss von drei Kaufleuten, der Streitigkeiten auf Messen schlichtete.",
+          "Ein derbes Kommissbrot aus grobem Roggenschrot für lange Überlandreisen.",
+          "Ein leichter zweirädriger Wagen für eilige Geschäftsfahrten zwischen Fabriken.",
+          "Ein gebundenes Kassenbuch mit doppeltem Schloss für den Ladenbesitzer.",
+          "Ein feierlicher Handschlag, mit dem ein Handelsgeschäft verbindlich besiegelt wurde."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_33",
+        "word": "Kontor",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kɔnˈtoːɐ̯/",
+        "trueDefinition": "Das Geschäfts-, Schreib- und Verwaltungszimmer eines Kaufmanns oder einer Handelsgesellschaft.",
+        "fakeDefinitions": [
+          "Ein feiner umrissener Schattenriss, den Porträtmaler vor dem Ausmalen auf Papier skizzierten.",
+          "Ein langer hölzerner Ladentisch mit eingelassener Messingleiste zum Abmessen von Stoffen.",
+          "Ein eiserner Geldschrank, der fest in das Mauerwerk eines Bürgerhauses eingelassen war.",
+          "Ein gewundener Seitenkanal in einer Hafenstadt, in dem nur kleine Lastkähne anlegten.",
+          "Ein schweres Schreibpult mit schräger Platte, an dem im Stehen gearbeitet wurde.",
+          "Eine jährliche Versammlung aller Kaufleute einer Stadt zum Festlegen der Getreidepreise."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_34",
+        "word": "Depesche",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/deˈpɛʃə/",
+        "trueDefinition": "Eine eilige amtliche oder diplomatische Botschaft, später auch ein kurz gefasstes Telegramm.",
+        "fakeDefinitions": [
+          "Eine flache lederne Aktentasche mit zwei Schnallen für Kuriere zu Pferd.",
+          "Ein knapper, schnippischer Abschiedsgruß nach einem unerfreulichen Besuch.",
+          "Ein schnell zubereitetes Abendessen aus kalten Resten für spät eintreffende Reisende.",
+          "Ein schmaler Briefschlitz aus Messing an der Tür eines Postamts.",
+          "Ein kurzes Trompetensignal, das die Abfahrt der Eilpostkutsche ankündigte.",
+          "Eine dünne Schicht rotes Siegellackpapier zum raschen Verschließen von Akten."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_35",
+        "word": "Billettdoux",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/biˌjɛˈduː/",
+        "trueDefinition": "Ein kurzes, zärtliches Liebesbriefchen im galanten Stil des 18. und 19. Jahrhunderts.",
+        "fakeDefinitions": [
+          "Eine doppelt gültige Eintrittskarte für zwei aufeinanderfolgende Opernabende.",
+          "Ein besonders weiches, ungeleimtes Briefpapier aus französischer Baumwolle.",
+          "Ein kleiner Gutschein aus Pappe, mit dem Damen im Kurpark heiße Schokolade erhielten.",
+          "Ein sanfter Walzer, der traditionell als letzter Tanz eines Winterballs gespielt wurde.",
+          "Eine doppelte Visitenkarte eines Ehepaares mit gemeinsamem Familienwappen.",
+          "Ein süßes Biskuitgebäck in Form eines gefalteten Briefumschlags."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_36",
+        "word": "Galan",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡaˈlaːn/",
+        "trueDefinition": "Ein eleganter, zuvorkommender Verehrer oder Liebhaber einer Dame.",
+        "fakeDefinitions": [
+          "Ein prächtig geschmückter Festwagen bei höfischen Umzügen im 18. Jahrhundert.",
+          "Ein feiner, dunkelblauer Wollstoff für vornehme Abendanzüge.",
+          "Ein langer Seidenschal mit goldenen Fransen, der über den Schultern getragen wurde.",
+          "Ein besonders feierlicher Empfang beim Fürsten am Neujahrsabend.",
+          "Ein hohes Kristallglas mit geschliffenem Fuß für prickelnden Sekt.",
+          "Ein höfischer Tanzmeister, der jungen Adeligen Haltung und Schrittfolgen beibrachte."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_37",
+        "word": "Stutzer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃtʊt͡sɐ/",
+        "trueDefinition": "Ein übertrieben modisch gekleideter, auffällig eitler Mann, der im Salon bewundert werden möchte.",
+        "fakeDefinitions": [
+          "Ein kurzer, dicker Kerzenstummel, der in einfachen Herbergen an Gäste verteilt wurde.",
+          "Ein scharfes Gartenmesser zum geraden Zurückschneiden von Buchsbaumhecken.",
+          "Ein gedrungener, kurzläufiger Jagdstutzen für die Pirsch im dichten Wald.",
+          "Ein ungeduldiger Zuhörer, der Redner ständig mitten im Satz unterbricht.",
+          "Ein kurzer Herrenmantel, der nur knapp über die Hüften reichte.",
+          "Ein kleines Stützholz, mit dem schiefe Tischbeine in Wirtshäusern ausgeglichen wurden."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_38",
+        "word": "Blaustrumpf",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈblaʊ̯ˌʃtʁʊmpf/",
+        "trueDefinition": "Eine früher meist spöttisch gebrauchte Bezeichnung für eine gebildete, wissenschaftlich oder literarisch interessierte Frau.",
+        "fakeDefinitions": [
+          "Ein preußischer Infanterist, dessen Uniformhose bis zu den Knien blau gefärbt war.",
+          "Ein geschickter Textilfärber, der das kostbare Indigo für feine Wolle ansetzte.",
+          "Ein abergläubischer Mensch, der bei Vollmond keine neuen Kleidungsstücke anzieht.",
+          "Ein feiner gestrickter Geldbeutel aus blauem Garn, der unter dem Rock getragen wurde.",
+          "Ein wohlhabender Bürger, der seine Ersparnisse misstrauisch zu Hause hortete.",
+          "Ein seltener Singvogel mit bläulichen Beinen, der in alten Schlossparks nistete."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_39",
+        "word": "Backfisch",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbakfɪʃ/",
+        "trueDefinition": "Ein veralteter, scherzhafter Ausdruck für ein heranwachsendes junges Mädchen im Teenageralter.",
+        "fakeDefinitions": [
+          "Ein ungeübter junger Konditorlehrling, der zunächst nur Bleche einfetten durfte.",
+          "Ein schwerfälliger Tänzer, der auf dem Parkett stets aus dem Takt geriet.",
+          "Ein verspielter junger Hauskater, der sich am liebsten auf warmen Kachelöfen zusammenrollte.",
+          "Ein vornehmer Gast, der bei einem großen Festmahl vorzeitig einschlief.",
+          "Ein vergesslicher Briefträger, der Briefe regelmäßig in die falschen Häuser steckte.",
+          "Ein flaches Wärmekissen aus gebranntem Ton für kalte Winterbetten."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_40",
+        "word": "Zofe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡soːfə/",
+        "trueDefinition": "Die persönliche Kammerdienerin einer vornehmen Dame, zuständig für Garderobe, Frisur und vertraute Dienste.",
+        "fakeDefinitions": [
+          "Ein leichtes, duftendes Kräuterkissen, das zwischen feiner Bettwäsche gelagert wurde.",
+          "Eine schmale, gepolsterte Bank im Ankleidezimmer eines herrschaftlichen Hauses.",
+          "Eine kunstvoll geflochtene Haarschleife aus schwarzem Samtband.",
+          "Eine strenge Aufseherin in einem Mädchenpensionat des 19. Jahrhunderts.",
+          "Ein kleines Porzellankännchen für heiße Milch am morgendlichen Frühstückstisch.",
+          "Eine leise Klingel mit seidenem Zugband, um die Dienerschaft herbeizurufen."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_41",
+        "word": "Lakai",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/laˈkaɪ̯/",
+        "trueDefinition": "Ein in prächtige Livree gekleideter Diener an Adelshöfen oder in sehr vornehmen Haushalten.",
+        "fakeDefinitions": [
+          "Ein feiner schwarzer Glanzlack für festliche Kutschentüren und Holztruhen.",
+          "Ein langsamer Hofbeamter, der stundenlang Urkunden mit Siegellack versah.",
+          "Ein kleiner steinerner Anlegeplatz für Ruderboote in einem Schlossteich.",
+          "Ein schmaler Teppich, der bei hohem Besuch über die Eingangsstufen ausgerollt wurde.",
+          "Ein hoher, spitz zulaufender Hut mit Federbusch für städtische Festzüge.",
+          "Ein unzuverlässiger Kutscher, der seine Herrschaft vor dem Theater warten ließ."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_42",
+        "word": "Filou",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/fiˈluː/",
+        "trueDefinition": "Ein gerissener, verschmitzter und dabei oft charmant auftretender Schelm oder kleiner Gauner.",
+        "fakeDefinitions": [
+          "Ein dünner, gedrehter Goldfaden zum Besticken von Offiziersuniformen.",
+          "Ein kleiner, wendiger Schoßhund mit seidigem Fell, beliebt an Fürstenhöfen.",
+          "Ein zierliches Messer mit Perlmuttgriff zum Aufschneiden versiegelter Briefe.",
+          "Ein eleganter Hut aus weichem Kaninchenfilz mit besonders schmaler Krempe.",
+          "Ein schneller französischer Kartentrick, der auf Jahrmärkten vorgeführt wurde.",
+          "Ein leichter Seidenschleier, der bei Ausfahrten vor Staub schützte."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_43",
+        "word": "Grobian",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʁoːbi̯aːn/",
+        "trueDefinition": "Ein ungeschliffener, derber und auffallend unhöflicher Mensch ohne feine Manieren.",
+        "fakeDefinitions": [
+          "Ein besonders schwerer Wintermantel aus ungewalkter Schafwolle für Postkutscher.",
+          "Ein alter, ungeschliffener Edelstein, der in einem Siegelring gefasst wurde.",
+          "Ein großer, knorriger Spazierstock aus unbehandeltem Weißdornholz.",
+          "Ein einfacher, schwerer Bauernwagen mit beschlagenen Holzrädern.",
+          "Ein rauer Sandstein, auf dem Küchenmesser und Sensen vorgeschliffen wurden.",
+          "Ein kräftiger Kräuterschnaps aus bitteren Wurzeln, der im Winter getrunken wurde."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_44",
+        "word": "Prahlhans",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpʁaːlˌhans/",
+        "trueDefinition": "Ein Mensch, der ständig lautstark mit seinen angeblichen Taten, Fähigkeiten oder Besitztümern angibt.",
+        "fakeDefinitions": [
+          "Ein bunt bemalter Holzhahn auf dem Giebel eines historischen Marktstandes.",
+          "Ein besonders prall gefüllter Lederkoffer, der kaum noch geschlossen werden konnte.",
+          "Ein lauter Ausrufer, der auf Jahrmärkten für Schaustellerbuden warb.",
+          "Ein schwerer Messinghahn an einem großen Weinfass im Ratskeller.",
+          "Eine komische Puppenfigur im alten Wandertheater mit riesiger Feder am Hut.",
+          "Ein übermütiges Kutschpferd, das bei Paraden besonders hoch die Beine hob."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_45",
+        "word": "Gernegroß",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡɛʁnəˌɡʁoːs/",
+        "trueDefinition": "Jemand, der sich wichtig macht und unbedingt bedeutender oder erwachsener erscheinen möchte, als er tatsächlich ist.",
+        "fakeDefinitions": [
+          "Ein übermäßig hoher Zylinderhut, der kleinere Herren größer erscheinen ließ.",
+          "Ein schmaler, steiler Zierturm an einer bürgerlichen Villa des 19. Jahrhunderts.",
+          "Ein kleines Kutschpferd, das im Gespann neben deutlich größeren Tieren lief.",
+          "Ein besonders weit ausladender Lehnstuhl für das Oberhaupt der Familie.",
+          "Ein großformatiges Notizbuch, in dem Reisende nur kurze Sätze eintrugen.",
+          "Ein hoher Absatz aus korkgefüttertem Leder an barocken Herrenschuhen."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_46",
+        "word": "Griesgram",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʁiːsɡʁaːm/",
+        "trueDefinition": "Ein stets mürrischer, verdrießlicher und schwer zufriedenzustellender Mensch.",
+        "fakeDefinitions": [
+          "Ein feiner Sand aus grauem Quarz zum raschen Trocknen nasser Tinte auf Papier.",
+          "Ein schlichter Abendbrei aus grobem Weizengrieß für Kranke und Kinder.",
+          "Ein veraltetes Apothekergewicht, das genau einem Zehntel eines Lots entsprach.",
+          "Ein grauer, kratziger Filzhut, den ältere Herren im Garten trugen.",
+          "Ein leises Knirschen alter Dielenbretter bei feuchtem Herbstwetter.",
+          "Ein schmaler steinerner Kellerraum zur Aufbewahrung von Getreidesäcken."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_47",
+        "word": "Einfaltspinsel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaɪ̯nfalt͡sˌpɪnzl̩/",
+        "trueDefinition": "Ein gutmütiger, aber auffallend argloser, naiver und leicht zu täuschender Mensch.",
+        "fakeDefinitions": [
+          "Ein besonders feiner Marderhaarpinsel für die winzigen Linien der Porzellanmalerei.",
+          "Ein schmaler Faltfächer aus elfenbeinfarbenem Papier ohne jedes Ornament.",
+          "Ein einfaches Schreibgerät aus Schilfrohr für die ersten Schreibübungen von Kindern.",
+          "Ein kleiner Handfeger aus weißen Schweineborsten zum Abkehren von Billardtischen.",
+          "Ein bescheidener Wanderprediger, der auf geschmückte Rede verzichtete.",
+          "Ein kurzes Werkzeug aus Holz zum Glätten einzelner Falten in gestärkten Kragen."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_48",
+        "word": "scharwenzeln",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/ʃaʁˈvɛnt͡sl̩n/",
+        "trueDefinition": "Übertrieben eifrig, schmeichelnd oder unterwürfig um jemanden herumstreichen, um dessen Gunst zu gewinnen.",
+        "fakeDefinitions": [
+          "Sich auf einem Ball mit übertrieben weiten Schritten im Walzertakt drehen.",
+          "Einen langen schwarzen Gehrock vor dem Ausgehen sorgfältig ausbürsten.",
+          "Am Abend planlos durch verschiedene Kaffeehäuser ziehen, ohne etwas zu bestellen.",
+          "Bei einem Kartenspiel die eigenen Karten auffällig laut und langsam mischen.",
+          "Mit einem Spazierstock während des Gehens rhythmisch auf das Pflaster klopfen.",
+          "Einen schlichten Brief unnötig mit verschnörkelten Anfangsbuchstaben verzieren."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_49",
+        "word": "lustwandeln",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/ˈlʊstˌvandl̩n/",
+        "trueDefinition": "Gemächlich, ohne festes Ziel und allein zum Vergnügen in einem Park oder auf einer Promenade spazieren gehen.",
+        "fakeDefinitions": [
+          "Seine Laune während einer Abendgesellschaft ohne ersichtlichen Grund rasch ändern.",
+          "In einem Sommerpavillon bei geöffneten Fenstern leise Musik machen.",
+          "Ein Zimmer vor einem großen Fest mit frischen Blumen und Kerzen umgestalten.",
+          "Mit viel Vergnügen durch alte Reisebeschreibungen und Landkarten blättern.",
+          "Auf einem Maskenball mehrfach im Laufe des Abends die Verkleidung wechseln.",
+          "Nach einem ausgiebigen Essen gemütlich zwischen verschiedenen Getränken wechseln."
+        ],
+        "deckId": "pack_de_vintage"
+      },
+      {
+        "id": "de_vin_50",
+        "word": "hold",
+        "partOfSpeech": "Adjektiv",
+        "pronunciation": "/hɔlt/",
+        "trueDefinition": "Dichterisch und veraltet für liebreizend, anmutig, gewogen oder jemandem freundlich gesinnt.",
+        "fakeDefinitions": [
+          "Hohl klingend und leicht brüchig, wie altes, ausgetrocknetes Möbelholz.",
+          "Besonders fest und sicher verschnürt, wie ein Reisebündel vor langer Fahrt.",
+          "Schräg abfallend und gut entwässert, wie die Südseite eines Weinbergs.",
+          "Leicht golden schimmernd im Schein tiefer Nachmittagssonne.",
+          "Vornehm zurückhaltend und im Gespräch auffallend wortkarg.",
+          "Frisch gestärkt und knisternd steif, wie eine weiße Tischdecke aus Damast."
+        ],
+        "deckId": "pack_de_vintage"
+      }
+    ]
+  }
+}

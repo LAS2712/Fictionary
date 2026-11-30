@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_science",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_science",
+    "name": "Bizarre Science & Medicine",
+    "description": "Real scientific, anatomical, astronomical, and physics terms for weird sensations and quirks.",
+    "emoji": "🔬",
+    "accentColorIndex": 4,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_sci_01",
+        "word": "Borborygmus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌbɔːr.bəˈrɪɡ.məs/",
+        "trueDefinition": "The rumbling or gurgling sound made by the movement of fluid and gas through the intestines.",
+        "fakeDefinitions": [
+          "A rare deep-sea crustacean that communicates by snapping its calcified antennae.",
+          "The involuntary clicking noise heard in the jaw joint when chewing cold food.",
+          "A dense cluster of volcanic basalt pillars formed by rapid underwater cooling.",
+          "The rhythmic humming vibration produced by high-voltage transformers in humid air.",
+          "A fungal blight that causes hollow blister-like swellings on birch tree bark.",
+          "The muffled popping sensation in the inner ear during a steep atmospheric drop."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_02",
+        "word": "Obdormition",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɒb.dɔːrˈmɪʃ.ən/",
+        "trueDefinition": "The temporary numbness in a limb caused by prolonged pressure on a nerve, commonly called a limb falling asleep.",
+        "fakeDefinitions": [
+          "The brief state of total stillness amphibians enter just before shedding their skin.",
+          "A seasonal drop in heart rate observed in hibernating alpine rodents.",
+          "The gradual hardening of tooth enamel during late adolescence.",
+          "A neurological reflex that causes the eyelids to twitch after prolonged exposure to glare.",
+          "The dormancy phase of desert plant seeds waiting for an unusually heavy rainfall.",
+          "A mild loss of balance triggered by waking abruptly from deep non-REM sleep."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_03",
+        "word": "Formication",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌfɔːr.mɪˈkeɪ.ʃən/",
+        "trueDefinition": "A tactile hallucination that feels as though tiny insects are crawling on or directly beneath the skin.",
+        "fakeDefinitions": [
+          "The process by which limestone caves develop needle-like mineral curtains along their ceilings.",
+          "A chemical method for hardening anatomical specimens using weak organic acids.",
+          "The tendency of iron filings to align in branching ridges near a weak magnetic pole.",
+          "A defensive flocking behavior in which small birds swarm around a perched predator.",
+          "The microscopic pitting that develops on stainless steel exposed to warm saltwater.",
+          "An embryonic folding stage in which early neural tissue begins to form distinct segments."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_04",
+        "word": "Sternutation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌstɜːr.njʊˈteɪ.ʃən/",
+        "trueDefinition": "The physiological act of sneezing.",
+        "fakeDefinitions": [
+          "The gradual upward curvature of the breastbone seen in certain diving birds.",
+          "A rapid oscillating tremor of the eyeballs caused by spinning at high speed.",
+          "The slight flattening of a planet's poles due to its fast axial rotation.",
+          "A laboratory technique for sterilizing glassware with pressurized dry steam.",
+          "The involuntary clenching of the diaphragm when plunged into freezing water.",
+          "The rhythmic contraction of chest muscles used by reptiles to expel stale air."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_05",
+        "word": "Acnestis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ækˈnɛs.tɪs/",
+        "trueDefinition": "The part of the back between the shoulder blades that an animal or human cannot easily reach to scratch.",
+        "fakeDefinitions": [
+          "A delicate membrane lining the inner cartilage of the human nose.",
+          "A hereditary condition in which fingernails grow without visible pale half-moons.",
+          "The narrow groove running down the center of the upper lip beneath the nostrils.",
+          "A small vestigial tendon found in the wrist of roughly half the human population.",
+          "The cluster of sensitive nerve endings located directly behind the collarbone.",
+          "A rare skin reaction triggered by prolonged contact with raw pine resin."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_06",
+        "word": "Syzygy",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsɪz.ɪ.dʒi/",
+        "trueDefinition": "A nearly straight-line configuration of three or more celestial bodies in a gravitational system, such as during an eclipse.",
+        "fakeDefinitions": [
+          "The sharp electrostatic crackle discharged between dust grains in a Martian windstorm.",
+          "A symbiotic pairing of two unrelated bacteria that share a single protective outer capsule.",
+          "The sudden sideways shift in a fault line immediately preceding a minor tremor.",
+          "A rare crystal defect in which two quartz prisms grow fused at a precise sixty-degree angle.",
+          "The faint buzzing resonance produced by a tuning fork submerged in liquid nitrogen.",
+          "A mathematical knot formed when magnetic field lines twist back on themselves in a solar flare."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_07",
+        "word": "Thixotropy",
+        "partOfSpeech": "noun",
+        "pronunciation": "/θɪkˈsɒt.rə.pi/",
+        "trueDefinition": "The property of certain thick gels or fluids to become temporarily thinner and flow more easily when shaken, stirred, or stressed.",
+        "fakeDefinitions": [
+          "The biological tendency of climbing vines to coil tighter when brushed by wind.",
+          "A heat-regulating mechanism in arctic mammals that diverts blood away from the ears.",
+          "The gradual yellowing of transparent laboratory plastics after years of ultraviolet exposure.",
+          "A diagnostic method for measuring bone density using low-frequency acoustic pulses.",
+          "The reversible shifting of a compass needle near iron-rich volcanic rock formations.",
+          "The ability of certain desert beetles to condense drinking water directly on their wing cases."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_08",
+        "word": "Triboluminescence",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌtraɪ.boʊˌluː.mɪˈnɛs.əns/",
+        "trueDefinition": "The emission of visible light generated when chemical bonds in a material are broken by rubbing, crushing, or tearing.",
+        "fakeDefinitions": [
+          "The faint greenish glow emitted by three interacting layers of atmospheric ozone at dusk.",
+          "A bioluminescent signaling pattern used by colonial sea squirts to synchronize spawning.",
+          "The shimmer seen along the underside of glacial ice caves during rapid summer melting.",
+          "An optical illusion in which three identical light sources appear to merge into a white halo.",
+          "The brief flash produced when alkaline metals are dropped into heavy water.",
+          "A fluorescence technique that stains three separate protein layers inside a single living cell."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_09",
+        "word": "Dysania",
+        "partOfSpeech": "noun",
+        "pronunciation": "/dɪsˈeɪ.ni.ə/",
+        "trueDefinition": "A state of finding it intensely difficult to get out of bed in the morning, often persisting long after waking.",
+        "fakeDefinitions": [
+          "An inability to distinguish between lukewarm and mildly cool water using the fingertips.",
+          "A speech disorder characterized by reversing the vowel sounds of neighboring syllables.",
+          "A congenital narrowing of the tear ducts resulting in chronically dry corneas.",
+          "The disorienting sensation of falling backward while standing still on a docked ship.",
+          "A metabolic error in which the liver fails to break down trace dietary copper.",
+          "An involuntary grimace triggered by sudden exposure to high-pitched metallic scraping."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_10",
+        "word": "Saccade",
+        "partOfSpeech": "noun",
+        "pronunciation": "/səˈkɑːd/",
+        "trueDefinition": "A quick, simultaneous flicking movement of both eyes between two points of fixation.",
+        "fakeDefinitions": [
+          "A small fluid-filled pouch that cushions tendons where they pass over ankle bones.",
+          "The terraced cascade of mineral pools formed down the slope of a limestone hot spring.",
+          "A rhythmic series of chirps emitted by bats when narrowing in on a hovering moth.",
+          "The sudden collapse of a soap film into a ring of microscopic droplets.",
+          "A protective fibrous sheath surrounding the spinal cord in cartilaginous fishes.",
+          "The short staggered pause between heartbeats observed in trained freedivers."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_11",
+        "word": "Piloerection",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌpaɪ.loʊ.ɪˈrɛk.ʃən/",
+        "trueDefinition": "The involuntary bristling of hairs on the skin caused by tiny muscle contractions in response to cold, fear, or strong emotion.",
+        "fakeDefinitions": [
+          "The vertical alignment of microscopic calcite needles inside an eggshell during incubation.",
+          "A botanical response in which pine cones snap upright to disperse seeds into dry wind.",
+          "The swelling of tiny sensory hairs inside the inner ear after exposure to loud bass notes.",
+          "A geological formation of tall mud pillars left standing after surrounding clay erodes away.",
+          "The stiffening of a feather shaft when a bird dives steeply through dense air.",
+          "A surgical technique for elevating collapsed nasal cartilage using synthetic micro-pins."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_12",
+        "word": "Scotoma",
+        "partOfSpeech": "noun",
+        "pronunciation": "/skəˈtoʊ.mə/",
+        "trueDefinition": "A localized area of diminished or completely absent vision surrounded by an otherwise normal visual field.",
+        "fakeDefinitions": [
+          "A benign fibrous nodule that forms along the outer edge of the ear cartilage.",
+          "The dark mineral crust deposited around deep-ocean hydrothermal vents.",
+          "A faint ring of bruised tissue surrounding a healed surgical incision.",
+          "The darkened central pore of a nocturnal moth's compound eye.",
+          "A pocket of trapped methane gas frozen inside ancient permafrost layers.",
+          "An abnormal thickening of the skin over the heel caused by chronic cold exposure."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_13",
+        "word": "Crepitation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkrɛp.ɪˈteɪ.ʃən/",
+        "trueDefinition": "A crackling, grating, or popping sound or sensation produced by rubbing bone fragments, joints, or air trapped beneath tissues.",
+        "fakeDefinitions": [
+          "The fine wrinkling of cooled lava into pleated ropes along a volcanic slope.",
+          "A method of drying botanical specimens between heated sheets of ribbed blotting paper.",
+          "The rhythmic fluttering of moth wings used to warm flight muscles before takeoff.",
+          "The brittle flaking of weathered sandstone exposed to alternating frost and sunshine.",
+          "A mild tingling numbness along the upper gums after inhaling very cold air.",
+          "The rapid crystallization of salt crusts along the receding shoreline of a desert lake."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_14",
+        "word": "Parosmia",
+        "partOfSpeech": "noun",
+        "pronunciation": "/pəˈrɒz.mi.ə/",
+        "trueDefinition": "A distortion of the sense of smell in which familiar everyday odors are perceived as strange, burnt, chemical, or foul.",
+        "fakeDefinitions": [
+          "A genetic trait causing the two irises of the eyes to react at slightly different speeds to light.",
+          "The simultaneous release of water vapor through both sides of a tropical plant leaf.",
+          "A rare ear condition in which low musical notes are heard as flat by half a semitone.",
+          "The unequal distribution of atmospheric pressure across the two hemispheres of a gas giant.",
+          "A cellular disorder in which twin nuclei fail to separate cleanly during mitosis.",
+          "The temporary graying of peripheral vision experienced during high-altitude flight."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_15",
+        "word": "Myrmecology",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌmɜːr.mɪˈkɒl.ə.dʒi/",
+        "trueDefinition": "The branch of entomology devoted to the scientific study of ants.",
+        "fakeDefinitions": [
+          "The study of microscopic sand ripples formed on the floor of shallow tidal estuaries.",
+          "A branch of marine biology concerned with glowing plankton blooms along warm coastlines.",
+          "The scientific analysis of fossilized tree sap and the air bubbles trapped inside it.",
+          "The medical discipline examining chronic murmurs of the pulmonary heart valves.",
+          "The classification of ancient stone tools by the wear patterns on their cutting edges.",
+          "A subfield of acoustics dedicated to echoes inside cavernous subterranean chambers."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_16",
+        "word": "Hypnagogic",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌhɪp.nəˈɡɒdʒ.ɪk/",
+        "trueDefinition": "Relating to the transitional state of consciousness immediately before falling asleep, often accompanied by vivid imagery or sounds.",
+        "fakeDefinitions": [
+          "Characterized by an unusually slow pulse rate during vigorous aerobic exercise.",
+          "Relating to deep-ocean organisms that survive entirely without sunlight.",
+          "Describing a mild sedative extracted from wild alpine poppies.",
+          "Pertaining to the involuntary dropping of body temperature in cold-blooded lizards at dusk.",
+          "Capable of inducing temporary color blindness through rhythmic strobe lighting.",
+          "Relating to dormant fungal spores that revive only after passing through a forest fire."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_17",
+        "word": "Chyle",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kaɪl/",
+        "trueDefinition": "A milky bodily fluid consisting of lymph and emulsified fats formed in the small intestine during digestion.",
+        "fakeDefinitions": [
+          "A chalky mineral deposit left behind when hard cave water evaporates on stalactites.",
+          "The waxy protective coat secreted over the beaks of newborn seabirds.",
+          "A bitter resin collected from desert shrubs and historically used to seal microscope slides.",
+          "The fine powdery dust shed by butterfly wings when handled roughly.",
+          "A clear gelatinous cushion found inside the spinal disks of young mammals.",
+          "The sharp stinging sap produced by certain coastal seaweeds to deter grazing fish."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_18",
+        "word": "Allotrope",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈæl.ə.troʊp/",
+        "trueDefinition": "One of two or more different structural forms in which a single chemical element can exist in the same physical state, such as diamond and graphite.",
+        "fakeDefinitions": [
+          "A flowering plant whose petals always tilt away from direct midday sunlight.",
+          "An instrument used to measure tiny variations in the pitch of a ship's keel.",
+          "A migratory bird species that alternates between two different wintering continents each year.",
+          "An optical prism cut specifically to split infrared light into parallel beams.",
+          "A planetary moon that orbits in the opposite direction to its host planet's rotation.",
+          "A synthetic alloy engineered to maintain constant electrical resistance at any temperature."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_19",
+        "word": "Singultus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/sɪŋˈɡʌl.təs/",
+        "trueDefinition": "The clinical medical term for a hiccup.",
+        "fakeDefinitions": [
+          "A solitary volcanic cone rising sharply from an otherwise flat ocean floor.",
+          "The sharp ringing echo produced when a tuning fork strikes bone during a hearing test.",
+          "A single-celled freshwater alga that propels itself using a corkscrew tail.",
+          "The involuntary swallowing reflex triggered when drinking intensely sour liquid.",
+          "A rare congenital fusion of two adjacent ribs along the lower thoracic cage.",
+          "The brief dry cough produced when cold mist irritates the upper windpipe."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_20",
+        "word": "Micturition",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌmɪk.tjʊˈrɪʃ.ən/",
+        "trueDefinition": "The physiological process of expelling urine from the bladder.",
+        "fakeDefinitions": [
+          "The slow grinding of tiny swallowed pebbles inside a bird's muscular gizzard.",
+          "A laboratory method for blending two immiscible oils using ultrasonic waves.",
+          "The subtle flickering of starlight caused by turbulent layers in the upper atmosphere.",
+          "The gradual erosion of tooth enamel caused by habitual nocturnal jaw clenching.",
+          "A metabolic cycle in which bacteria convert sulfur gas into solid yellow crystals.",
+          "The shedding of microscopic scales from the skin of desert geckos during dry spells."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_21",
+        "word": "Ageusia",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˈɡjuː.zi.ə/",
+        "trueDefinition": "The complete loss of the sense of taste.",
+        "fakeDefinitions": [
+          "A rare atmospheric phenomenon in which sunset shadows appear faintly green.",
+          "The total absence of sweat glands across the palms and soles from birth.",
+          "An age-related stiffening of the tiny ossicle bones inside the middle ear.",
+          "A geological epoch marked by the sudden disappearance of reef-building corals.",
+          "The inability of certain deep-cave fish to detect shifts in water temperature.",
+          "A neurological quirk that prevents a person from judging the weight of small objects."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_22",
+        "word": "Epistaxis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɛp.ɪˈstæk.sɪs/",
+        "trueDefinition": "Bleeding from the nose, commonly known as a nosebleed.",
+        "fakeDefinitions": [
+          "The layered stacking of flattened red blood cells when viewed under a microscope.",
+          "A directional swimming response of microscopic plankton toward gentle ocean currents.",
+          "The sudden upward leaping of desert locusts triggered by ground vibrations.",
+          "An inherited thickening of the outermost layer of skin along the knuckles.",
+          "The precise alignment of mineral grains inside granite cooled under heavy pressure.",
+          "A brief lapse in short-term memory following intense physical exertion at altitude."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_23",
+        "word": "Ecchymosis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɛk.ɪˈmoʊ.sɪs/",
+        "trueDefinition": "A flat discoloration of the skin caused by bleeding beneath the surface, typically resulting from a bruise.",
+        "fakeDefinitions": [
+          "The rhythmic echoing of blood flow heard through a stethoscope over a narrowed artery.",
+          "A fungal skin infection acquired from handling damp tropical moss.",
+          "The gradual absorption of calcium salts into aging joint cartilage.",
+          "A milky cloudiness that develops inside the lens of a nocturnal mammal's eye.",
+          "The secretion of pale bitter mucus by tree frogs when startled by predators.",
+          "A laboratory staining method that turns dormant yeast cells bright violet."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_24",
+        "word": "Diaphoresis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌdaɪ.ə.fəˈriː.sɪs/",
+        "trueDefinition": "Profuse sweating, especially when triggered by illness, shock, or medication rather than ordinary heat.",
+        "fakeDefinitions": [
+          "The slow drift of dissolved salts across a porous volcanic rock barrier.",
+          "A double-layered membrane that shields the lungs of diving marine mammals.",
+          "The splitting of a single beam of polarized light inside a calcite crystal.",
+          "An emergency clinical procedure for filtering excess potassium directly from blood plasma.",
+          "The gradual clearing of haze from the cornea after waking from sleep.",
+          "A chemical reaction in which two clear vapors condense into a frosted solid."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_25",
+        "word": "Rhinorrhea",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌraɪ.nəˈriː.ə/",
+        "trueDefinition": "The persistent discharge of thin, watery mucus from the nasal passages, commonly known as a runny nose.",
+        "fakeDefinitions": [
+          "A thick keratinous ridge that develops along the snouts of certain horned beetles.",
+          "The rapid flow of molten silica glass down the inner walls of a laboratory furnace.",
+          "A hereditary curvature of the nasal bridge found in high-altitude mountain ungulates.",
+          "The roaring sound heard inside the ears when diving below thirty meters of water.",
+          "A parasitic river flatworm that anchors itself to the gills of freshwater trout.",
+          "The flaking of sunburned skin across the bridge of the nose after snow glare."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_26",
+        "word": "Tachyphylaxis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌtæk.ɪ.fɪˈlæk.sɪs/",
+        "trueDefinition": "A rapidly diminishing physiological response to successive doses of a drug, rendering it quickly less effective.",
+        "fakeDefinitions": [
+          "An unusually swift defensive curling reflex displayed by startled millipedes.",
+          "A sudden acceleration of the heartbeat triggered by swallowing ice-cold water.",
+          "The accelerated formation of protective scar tissue over a superficial corneal scratch.",
+          "A rapid-fire series of electric pulses discharged by stunned knifefish.",
+          "The swift sealing of plant stem wounds with sticky latex within seconds of a cut.",
+          "An allergic skin rash that appears and vanishes again within twenty minutes of contact."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_27",
+        "word": "Iatrogenic",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/aɪˌæt.rəˈdʒɛn.ɪk/",
+        "trueDefinition": "Inadvertently induced in a patient by a physician's treatment, medication, or diagnostic procedure.",
+        "fakeDefinitions": [
+          "Originating in deep geothermal springs heated by subterranean magma chambers.",
+          "Capable of generating weak static electricity through repetitive muscle friction.",
+          "Relating to inherited traits passed exclusively through maternal mitochondrial DNA.",
+          "Describing bone fractures that heal at a slightly angled alignment without splinting.",
+          "Caused by prolonged exposure to artificial flickering fluorescent light.",
+          "Pertaining to ancient Greek remedies compounded from crushed mineral ores."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_28",
+        "word": "Pathognomonic",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌpæθ.əɡ.nəˈmɒn.ɪk/",
+        "trueDefinition": "Specifically characteristic of a single disease to the extent that its presence establishes a definite diagnosis.",
+        "fakeDefinitions": [
+          "Relating to the migration routes followed by waterborne parasites during monsoon seasons.",
+          "Describing a mnemonic rhyme used by medical students to recall cranial nerves.",
+          "Capable of surviving inside acidic volcanic lakes hostile to ordinary microbes.",
+          "Pertaining to faint surface grooves carved into glacier beds by dragged boulders.",
+          "Expressing an extreme physiological sensitivity to subtle shifts in barometric pressure.",
+          "Denoting a silent viral carrier who shows zero outward symptoms despite high infectivity."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_29",
+        "word": "Nosocomial",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˌnɒs.əˈkoʊ.mi.əl/",
+        "trueDefinition": "Originating in or acquired inside a hospital or clinical healthcare facility.",
+        "fakeDefinitions": [
+          "Relating to the fine cartilage hairs lining the nostrils of desert camels.",
+          "Describing a faint bluish aura sometimes perceived around bright lights during migraines.",
+          "Pertaining to sleepwalking episodes that occur only during the first hour of slumber.",
+          "Characterized by a chronic loss of smell following a severe sinus infection.",
+          "Occurring exclusively in densely crowded subterranean termite colonies.",
+          "Relating to microscopic dust mites that thrive inside antique woolen upholstery."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_30",
+        "word": "Proprioception",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌproʊ.pri.əˈsɛp.ʃən/",
+        "trueDefinition": "The body's unconscious awareness of the relative position, orientation, and movement of its own limbs and muscles.",
+        "fakeDefinitions": [
+          "The selective uptake of trace iron ions by specialized root tips in bog plants.",
+          "A bird's innate ability to detect faint magnetic variations in the Earth's crust.",
+          "The optical distortion that makes submerged objects appear closer to the water surface.",
+          "An immune mechanism that distinguishes beneficial gut flora from invasive bacteria.",
+          "The exact calibration of a laboratory balance before weighing volatile powders.",
+          "A tactile reflex that causes newborns to curl their toes when the sole is stroked."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_31",
+        "word": "Entoptic",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ɛnˈtɒp.tɪk/",
+        "trueDefinition": "Originating within the eye itself, describing visual phenomena caused by internal structures or shadows inside the eyeball.",
+        "fakeDefinitions": [
+          "Relating to insects that navigate exclusively by polarized twilight skies.",
+          "Describing a surgical lens implanted directly beneath the corneal surface.",
+          "Pertaining to deep-sea fish whose eyes point permanently upward toward faint surface light.",
+          "Characterized by an overproduction of natural lubricating oils along the eyelid rim.",
+          "Visible only under ultraviolet wavelengths shorter than three hundred nanometers.",
+          "Relating to the microscopic pores through which beetles breathe along their abdomens."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_32",
+        "word": "Aphelion",
+        "partOfSpeech": "noun",
+        "pronunciation": "/æpˈhiː.li.ən/",
+        "trueDefinition": "The point in the orbit of a planet, asteroid, or comet at which it is farthest from the Sun.",
+        "fakeDefinitions": [
+          "A bright mock sun appearing as a glowing patch on either side of a winter ice halo.",
+          "A rare atmospheric layer where helium atoms escape freely into interplanetary space.",
+          "The dark central core of a sunspot where magnetic fields suppress surface convection.",
+          "A precision brass sundial calibrated specifically for use above the Arctic Circle.",
+          "The brief interval after sunset when high-altitude cirrus clouds still reflect crimson light.",
+          "A heat-loving bacterium discovered thriving inside boiling sulfur pools."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_33",
+        "word": "Libration",
+        "partOfSpeech": "noun",
+        "pronunciation": "/laɪˈbreɪ.ʃən/",
+        "trueDefinition": "A slight apparent wobbling or rocking motion of the Moon that allows observers on Earth to see slightly more than half of its surface over time.",
+        "fakeDefinitions": [
+          "The precise balancing of a centrifuge rotor using counterweighted mercury tubes.",
+          "The periodic release of trapped carbon dioxide from thawing subarctic peat bogs.",
+          "A faint ringing oscillation in the outer rings of Saturn after a small comet impact.",
+          "The delicate fluttering of tiny ear hairs in response to ultrasonic frequencies.",
+          "The chemical liberation of pure oxygen when pale green algae are exposed to bright light.",
+          "A gradual eastward drift in the geomagnetic poles measured over several decades."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_34",
+        "word": "Occultation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌɒk.ʌlˈteɪ.ʃən/",
+        "trueDefinition": "An astronomical event in which one celestial body passes directly in front of another, temporarily hiding it from an observer's view.",
+        "fakeDefinitions": [
+          "The abrupt disappearance of a deep-ocean current beneath a denser layer of cold brine.",
+          "A surgical method for sealing off a damaged blood vessel using miniature platinum coils.",
+          "The microscopic hiding of dormant viral genes inside a host cell's chromosome.",
+          "A geological fault in which older rock strata are buried upside down beneath younger layers.",
+          "The sudden silencing of cicada choruses during a rapid drop in ambient humidity.",
+          "A dark metallic patina that forms on tarnished silver telescope mirrors over time."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_35",
+        "word": "Barycenter",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbær.ɪˌsɛn.tər/",
+        "trueDefinition": "The shared center of mass around which two or more gravitationally bound celestial bodies orbit.",
+        "fakeDefinitions": [
+          "The lowest-pressure eye located at the geometric core of a high-altitude cyclone.",
+          "An anatomical chamber inside a fish's swim bladder that regulates buoyancy depth.",
+          "The exact depth in the Earth's mantle where molten basalt turns solid from pressure.",
+          "A calibration chamber used to test mercury barometers at simulated mountain altitudes.",
+          "The dense metallic hub of an industrial centrifuge built for separating heavy isotopes.",
+          "The acoustic focal point inside a curved observatory dome where whispers carry clearly."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_36",
+        "word": "Analemma",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌæn.əˈlɛm.ə/",
+        "trueDefinition": "The elongated figure-eight curve traced by the Sun's changing position in the sky when recorded at the same time of day throughout a year.",
+        "fakeDefinitions": [
+          "A protective outer husk encasing the ripening seed of wild mountain grasses.",
+          "A rare double-rimmed impact crater formed when a twin asteroid strikes a moon.",
+          "The thin translucent membrane covering the gill slits of embryonic sharks.",
+          "A geometric theorem used to calculate the curvature of a parabolic telescope lens.",
+          "The seasonal loop-shaped migration route flown by pelagic seabirds across the Pacific.",
+          "An antique glass tube filled with colored alcohol for gauging atmospheric moisture."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_37",
+        "word": "Bolide",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈboʊ.laɪd/",
+        "trueDefinition": "An exceptionally bright meteor that bursts or explodes dramatically in the atmosphere as a glowing fireball.",
+        "fakeDefinitions": [
+          "A spherical cluster of tightly packed nerve cells situated at the base of the brainstem.",
+          "A smooth oval pebble polished by centuries of churning inside a glacial pothole.",
+          "A pressurized chemical vessel designed to measure the explosive energy of rocket fuels.",
+          "A rapidly spinning vortex ring ejected from the mouth of an active volcanic vent.",
+          "A heavy lead plumb bob lowered from research ships to sample seafloor silt.",
+          "A dense spherical hailstone formed after cycling repeatedly through a thunderhead."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_38",
+        "word": "Regolith",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈrɛɡ.ə.lɪθ/",
+        "trueDefinition": "A blanket of loose, unconsolidated dust, soil, and broken rock fragments covering solid bedrock on a planet, moon, or asteroid.",
+        "fakeDefinitions": [
+          "A fossilized stomach stone swallowed by prehistoric marine reptiles to aid diving balance.",
+          "A sharply stratified shale layer used by geologists as a benchmark for dating eras.",
+          "A symmetrical quartz slab cut to regulate the timing vibration of laboratory clocks.",
+          "A giant hexagonal column of cooled lava protruding from a submerged volcanic ridge.",
+          "An ancient stone marker aligned with the winter solstice sunrise by early astronomers.",
+          "A porous volcanic pumice light enough to drift across oceans for years."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_39",
+        "word": "Breccia",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbrɛtʃ.ə/",
+        "trueDefinition": "A coarse rock composed of sharp, angular fragments of broken minerals or stone cemented together in a finer matrix.",
+        "fakeDefinitions": [
+          "A narrow fissure in glacier ice through which pressurized meltwater spurts upward.",
+          "A brittle calcified plaque that occasionally forms along the inner wall of the aorta.",
+          "A bitter alkaloid extracted from Mediterranean bark to treat intermittent fevers.",
+          "The feathery gill tuft protruding behind the head of a larval salamander.",
+          "A sudden turbulent downdraft pouring through a narrow mountain pass at sunset.",
+          "A fine reddish clay brushed onto pottery kilns to seal hairline heat cracks."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_40",
+        "word": "Magnetostriction",
+        "partOfSpeech": "noun",
+        "pronunciation": "/mæɡˌniː.toʊˈstrɪk.ʃən/",
+        "trueDefinition": "The slight change in shape or physical dimensions undergone by a ferromagnetic material when placed in a magnetic field.",
+        "fakeDefinitions": [
+          "The narrowing of tiny capillary blood vessels in response to exposure to strong MRI fields.",
+          "A geological compression zone where iron-rich tectonic plates grind beneath ocean trenches.",
+          "The sudden stalling of a compass needle when brought directly over a magnetic pole.",
+          "A laboratory method for tightening steel wire coils using pulses of alternating current.",
+          "The clustering of iron-bearing dust grains around the equator of a young neutron star.",
+          "An optical squeezing effect that narrows a laser beam passing through magnetized vapor."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_41",
+        "word": "Eutectic",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/juːˈtɛk.tɪk/",
+        "trueDefinition": "Relating to a specific mixture of substances that melts or solidifies at a single temperature lower than that of any of its individual components.",
+        "fakeDefinitions": [
+          "Describing a tectonic plate boundary that glides smoothly without generating earthquakes.",
+          "Relating to well-balanced gut microbes that assist in synthesizing essential B vitamins.",
+          "Characterized by symmetrical crystalline facets formed under uniform deep-earth pressure.",
+          "Pertaining to an acoustic chamber engineered to eliminate standing sound waves.",
+          "Capable of conducting heat equally fast along every structural axis of a ceramic block.",
+          "Describing a surgical suture designed to dissolve harmlessly within forty-eight hours."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_42",
+        "word": "Azeotrope",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˈziː.ə.troʊp/",
+        "trueDefinition": "A mixture of two or more liquids whose boiling vapor retains the exact same proportions, making separation by simple distillation impossible.",
+        "fakeDefinitions": [
+          "A deep-sea tube worm that survives entirely on nitrogen compounds without oxygen.",
+          "A desert plant whose leaves fold edge-on to avoid absorbing midday solar radiation.",
+          "An inert atmospheric gas layer situated just above the temperate stratosphere.",
+          "A rare crystalline lens defect that reverses vertical and horizontal focal planes.",
+          "A chemical dye that shifts abruptly from blue to colorless in the absence of carbon.",
+          "A miniature brass gyroscope mounted inside early nineteenth-century surveying levels."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_43",
+        "word": "Zwitterion",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtsvɪt.ərˌaɪ.ən/",
+        "trueDefinition": "An electrically neutral molecule that simultaneously carries both a positive and a negative formal charge on separate atoms.",
+        "fakeDefinitions": [
+          "A subatomic particle detected briefly when high-energy gamma rays strike pure lead.",
+          "A flickering greenish electrical discharge seen dancing along high-altitude radio masts.",
+          "An oscillating quartz sliver used to stabilize early German laboratory oscilloscopes.",
+          "A twin-tailed freshwater protozoan that reverses direction by alternating its flagella.",
+          "A doubly ionized helium atom ejected at extreme velocity from a solar prominence.",
+          "A hybrid magnetic mineral formed when lightning strikes wet iron-bearing sand."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_44",
+        "word": "Clathrate",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈklæθ.reɪt/",
+        "trueDefinition": "A chemical lattice structure in which molecules of one substance are physically trapped inside cage-like cavities formed by another.",
+        "fakeDefinitions": [
+          "A latticed skeletal frame of silica secreted by deep-water glass sponges.",
+          "A chalky white salt crust scraped from the walls of volcanic sulfur caverns.",
+          "A specialized laboratory sieve used to grade microscopic pollen grains by diameter.",
+          "A fibrous protein that cross-links healing skin tissue across minor surgical cuts.",
+          "A stratified ice core drilled from Antarctic glaciers to measure prehistoric dust levels.",
+          "An antique brass shutter mounted over telescope mirrors to regulate incoming starlight."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_45",
+        "word": "Solifluction",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsɒl.ɪˈflʌk.ʃən/",
+        "trueDefinition": "The slow, gradual downhill creep of water-saturated soil and debris flowing over permanently frozen ground in cold climates.",
+        "fakeDefinitions": [
+          "The periodic waxing and waning of solar wind intensity across an eleven-year cycle.",
+          "A chemical reaction in which a solid salt melts spontaneously by absorbing room humidity.",
+          "The gradual migration of dissolved minerals outward from a cooling volcanic magma chamber.",
+          "A clinical test measuring how rapidly blood clots dissolve after an anticoagulant dose.",
+          "The undulating drift of warm surface water beneath an unbroken sheet of arctic sea ice.",
+          "The slow sagging of thick glass telescope lenses under their own weight over centuries."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_46",
+        "word": "Rheology",
+        "partOfSpeech": "noun",
+        "pronunciation": "/riˈɒl.ə.dʒi/",
+        "trueDefinition": "The branch of physics dealing with the deformation and flow of matter, particularly soft solids and complex non-Newtonian fluids.",
+        "fakeDefinitions": [
+          "The medical study of chronic inflammatory stiffness affecting small finger joints.",
+          "The scientific investigation of ancient riverbeds preserved beneath arid desert sands.",
+          "A branch of linguistics analyzing how speech rhythms alter during mild hypothermia.",
+          "The botanical classification of medicinal roots harvested from alpine meadows.",
+          "The study of electrical resistance changes in thin copper wires cooled near absolute zero.",
+          "A specialized field of meteorology tracking erratic crosswinds over coastal cliffs."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_47",
+        "word": "Hysteresis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌhɪs.təˈriː.sɪs/",
+        "trueDefinition": "The phenomenon in which the current state of a physical system lags behind the forces changing it, depending on its prior history.",
+        "fakeDefinitions": [
+          "A temporary elevation in body temperature following intense emotional shock.",
+          "The progressive shrinking of elastic lung tissue observed at extreme barometric pressures.",
+          "A sudden erratic surge in electrical current when a vacuum tube overheats.",
+          "The delayed flowering of biennial mountain herbs after an unusually warm winter.",
+          "A faint secondary echo heard underwater several seconds after an acoustic sonar ping.",
+          "An evolutionary throwback in which an organism redevelops an ancestral skeletal spur."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_48",
+        "word": "Sonoluminescence",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsɒn.oʊˌluː.mɪˈnɛs.əns/",
+        "trueDefinition": "The emission of brief flashes of light from imploding microscopic gas bubbles in a liquid when excited by intense sound waves.",
+        "fakeDefinitions": [
+          "A diagnostic imaging method that illuminates clogged arteries using pulsing ultrasound beacons.",
+          "The faint phosphorescent wake stirred up by the clicking sonar of hunting dolphins.",
+          "An optical glow produced inside neon tubes when vibrated at their exact resonant pitch.",
+          "A bioluminescent warning flash triggered in deep-sea jellyfish by passing boat engines.",
+          "The shimmering aurora-like curtains observed above thunderclouds during loud cloudbursts.",
+          "A laboratory technique that uses humming quartz rods to photograph transparent shockwaves."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_49",
+        "word": "Spallation",
+        "partOfSpeech": "noun",
+        "pronunciation": "/spɔːˈleɪ.ʃən/",
+        "trueDefinition": "The ejection of fragments from a solid body—or subatomic particles from an atomic nucleus—caused by a high-energy impact or stress wave.",
+        "fakeDefinitions": [
+          "The gradual peeling of outer bark strips from eucalyptus trees during dry summers.",
+          "A veterinary procedure for filing down overgrown molars in grazing livestock.",
+          "The rhythmic shedding of mineral scales from the inner walls of geothermal steam pipes.",
+          "A microscopic clotting process in which red blood cells bind into branching web strands.",
+          "The fracturing of river ice into flat polygonal slabs during the first spring thaw.",
+          "A metallurgical quench in which red-hot bronze is plunged into cold saltwater."
+        ],
+        "deckId": "pack_en_science"
+      },
+      {
+        "id": "en_sci_50",
+        "word": "Tautomer",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɔː.tə.mər/",
+        "trueDefinition": "One of two structural variants of a chemical compound that readily convert into each other by the rapid shift of a proton and a double bond.",
+        "fakeDefinitions": [
+          "A high-tension steel filament stretched inside a vacuum chamber to measure vapor drag.",
+          "A marine worm whose segmented body contracts to half its length when touched.",
+          "A calibrated drum skin used in acoustic physics to map standing vibration nodes.",
+          "A symmetrical polymer chain engineered to snap back instantaneously after extreme stretching.",
+          "A twin-star system in which both stars share a tightly stretched bridge of glowing gas.",
+          "An anatomical tendon band that locks a perching bird's talons tightly around a branch."
+        ],
+        "deckId": "pack_en_science"
+      }
+    ]
+  }
+}

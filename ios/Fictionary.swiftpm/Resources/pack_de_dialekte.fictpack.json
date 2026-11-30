@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_dialekte",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_dialekte",
+    "name": "Dialekte & Mundart-Schätze",
+    "description": "Herrliche regionale Raritäten aus Bayern, Österreich, der Schweiz und dem Norden.",
+    "emoji": "🥨",
+    "accentColorIndex": 3,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_dia_01",
+        "word": "Oachkatzlschwoaf",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɔɐ̯xˌkat͡sl̩ˌʃvɔɐ̯f/",
+        "trueDefinition": "Bairisch und österreichisch für den buschigen Schwanz eines Eichhörnchens — ein berühmter Zungenbrecher.",
+        "fakeDefinitions": [
+          "Ein gebogener Wanderstock aus gekochtem Eichenholz mit Lederriemen.",
+          "Ein würziger Schinkenbraten, der über Eichenspänen geräuchert wird.",
+          "Ein langer Zopf aus Hefeteig, der zur Kirchweih gebacken wird.",
+          "Ein schmaler, gewundener Gebirgspfad durch einen alten Eichenwald.",
+          "Ein grober Handbesen aus Rosshaar zum Auskehren von Backöfen.",
+          "Ein buntes Halstuch, das zu festlichen Trachtenjankern getragen wird."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_02",
+        "word": "Chuchichäschtli",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈχʊχiˌχæʃtli/",
+        "trueDefinition": "Schweizerdeutsch für ein kleines Küchenschränkchen oder Küchenkästchen.",
+        "fakeDefinitions": [
+          "Eine würzige Käseschnitte, die im gusseisernen Pfännchen überbacken wird.",
+          "Ein hölzerner Kasten für glühende Kohlen, der früher die Füße wärmte.",
+          "Ein winziges Holzschälchen für grobes Alpensalz am Esstisch.",
+          "Ein kurzer, flinker Gebirgsbach, der im Frühling über Geröll plätschert.",
+          "Eine kleine Spieldose mit einer geschnitzten Sennhütte auf dem Deckel.",
+          "Ein fest gewebter Leinenbeutel zum Aufbewahren von getrockneten Apfelringen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_03",
+        "word": "Plörre",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈplœʁə/",
+        "trueDefinition": "Umgangssprachlich für ein dünnes, fades oder ungenießbares Getränk — meist wässrigen Kaffee.",
+        "fakeDefinitions": [
+          "Eine flache Regenpfütze auf einem unbefestigten Kopfsteinpflaster.",
+          "Ein lautes, plätscherndes Geräusch, wenn ein Ruder ins Wasser taucht.",
+          "Eine dicke, ausgeleierte Strickjacke für gemütliche Regentage.",
+          "Ein altes norddeutsches Brettspiel mit flachen Muschelschalen.",
+          "Ein schwerer Lederlappen, mit dem Schmiede heiße Zangen anfassen.",
+          "Ein plötzlicher Regenguss an der Nordsee trotz blauem Himmel."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_04",
+        "word": "Kuddelmuddel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkʊdl̩ˌmʊdl̩/",
+        "trueDefinition": "Ein heilloses Durcheinander, wirres Chaos oder buntes Mischmasch (ursprünglich aus dem Niederdeutschen).",
+        "fakeDefinitions": [
+          "Ein deftiger norddeutscher Eintopf aus Kartoffeln, Birnen und Bohnen.",
+          "Ein kuscheliger Wollschal, der extra locker aus bunten Resten gestrickt ist.",
+          "Ein verheddertes Fischernetz, das nach starkem Wellengang an Land gezogen wird.",
+          "Ein verspielter kleiner Seehund, der sich im flachen Watt wälzt.",
+          "Eine alte Seemannsmütze aus gewachstem Segeltuch mit Ohrenklappen.",
+          "Ein fröhliches Kinderlied, das beim Seilspringen gesungen wird."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_05",
+        "word": "Tüddelkram",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʏdl̩ˌkʁaːm/",
+        "trueDefinition": "Norddeutsch für unnützen Kleinkram, Krimskrams oder kleine Basteleien, die viel Zeit kosten.",
+        "fakeDefinitions": [
+          "Ein feines Garn aus gewachstem Hanf zum Flicken von Segeln.",
+          "Ein gemütlicher Plausch über den Gartenzaun am Sonntagnachmittag.",
+          "Ein kleines hölzernes Karussell auf historischen Hafenfesten.",
+          "Ein süßer Blechkuchen mit Streuseln und eingekochten Stachelbeeren.",
+          "Eine Sammlung bunter Glasperlen in einer alten Keksdose.",
+          "Ein lockerer Knoten, der sich bei leichtem Zug von selbst öffnet."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_06",
+        "word": "Gschpusi",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʃpuːzi/",
+        "trueDefinition": "Österreichisch und bairisch für eine heimliche Liebschaft, eine Romanze oder einen Flirt.",
+        "fakeDefinitions": [
+          "Ein leichtes, luftiges Schaumgebäck mit Vanillecreme vom Wiener Konditor.",
+          "Ein verspielter junger Dackel, der gern Hausschuhe versteckt.",
+          "Ein feiner Sprühregen, der im Herbstnebel über die Donau zieht.",
+          "Ein leises Tuscheln in der hinteren Reihe eines Theaters.",
+          "Ein winziges Schnapsglas aus geschliffenem böhmischem Kristall.",
+          "Ein lustiges Kartenspiel für vier Personen nach dem Abendessen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_07",
+        "word": "Knorke",
+        "partOfSpeech": "Adjektiv",
+        "pronunciation": "/ˈknɔʁkə/",
+        "trueDefinition": "Berlinerisch für großartig, fabelhaft, prima oder richtig klasse.",
+        "fakeDefinitions": [
+          "Besonders knorrig und verwachsen, wie ein uralter Apfelbaum.",
+          "Trocken und knusprig gebacken, wie die Kruste eines Roggenbrots.",
+          "Leicht mürrisch am frühen Morgen vor der ersten Tasse Kaffee.",
+          "Fest verknotet, sodass man eine Schnur kaum noch lösen kann.",
+          "Klapprig und laut rasselnd, wie ein uraltes Fahrrad ohne Öl.",
+          "Etwas zu eng geschnitten am Kragen eines Sonntagshemdes."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_08",
+        "word": "Muckefuck",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmʊkəfʊk/",
+        "trueDefinition": "Scherzhafter Ausdruck für koffeinfreien Malz- oder Getreidekaffee (Ersatzkaffee).",
+        "fakeDefinitions": [
+          "Ein kleiner, flink hüpfender Waldkäfer, der bei Berührung klickt.",
+          "Ein muffiger Geruch in einem lange verschlossenen Dachboden.",
+          "Eine winzige Portion Apfelmus, die neben Kartoffelpuffern serviert wird.",
+          "Ein mürrischer Handwerker, der während der Arbeit leise vor sich hin brummt.",
+          "Ein buntes Flickenkissen aus weichem Filz für harte Küchenbänke.",
+          "Ein schneller Handgriff, mit dem man klemmende Schubladen öffnet."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_09",
+        "word": "Muggeseggele",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmʊɡəˌzɛɡələ/",
+        "trueDefinition": "Schwäbisch für die kleinstmögliche Maßeinheit oder einen winzigen Hauch (wörtlich das Geschlechtsteil einer Stubenfliege).",
+        "fakeDefinitions": [
+          "Ein kleines, engmaschiges Fliegengitter aus dünnem Draht für Speisekammern.",
+          "Eine winzige, hölzerne Spardose, in die schwäbische Kinder Kleingeld steckten.",
+          "Ein leichtes, flaches Segelboot auf dem Bodensee mit nur einem kleinen Segel.",
+          "Ein feiner, kaum sichtbarer Sprung in der Glasur einer Kaffeetasse.",
+          "Ein besonders kleines, rundes Salzgebäck, das zu neuem Wein gereicht wird.",
+          "Ein zartes, summendes Insekt, das im Hochsommer über Streuobstwiesen schwirrt."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_10",
+        "word": "Feudel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfɔɪ̯dl̩/",
+        "trueDefinition": "Norddeutsch für einen groben Scheuerlappen oder ein dickes Bodenwischtuch.",
+        "fakeDefinitions": [
+          "Ein alter, stark abgenutzter Lederbeutel für Tabak und Pfeifenreiniger.",
+          "Ein schwerer Holzschlägel, mit dem Bauern früher Flachs weich klopften.",
+          "Ein leichter, feuchter Küstennebel, der abends über die Elbmündung zieht.",
+          "Ein kleines, flaches Ruderboot zum Auslegen von Aalkörben in Kanälen.",
+          "Eine einfache, gestrickte Pudelmütze für kühle Morgenstunden am Hafen.",
+          "Ein altertümlicher Spottname für einen übermäßig geizigen Gutsherrn."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_11",
+        "word": "Pfnüsel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpfnʏzl̩/",
+        "trueDefinition": "Schweizerdeutsch für einen lästigen Schnupfen oder eine leichte Erkältung.",
+        "fakeDefinitions": [
+          "Ein kleiner, runder Holzkreisel, der beim Drehen ein leises Summen erzeugt.",
+          "Ein würziges Kräuterbonbon aus Salbei und Fichtensprossen aus dem Emmental.",
+          "Ein kleines, fein gehacktes Stück Käserinde, das in der Suppe mitgekocht wird.",
+          "Ein winziger, zugiger Spalt unter einer alten hölzernen Almtür.",
+          "Ein kurzes, verlegenes Kichern während einer eigentlich ernsten Versammlung.",
+          "Ein weicher Wollpinsel zum Bestreichen von Zopfgebäck mit Eigelb."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_12",
+        "word": "Güsel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʏzl̩/",
+        "trueDefinition": "Schweizerdeutsch (besonders in der Ost- und Zentralschweiz) für Hausmüll, Abfall oder Kehricht.",
+        "fakeDefinitions": [
+          "Ein schwerer, gusseiserner Bräter mit fest schließendem Deckel für Rösti.",
+          "Ein frischer, sprudelnder Bergbach, der nach der Schneeschmelze über die Ufer tritt.",
+          "Eine kleine, gedrungene Gans, die auf Bauernhöfen als Wachvogel gehalten wird.",
+          "Ein dicker, grauer Wollsocken, der über normalen Strümpfen in Bergschuhen getragen wird.",
+          "Ein feiner, anhaltender Nieselregen, der den ganzen Tag über das Tal legt.",
+          "Ein süßer, dickflüssiger Birnensirup zum Bestreichen von Bauernbrot."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_13",
+        "word": "Mottek",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmɔtɛk/",
+        "trueDefinition": "Im Ruhrgebiet gebräuchliches Wort für einen schweren Vorschlaghammer (aus dem Polnischen).",
+        "fakeDefinitions": [
+          "Ein alter, öliger Arbeitskittel, der nach der Schicht im Schrank hängen bleibt.",
+          "Ein kräftiger, dunkler Kornschnaps, den Bergleute nach Feierabend in der Eckkneipe tranken.",
+          "Ein kleiner, gedrungener Taubenschlag aus Holzbrettern im Hinterhof einer Zechensiedlung.",
+          "Ein dickes, mit Schmalz bestrichenes Graubrot in der blechernen Frühstücksdose.",
+          "Ein verrostetes Förderseil, das auf dem Hof einer alten Zeche aufgerollt liegt.",
+          "Ein kauziger Nachbar, der stundenlang mit verschränkten Armen am Fenster steht."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_14",
+        "word": "Dibbelabbes",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdɪbəˌlabəs/",
+        "trueDefinition": "Ein saarländisches Traditionsgericht aus geriebenen Kartoffeln, Lauch und Speck, das im gusseisernen Topf knusprig gebraten wird.",
+        "fakeDefinitions": [
+          "Ein übermütiger, tollpatschiger Junge, der ständig über seine eigenen Schnürsenkel stolpert.",
+          "Ein langer, ausgefranster Stofflappen zum Polieren von schwerem Kupfergeschirr.",
+          "Ein alter Karnevalstanz im Saarland, bei dem sich alle Paare im Kreis verbeugen.",
+          "Ein bauchiger Steinguttopf mit zwei Henkeln zum Einlegen von grünen Bohnen.",
+          "Ein derber, gutmütiger Wortwechsel zwischen zwei Nachbarn über den Gartenzaun.",
+          "Eine schwere, runde Blechdose, in der Grubenarbeiter warmes Essen mitnahmen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_15",
+        "word": "Gfrast",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡfʁast/",
+        "trueDefinition": "Österreichisch und bairisch für ein ungezogenes, freches Kind oder einen durchtriebenen, lästigen Menschen.",
+        "fakeDefinitions": [
+          "Ein scharfer, klirrender Morgenfrost im späten April, der den Obstblüten schadet.",
+          "Ein abgenutzter, kratziger Drahtbesen zum Reinigen von gusseisernen Herdplatten.",
+          "Ein knorriger, verdrehter Ast einer alten Gebirgsfichte, der sich nicht spalten lässt.",
+          "Ein üppiges, spätabendliches Resteessen nach einer langen Kirchweihfeier.",
+          "Ein dünner, spröder Eiszapfen an der Regenrinne einer Almhütte.",
+          "Ein lautes, rasselndes Geräusch eines alten Holzkarrens auf Schotterwegen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_16",
+        "word": "Hawara",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhaːvaʁa/",
+        "trueDefinition": "Wienerisch und ostösterreichisch für einen guten Freund, Kumpel oder engen Weggefährten.",
+        "fakeDefinitions": [
+          "Ein kleiner, gepolsterter Schemel neben dem Stammtisch in alten Wiener Kaffeehäusern.",
+          "Ein alter, leicht schäbiger Filzhut, den Fiaker bei regnerischem Wetter tragen.",
+          "Ein flinker Kellnergehilfe, der leere Kaffeetassen und Zeitungen abräumt.",
+          "Ein süßer, gerollter Hefekuchen mit Mohnfüllung aus dem Burgenland.",
+          "Ein gewiefter Trödler, der auf dem Flohmarkt antike Taschenuhren verkauft.",
+          "Ein kleiner, bauchiger Weinkrug aus grünem Glas für jungen Heurigen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_17",
+        "word": "Leiwand",
+        "partOfSpeech": "Adjektiv",
+        "pronunciation": "/ˈlaɪ̯vant/",
+        "trueDefinition": "Wienerisch für hervorragend, großartig, wunderbar oder ausgezeichnet.",
+        "fakeDefinitions": [
+          "Leicht ausgebleicht und grob gewebt, wie altes, sonnengetrocknetes Bauernleinen.",
+          "Gleichgültig und träge, wie an einem schwülen Sonntagnachmittag im Sommer.",
+          "Übertrieben fein herausgeputzt, fast wie ein Gemälde in einem goldenen Rahmen.",
+          "Angenehm kühl und schattig, wie eine alte Kellergasse im Weinviertel.",
+          "Etwas windschief und wackelig, wie ein selbst gezimmerter Gartenzaun.",
+          "Schwer verdaulich und mächtig, wie ein doppelter Schweinsbraten am späten Abend."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_18",
+        "word": "Beisl",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbaɪ̯zl̩/",
+        "trueDefinition": "Österreichisch (besonders wienerisch) für ein einfaches, uriges Gasthaus oder eine gemütliche Kneipe.",
+        "fakeDefinitions": [
+          "Ein kleiner, scharfer Holzmeißel der Tischler für feine Zierkerben.",
+          "Ein winziges, rundes Gebäckstück mit Kümmel und grobem Salz bestreut.",
+          "Ein zierliches Metallkettchen, mit dem Taschenuhren an der Weste befestigt wurden.",
+          "Ein kleiner, bissiger Hofhund, der jeden Postboten lautstark anbellt.",
+          "Ein schmaler, hölzerner Keil zum Festklemmen wackelnder Wirtshaustische.",
+          "Eine würzige Marinade aus Essig, Zwiebeln und Wacholder für Rindfleisch."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_19",
+        "word": "Powidl",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpoːvɪdl̩/",
+        "trueDefinition": "Österreichisch für dick eingekochtes Pflaumenmus ohne zusätzlichen Zucker; umgangssprachlich auch Ausdruck für etwas völlig Gleichgültiges.",
+        "fakeDefinitions": [
+          "Ein altes, klebriges Schuhwachs aus Bienenwachs und Ruß für Lederstiefel.",
+          "Ein schwerer, bauchiger Holzlöffel zum stundenlangen Umrühren großer Suppenkessel.",
+          "Ein kleiner, verschlafener Vorortbahnhof mit nur einem einzigen Gleis.",
+          "Ein feines, graues Staubtuch zum Abwischen von Musikinstrumenten.",
+          "Ein langsamer, gedrehter böhmischer Volkstanz auf dörflichen Hochzeiten.",
+          "Ein kleines, weiches Sitzkissen aus besticktem Samt für Kirchenbänke."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_20",
+        "word": "Schlagobers",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃlaːkˌʔoːbɐs/",
+        "trueDefinition": "Österreichisch für steif geschlagene süße Sahne.",
+        "fakeDefinitions": [
+          "Ein erfahrener Oberkellner in Wiener Kaffeehäusern, der besonders schlagfertige Antworten gibt.",
+          "Die oberste, besonders knusprige Kruste eines frisch aus dem Ofen geholten Bauernbrots.",
+          "Ein altes Schlaginstrument aus zwei dünnen Holzbrettchen in der Volksmusik.",
+          "Der höchste Balken im Dachstuhl eines Stadels, an dem der Richtkranz befestigt wird.",
+          "Ein kräftiger, erster Schlag mit dem Holzhammer beim Anstechen eines Bierfasses.",
+          "Ein wärmender Schulterumhang aus gewalktem Loden für Kutscher im Winter."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_21",
+        "word": "Topfen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtɔpfn̩/",
+        "trueDefinition": "Österreichisch und süddeutsch für Quark.",
+        "fakeDefinitions": [
+          "Ein kleiner, irdener Henkeltopf zum langsamen Erwärmen von Kräutermilch auf dem Ofen.",
+          "Ein dicker, weicher Wolllappen zum Anfassen heißer Kochtöpfe ohne Griffe.",
+          "Ein kleines, kugelrundes Knöpfchen aus gedrechseltem Horn an Lodenmänteln.",
+          "Ein zäher, dunkler Bodensatz, der sich in alten Mostfässern absetzt.",
+          "Ein einfaches Geschicklichkeitsspiel, bei dem kleine Nüsse in einen Tontopf geworfen werden.",
+          "Ein kleiner, runder Filzdeckel, der beim Servieren auf heißen Kaffeekannen liegt."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_22",
+        "word": "Paradeiser",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/paʁaˈdaɪ̯zɐ/",
+        "trueDefinition": "Ostösterreichisch für die Tomate (ursprünglich „Paradiesapfel“).",
+        "fakeDefinitions": [
+          "Ein prunkvoll uniformierter Trommler, der früher kaiserliche Festzüge anführte.",
+          "Eine seltene, rotwangige Herbstbirne aus alten Klostergärten Niederösterreichs.",
+          "Ein kleines, bunt bemaltes Zuckergebäck, das auf Jahrmärkten an Bändern verkauft wurde.",
+          "Ein eitler Spaziergänger, der sonntags in seinem besten Anzug über die Ringstraße flaniert.",
+          "Ein strahlend blauer, wolkenloser Herbsttag mit besonders klarer Fernsicht.",
+          "Ein alter, vergoldeter Kerzenleuchter in Form eines kleinen Apfelbaums."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_23",
+        "word": "Marille",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/maˈʁɪlə/",
+        "trueDefinition": "Österreichisch und südostdeutsch für die Aprikose.",
+        "fakeDefinitions": [
+          "Eine feine, gewellte Zierkante am Rand handgeformter Tortenböden.",
+          "Ein kleines, leise klirrendes Silberglöckchen an traditionellen Prozessionsfahnen.",
+          "Eine zarte, hellgelb blühende Wiesenblume, die im Frühjahr an sonnigen Hängen wächst.",
+          "Ein kurzer, melodiöser Jodler, mit dem Sennerinnen das Vieh zusammenrufen.",
+          "Eine kleine, gedrehte Haarspange aus Schildpatt für festliche Trachtenfrisuren.",
+          "Ein leichtes, sommerliches Baumwolltuch mit aufgedrucktem Blumenmuster."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_24",
+        "word": "Palatschinken",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/palaˈt͡ʃɪŋkn̩/",
+        "trueDefinition": "Österreichisch für dünne, meist mit Marmelade oder Topfen gefüllte und eingerollte Eierpfannkuchen.",
+        "fakeDefinitions": [
+          "Ein besonders mild geräucherter, hauchdünn geschnittener Hinterschinken aus der Steiermark.",
+          "Ein schweres, flaches Holzbrett mit langem Griff zum Einschieben von Fladen in den Steinofen.",
+          "Ein deftiges, überbackenes Brot mit Schinkenwürfeln, Kümmel und Bergkäse.",
+          "Eine traditionelle, mit Messingnägeln beschlagene Kellertür in alten Gutshöfen.",
+          "Ein kleines, gedrechseltes Holzschälchen zum Servieren von geriebenem Meerrettich.",
+          "Ein altes Kartenspiel aus der Donaumonarchie mit vierundzwanzig Bildkarten."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_25",
+        "word": "Sackerl",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzakɐl/",
+        "trueDefinition": "Österreichisch für eine kleine Trage-, Papier- oder Plastiktüte.",
+        "fakeDefinitions": [
+          "Ein kurzes, eng geschnittenes Trachtenjackett ohne Kragen aus grauem Filz.",
+          "Ein kleiner, runder Steinhaufen am Wegrand, der früher als Grenzmarkierung diente.",
+          "Ein herzhafter Fluch, den man ausstößt, wenn man sich den kleinen Zeh anstößt.",
+          "Ein winziges Kissen aus Rosshaar, das Näherinnen für Stecknadeln verwenden.",
+          "Ein kleines, tiefes Tal ohne Ausgang am Ende einer steilen Bergstraße.",
+          "Ein bauchiges Ledertäschchen am Gürtel für kleine Schleifsteine bei der Heuernte."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_26",
+        "word": "Znüni",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡snyːni/",
+        "trueDefinition": "Schweizerdeutsch für die kleine Zwischenmahlzeit oder Pause am Vormittag gegen neun Uhr.",
+        "fakeDefinitions": [
+          "Ein kleines, neunsaitiges Zupfinstrument aus den Schweizer Bergtälern.",
+          "Ein scharfer, kühler Morgenwind, der pünktlich nach Sonnenaufgang aus den Bergen weht.",
+          "Eine winzige, aus neun dünnen Fäden geflochtene Zierschnur an Trachtenhüten.",
+          "Ein kurzes, fröhliches Läuten der kleinen Dorfglocke an Markttagen.",
+          "Ein kleines, rundes Käselaibchen, das genau neun Wochen im Felsenkeller gereift ist.",
+          "Ein altes Würfelspiel der Schweizer Bergbauern, bei dem neun Punkte gewinnen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_27",
+        "word": "Zvieri",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡sviːʁi/",
+        "trueDefinition": "Schweizerdeutsch für die kleine Nachmittagsmahlzeit oder Vesper gegen vier Uhr.",
+        "fakeDefinitions": [
+          "Ein altes, vierrädriges Handwägelchen zum Transport von Milchkannen über steile Wege.",
+          "Ein geselliger Jass-Abend, bei dem genau vier Nachbarn regelmäßig zusammenspielen.",
+          "Ein vierkantiger Holzpfosten an Alpenzäunen, der besonders tief im Boden verankert wird.",
+          "Ein kleiner, vierfach gefalteter Lederbeutel für Münzen und Fahrscheine.",
+          "Ein harmonischer, vierstimmiger Naturjodel aus dem Appenzellerland.",
+          "Ein kleines, viereckiges Buttergebäck mit feinem Zitronenzucker."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_28",
+        "word": "Bünzli",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbʏnt͡sli/",
+        "trueDefinition": "Schweizerdeutsch (abwertend) für einen übertrieben ordnungsliebenden, kleinbürgerlichen und engstirnigen Spießer.",
+        "fakeDefinitions": [
+          "Ein kleines, kunstvoll gebundenes Sträußchen aus getrockneten Alpenblumen.",
+          "Ein besonders rundliches, weiches Milchbrötchen mit glänzender Kruste.",
+          "Ein kleiner, runder Eisenstempel zum Einbrennen von Mustern in Holzgefäße.",
+          "Ein gemütlicher, leicht gedrungener Kachelofen mit integrierter Wärmebank.",
+          "Ein winziger, dicker Wollknäuel, der beim Stricken von Trachtensocken übrig bleibt.",
+          "Ein alter Schweizer Ausdruck für ein kleines, mit Stroh gedecktes Gartenhäuschen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_29",
+        "word": "Büsi",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbyːzi/",
+        "trueDefinition": "Schweizerdeutsch für eine Hauskatze oder ein kleines Kätzchen.",
+        "fakeDefinitions": [
+          "Ein weiches, kleines Schaumgebäck aus geschlagenem Eiweiß und Puderzucker.",
+          "Ein kurzer, liebevoller Wangenkuss zur Begrüßung unter guten Bekannten.",
+          "Ein winziges, rundes Polsterkissen, das unter schwere Messingkannen gestellt wird.",
+          "Ein kleiner, langsamer Postbus, der abgelegene Bergdörfer miteinander verbindet.",
+          "Ein zartes, wolliges Blütenkätzchen an frühen Weidensträuchern im März.",
+          "Ein kleines, fein besticktes Taschentuch für den Sonntagsspaziergang."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_30",
+        "word": "Sackmesser",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzakˌmɛsɐ/",
+        "trueDefinition": "Schweizerdeutsch und süddeutsch für ein klappbares Taschenmesser.",
+        "fakeDefinitions": [
+          "Ein breites, gebogenes Messer mit Holzgriff zum Aufschneiden schwerer Jutesäcke in Mühlen.",
+          "Ein historisches Messgerät aus Messing zum genauen Abwiegen gefüllter Getreidesäcke.",
+          "Ein kleiner, scharfer Lederschneider, mit dem Sattler Rucksackriemen zuschneiden.",
+          "Ein grober Holzkamm zum Glattstreichen gefüllter Strohsäcke in alten Schlafkammern.",
+          "Ein städtischer Aufseher, der auf dem Kornmarkt das Gewicht der Säcke prüfte.",
+          "Eine kurze, gekrümmte Sichel zum Abschneiden von Hanfschnüren bei der Ernte."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_31",
+        "word": "Röstigraben",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁøːʃtiˌɡʁaːbn̩/",
+        "trueDefinition": "Schweizerischer Ausdruck für die kulturelle, sprachliche und politische Grenze zwischen der Deutschschweiz und der französischsprachigen Romandie.",
+        "fakeDefinitions": [
+          "Ein tiefer, mit heißen Steinen ausgelegter Erdgraben, in dem früher ganze Kartoffeln gegart wurden.",
+          "Die knusprige, goldbraune Rille in der Mitte einer frisch gebratenen Kartoffelrösti.",
+          "Ein schmaler Bewässerungskanal neben sonnigen Berghängen für den Kartoffelanbau.",
+          "Eine alte, steile Schlucht im Berner Oberland, durch die früher Käsehändler zogen.",
+          "Eine flache Rinne am Rand gusseiserner Bratpfannen zum Abgießen überschüssiger Butter.",
+          "Ein volkstümlicher Wettstreit zwischen Schweizer Dörfern um die größte Pfannenrösti."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_32",
+        "word": "Läckerli",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈlɛkɐli/",
+        "trueDefinition": "Eine berühmte Basler Gebäckspezialität aus gewürztem Honigteig mit Mandeln, Orangeat, Zitronat und dünner weißer Zuckerglasur.",
+        "fakeDefinitions": [
+          "Ein kleines, salziges Holzbrettchen, das Bergbauern für Ziegen auf die Weide legen.",
+          "Eine zierliche, bunt lackierte Spanschachtel aus dem Schweizer Kunsthandwerk.",
+          "Ein feiner, klarer Birnenschnaps, der in winzigen Gläschen nach dem Käsefondue serviert wird.",
+          "Ein kleiner, verspielter Wassertropfen, der nach dem Regen von einem Dachziegel fällt.",
+          "Eine dünne, knusprige Käsekruste, die am Boden des Fonduetopfes hängen bleibt.",
+          "Ein kleines, freundliches Kompliment, das man jemandem zum Abschied mitgibt."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_33",
+        "word": "Griabig",
+        "partOfSpeech": "Adjektiv",
+        "pronunciation": "/ˈɡʁi̯aːbɪk/",
+        "trueDefinition": "Bairisch und österreichisch für behaglich, urgemütlich, heimelig und angenehm entspannt.",
+        "fakeDefinitions": [
+          "Leicht angebrannt und knusprig am Rand, wie ausgelassene Speckgrieben in der Pfanne.",
+          "Unruhig und leicht reizbar, besonders bei drückendem Föhnwetter im Voralpenland.",
+          "Grobkörnig und uneben, wie frisch geschotterte Forstwege nach einem Unwetter.",
+          "Besonders pfiffig und flink im Umgang mit schwierigen Rechenaufgaben.",
+          "Etwas verstaubt und altmodisch, wie eine lange verschlossene Dachkammer.",
+          "Angenehm kühl und schattig unter dem dichten Blätterdach einer alten Kastanie."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_34",
+        "word": "Pfundig",
+        "partOfSpeech": "Adjektiv",
+        "pronunciation": "/ˈpfʊndɪk/",
+        "trueDefinition": "Bairisch und österreichisch für prima, großartig, prächtig oder ausgesprochen tüchtig.",
+        "fakeDefinitions": [
+          "Besonders schwer und kaum tragbar, wie ein nasser Sack voll reifer Äpfel.",
+          "Exakt abgewogen und peinlich genau bis auf das letzte Gramm.",
+          "Kräftig gewürzt und sehr sättigend, wie ein winterlicher Bauerneintopf.",
+          "Etwas träge und unbeweglich nach einer allzu üppigen Sonntagsmahlzeit.",
+          "Teuer und kaum erschwinglich für einen einfachen Tagelöhner.",
+          "Stabil und standfest gezimmert aus massivem Eichenholz."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_35",
+        "word": "Grantler",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʁantlɐ/",
+        "trueDefinition": "Bairisch und österreichisch für einen mürrischen, ständig nörgelnden Menschen, oft mit einem durchaus gutmütigen Kern.",
+        "fakeDefinitions": [
+          "Ein großer, hölzerner Wassertrog am Dorfbrunnen, an dem früher Zugpferde getränkt wurden.",
+          "Ein geübter Steinmetz, der im Bayerischen Wald groben Granit zu Pflastersteinen spaltete.",
+          "Ein kleiner, herber Wildstrauch mit roten Beeren, die erst im Spätherbst geerntet werden.",
+          "Ein schwerer, knarrender Leiterwagen zum Einfahren von trockenem Bergheu.",
+          "Ein alter, erfahrener Almwirt, der die Weidegrenzen seiner Gemeinde auswendig kennt.",
+          "Ein großer, bauchiger Steinkrug mit Zinndeckel für dunkles Starkbier."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_36",
+        "word": "Spezl",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃpeːt͡sl̩/",
+        "trueDefinition": "Bairisch für einen engen Freund, Vertrauten oder guten Bekannten.",
+        "fakeDefinitions": [
+          "Ein besonders feines Gewürzsalz aus Bergkräutern für frische Radi-Scheiben.",
+          "Ein kleines, schmales Stück Speck, das beim Kochen von Knödeln mitgesotten wird.",
+          "Ein zierliches Schnapsgläschen mit Eichstrich für Enzian oder Obstler.",
+          "Ein geschickter Handwerker, der sich auf eine einzige seltene Reparatur versteht.",
+          "Ein winziger, geschnitzter Holzkeil, mit dem lockere Stuhlbeine stabilisiert werden.",
+          "Eine kleine, scharfe Spitze am Ende traditioneller bayerischer Bergstöcke."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_37",
+        "word": "Schmankerl",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃmaŋkɐl/",
+        "trueDefinition": "Bairisch und österreichisch für eine besondere kulinarische Köstlichkeit oder ein ausgesuchtes kulturelles Highlight.",
+        "fakeDefinitions": [
+          "Eine kleine, kunstvolle Verzierung aus Zinndraht an alten Bierkrugdeckeln.",
+          "Ein schmaler, gewundener Schleichweg hinter einem Wirtshaus vorbei in den Wald.",
+          "Ein kurzes, neckisches Scherzgedicht, das bei Hochzeiten am Tisch vorgetragen wird.",
+          "Ein kleines, gefettetes Kupferpfännchen zum Braten einzelner Eierkuchen.",
+          "Ein weicher Filzanhänger in Herzform, den man an der Trachtenjacke befestigt.",
+          "Ein kleines, rundes Tuch aus rotem Baumwollstoff zum Einwickeln von Brotzeit."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_38",
+        "word": "Bruddler",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbʁʊdlɐ/",
+        "trueDefinition": "Schwäbisch für jemanden, der dauernd leise vor sich hin meckert, nörgelt und murrt.",
+        "fakeDefinitions": [
+          "Ein großer, schwerer Suppentopf, in dem Knochenbrühe stundenlang leise vor sich hin köchelt.",
+          "Eine kleine, sprudelnde Mineralquelle am Rande der Schwäbischen Alb.",
+          "Ein alter, leicht undichter Wasserhahn im Waschkeller, der ständig glucksende Geräusche macht.",
+          "Ein gemütlicher, dicker Kater, der beim Streicheln besonders laut schnurrt.",
+          "Ein einfacher, handbetriebener Rührbesen aus gebogenem Draht für Spätzleteig.",
+          "Ein schmaler, schnell fließender Mühlbach mit vielen kleinen Wasserwirbeln."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_39",
+        "word": "Gschmäckle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʃmɛklə/",
+        "trueDefinition": "Schwäbisch für einen unangenehmen Beigeschmack oder den Verdacht, dass bei einer Sache etwas nicht ganz sauber zugeht.",
+        "fakeDefinitions": [
+          "Ein winziges, gläsernes Probierfläschchen für selbst angesetzten Obstbrand.",
+          "Ein kleines, würziges Kräutersträußchen, das beim Kochen in die Linsensuppe gehängt wird.",
+          "Eine kleine Kostprobe von frischem Bergkäse auf einem Holzspießchen am Marktstand.",
+          "Ein hübsches, mit Spitzen besetztes Halstüchlein für festliche Anlässe.",
+          "Ein zarter, süßer Duft nach reifen Quitten in der herbstlichen Speisekammer.",
+          "Ein winziges Stückchen Butter, das auf heiße Kartoffeln gelegt wird."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_40",
+        "word": "Grombiera",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡʁɔmˌbiːʁa/",
+        "trueDefinition": "Schwäbisch und pfälzisch für Kartoffeln (wörtlich „Grundbirnen“).",
+        "fakeDefinitions": [
+          "Besonders herbe, kleine Mostbirnen, die erst im späten Oktober gepresst werden.",
+          "Dunkelbraune, kräftig gebraute Landbiere aus kleinen dörflichen Brauereien.",
+          "Kleine, wild wachsende Brombeeren an steinigen Weinbergmauern.",
+          "Dicke, grobe Wollstrümpfe, die Winzer im Winter in ihren Gummistiefeln tragen.",
+          "Alte, krumme Rebstöcke, die besonders süße Trauben hervorbringen.",
+          "Tief in den Boden eingegrabene Tonkrüge zum Kühlhalten von Apfelmost."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_41",
+        "word": "Klüngel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈklʏŋl̩/",
+        "trueDefinition": "Rheinisch (besonders kölsch) für ein enges Geflecht aus Vetternwirtschaft, informellen Absprachen und gegenseitigen Gefälligkeiten.",
+        "fakeDefinitions": [
+          "Ein verworrenes Knäuel aus bunten Wollresten in der Nähkiste.",
+          "Ein kleines, hell tönendes Messingglöckchen an den Kostümen rheinischer Karnevalisten.",
+          "Eine lockere Runde von Stammgästen, die sich jeden Abend an der Theke zum Würfeln trifft.",
+          "Ein schweres Bund aus dünnen Reisigzweigen zum Anheizen alter Backöfen.",
+          "Ein kleines, rundes Hefegebäck mit Rosinen, das im Rheinland zum Kaffee gereicht wird.",
+          "Ein altes Kinderlied über einen wandernden Kesselflicker am Rhein."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_42",
+        "word": "Bützje",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbʏt͡sjə/",
+        "trueDefinition": "Kölsch für ein freundliches, meist karnevalistisches Wangenküsschen.",
+        "fakeDefinitions": [
+          "Ein kleines, bunt besticktes Narrenkäppchen mit einer einzelnen Schelle an der Spitze.",
+          "Ein winziges, rundes Glas für kühles Kölsch, das auf einem Kranz serviert wird.",
+          "Ein kleines, weiches Lederläppchen zum Polieren von Karnevalsorden.",
+          "Ein kurzes, lustiges Schunkellied, das zwischen zwei Büttenreden gespielt wird.",
+          "Ein kleines, goldbraun frittiertes Teigbällchen mit dickem Puderzucker.",
+          "Eine kleine, runde Putzöffnung am unteren Ende eines alten Kachelofens."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_43",
+        "word": "Krätzje",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkʁɛt͡sjə/",
+        "trueDefinition": "Kölsch für ein kurzes, pointiertes, humorvolles Liedchen oder eine witzige Anekdote mit treffender Pointe.",
+        "fakeDefinitions": [
+          "Ein kleines, eisernes Schabmesser zum Entfernen von Wachstropfen auf Wirtshaustischen.",
+          "Ein kleines, engmaschiges Metallkörbchen zum Waschen von frischem Feldsalat.",
+          "Ein leicht kratziger, sehr trockener Weißwein aus den steilen Lagen am Mittelrhein.",
+          "Ein winziger, kaum sichtbarer Riss im Rand eines traditionellen Bierglases.",
+          "Ein derber, kurzer Wollhandschuh ohne Fingerkuppen für Marktfrauen im Winter.",
+          "Ein kleiner, runder Schuhabstreifer aus geflochtenem Draht vor alten Haustüren."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_44",
+        "word": "Kamelle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kaˈmɛlə/",
+        "trueDefinition": "Rheinisch für Bonbons und kleine Süßigkeiten, die bei Karnevalsumzügen von den Wagen in die Menge geworfen werden.",
+        "fakeDefinitions": [
+          "Eine duftende, wild wachsende Kamillenart von den trockenen Rheinwiesen.",
+          "Ein altes, leicht verbeultes Messinghorn, mit dem Spielmannszüge den Takt angeben.",
+          "Eine bunte, raschelnde Papierschlange, die man über die Straßenlaternen wirft.",
+          "Ein kleiner, gepolsterter Schemel für Kinder, um bei Umzügen besser sehen zu können.",
+          "Ein schweres, zweispänniges Fuhrwerk, das früher Bierfässer durch die Altstadt transportierte.",
+          "Eine traditionelle, gezuckerte Mandelkruste auf rheinischem Apfelkuchen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_45",
+        "word": "Klönen",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/ˈkløːnən/",
+        "trueDefinition": "Norddeutsch für gemütlich, zwanglos und ausgiebig miteinander plaudern.",
+        "fakeDefinitions": [
+          "Mit schweren Holzschuhen laut klappernd über feuchtes Kopfsteinpflaster laufen.",
+          "Gekochte Kartoffeln mit einem hölzernen Stampfer grob zerdrücken.",
+          "Ein verheddertes Seil auf dem Deck eines Fischerkutters ordentlich aufrollen.",
+          "Bei starkem Seewind leise und rhythmisch an die Fensterscheiben klopfen.",
+          "Mit einem kleinen Holzhammer lose Fassreifen wieder festklopfen.",
+          "Zwei kleine Holzklötze im Takt eines Seemannsliedes aneinanderschlagen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_46",
+        "word": "Deern",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/deːɐ̯n/",
+        "trueDefinition": "Niederdeutsch für ein junges Mädchen oder eine junge Frau.",
+        "fakeDefinitions": [
+          "Eine breite, aus schweren Eichenbohlen gezimmerte Tenne in norddeutschen Hallenhäusern.",
+          "Ein langer, flacher Holzspaten zum Stechen von dunklem Torf im Moor.",
+          "Ein steifer, anhaltender Ostwind, der das Wasser weit aus den Hafenbecken drückt.",
+          "Ein einfaches, rundes Keramikgefäß zum Aufbewahren von gesalzener Butter.",
+          "Ein kleiner, grauer Strandvogel, der bei Ebbe flink über den feuchten Sand läuft.",
+          "Eine fest verankerte Eisenstange am Bootssteg zum Anbinden kleiner Ruderboote."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_47",
+        "word": "Lütt",
+        "partOfSpeech": "Adjektiv",
+        "pronunciation": "/lʏt/",
+        "trueDefinition": "Niederdeutsch für klein, winzig oder zierlich.",
+        "fakeDefinitions": [
+          "Besonders laut und schallend, wie das Horn eines Nebelwarners an der Küste.",
+          "Leicht geneigt und schief, wie ein vom Wind verbogener Baum am Deich.",
+          "Glatt und rutschig, wie nasses Seegras auf den Steinen einer Hafenmole.",
+          "Etwas verträumt und schweigsam beim Blick aufs offene Meer.",
+          "Locker und luftig geschlagen, wie frischer Teig für norddeutsche Pfannkuchen.",
+          "Kühl und zugig, wie ein ungeschützter Vorplatz am späten Herbstabend."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_48",
+        "word": "Pütt",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/pʏt/",
+        "trueDefinition": "Im Ruhrgebiet gebräuchliches Wort für ein Steinkohlebergwerk oder eine Zeche.",
+        "fakeDefinitions": [
+          "Ein tiefer, mit Regenwasser gefüllter Straßengraben am Rand alter Industriewege.",
+          "Ein großer, verbeulter Emailletopf zum Kochen von deftigem Erbseneintopf.",
+          "Ein kleines, rauchiges Hinterzimmer in einer Gaststätte für Skatrunden.",
+          "Ein schwerer, gusseiserner Brunnenständer auf dem Hof alter Arbeiterhäuser.",
+          "Ein dicker, grauer Wollpullover mit hohem Kragen für kalte Frühschichten.",
+          "Ein kleiner, wendiger Lastkahn für den Transport von Kies auf der Ruhr."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_49",
+        "word": "Molle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈmɔlə/",
+        "trueDefinition": "Berlinerisch für ein Glas helles Fassbier (ursprünglich eine ausgehöhlte hölzerne Mulde).",
+        "fakeDefinitions": [
+          "Eine kleine, pelzige Feldmaus, die sich im Winter unter Gartenlaub verkriecht.",
+          "Ein weiches, rundes Sitzkissen aus altem Plüsch für klapprige Küchenstühle.",
+          "Ein langsamer, träger Spree-Lastkahn ohne eigenen Motor.",
+          "Eine flache, abgetretene Stufe am Eingang alter Berliner Eckkneipen.",
+          "Ein lockeres, mit Mohn bestreutes Hefeteilchen aus dem Kiez.",
+          "Ein gutmütiger, etwas behäbiger Stammgast mit lautem Lachen."
+        ],
+        "deckId": "pack_de_dialekte"
+      },
+      {
+        "id": "de_dia_50",
+        "word": "Schrippe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃʁɪpə/",
+        "trueDefinition": "Berlinerisch für ein längliches Weizenbrötchen mit charakteristischem, knusprigem Längsschnitt.",
+        "fakeDefinitions": [
+          "Eine flache, leicht schrammige Stelle an der frisch gestrichenen Hauswand.",
+          "Ein schmaler, geriffelter Holzlöffel zum Abschaben von angebranntem Bratensatz.",
+          "Eine kurze, rasche Fahrt mit der Straßenbahn über nur zwei Haltestellen.",
+          "Ein schmaler Streifen knusprig gebratener Speckschwarte als Beilage zu Kohl.",
+          "Ein kleiner, schriller Pfiff zwischen zwei Fingern zum Herbeirufen eines Freundes.",
+          "Ein abgenutzter Handfeger mit kurzen Borsten für die Bäckerwerkbank."
+        ],
+        "deckId": "pack_de_dialekte"
+      }
+    ]
+  }
+}

@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_science",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_science",
+    "name": "Wissenschaft, Körper & Medizin",
+    "description": "Verblüffende Fachbegriffe aus Anatomie, Physik, Astronomie und Heilkunde.",
+    "emoji": "🔬",
+    "accentColorIndex": 4,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_sci_01",
+        "word": "Musikantenknochen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/muziˈkantn̩ˌknɔxn̩/",
+        "trueDefinition": "Umgangssprachliche Bezeichnung für die Stelle am Ellbogen, an der der Ellennerv dicht unter der Haut verläuft und bei Stößen ein starkes Kribbeln auslöst.",
+        "fakeDefinitions": [
+          "Ein kleines knöchernes Stäbchen, das historische Spielleute zum Stimmen von Darmsaiten nutzten.",
+          "Die erblich bedingte Verdickung des Daumenballens bei jahrzehntelangem Klavierspielen.",
+          "Ein hohler Schafsknochen mit Grifflöchern, aus dem im Mittelalter einfache Flöten gefertigt wurden.",
+          "Der feine Knorpelvorsprung am Kehlkopf, der bei professionellen Sängern besonders elastisch ist.",
+          "Eine schmerzhafte Verhärtung im Handgelenk durch wiederholtes Schlagen kleiner Trommeln.",
+          "Ein schmaler Resonanzsteg aus Elfenbein im Inneren barocker Streichinstrumente."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_02",
+        "word": "Steißbein",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃtaɪ̯sˌbaɪ̯n/",
+        "trueDefinition": "Kleiner, dreieckiger Knochen am unteren Ende der menschlichen Wirbelsäule, der aus mehreren zusammengewachsenen Wirbeln besteht.",
+        "fakeDefinitions": [
+          "Ein gebogener Stützknochen im Flügel großer Zugvögel zur Versteifung der Schwungfedern.",
+          "Die historische Bezeichnung für eine hölzerne Beinschiene bei Knochenbrüchen im Feldlazarett.",
+          "Ein besonders harter Teil des Oberschenkelknochens, der früher zu Kämmen verarbeitet wurde.",
+          "Eine angeborene knöcherne Brücke zwischen zwei benachbarten Rippen im Brustkorb.",
+          "Der untere Rand des Brustbeins, an dem das Zwerchfell bei tiefer Einatmung anliegt.",
+          "Ein schmaler Knochenvorsprung an der Ferse, der das Abrollen beim Gehen abfedert."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_03",
+        "word": "Wurmfortsatz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvʊʁmfɔʁtˌzat͡s/",
+        "trueDefinition": "Kleines, schmales Anhängsel am Blinddarm, das lymphatisches Gewebe enthält und bei einer Entzündung operativ entfernt werden kann.",
+        "fakeDefinitions": [
+          "Ein fadenförmiger Ausläufer von Nervenzellen im Rückenmark, der Reflexe an die Beine weiterleitet.",
+          "Die mikroskopische Geißel bestimmter Darmbakterien, mit der sie sich in Flüssigkeiten fortbewegen.",
+          "Ein gewundener Knochenkanal im Schläfenbein, durch den feine Blutgefäße ins Innenohr ziehen.",
+          "Eine seltene Hautwucherung an den Fingerkuppen nach langjähriger Arbeit mit feuchtem Kalk.",
+          "Der spiralförmige Endabschnitt einer Schneckenschale, in dem die Verdauungsdrüse liegt.",
+          "Ein elastisches Band im Kniegelenk, das Drehbewegungen des Unterschenkels begrenzt."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_04",
+        "word": "Zirbeldrüse",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡sɪʁbl̩ˌdʁyːzə/",
+        "trueDefinition": "Winzige, kiefernzapfenförmige Drüse im Zwischenhirn, die das Hormon Melatonin bildet und den Schlaf-Wach-Rhythmus steuert.",
+        "fakeDefinitions": [
+          "Eine harzabsondernde Zelle unter der Rinde von Gebirgskiefern, die Frostschäden versiegelt.",
+          "Eine kleine Speicheldrüse unter der Zungenspitze, die beim Kauen bitterer Stoffe aktiv wird.",
+          "Ein winziges Duftorgan bei Alpenmurmeltieren zur Markierung unterirdischer Winterbaue.",
+          "Eine schweißbildende Drüse in den Fußsohlen, die auf plötzliche Temperaturschwankungen reagiert.",
+          "Ein rundlicher Lymphknoten hinter dem Ohr, der bei leichten Erkältungen rasch anschwillt.",
+          "Eine fettproduzierende Drüse am Nasenrücken, die die Haut vor starker Höhensonne schützt."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_05",
+        "word": "Hypophyse",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/hypoˈfyːzə/",
+        "trueDefinition": "Kirschgroße Hirnanhangsdrüse an der Schädelbasis, die als zentrale Steuerinstanz zahlreiche Hormondrüsen des Körpers reguliert.",
+        "fakeDefinitions": [
+          "Die messbare Absenkung des Luftdrucks in geschlossenen Glasröhren bei starker Abkühlung.",
+          "Eine dünne Zellschicht in Pflanzenwurzeln, die Mineralstoffe aus dem Boden filtert.",
+          "Ein vorübergehender Abfall der Körpertemperatur nach stundenlangem Schlaf in kalter Luft.",
+          "Die feine Knorpelfuge zwischen zwei Schädelknochen, die sich erst im Erwachsenenalter schließt.",
+          "Ein optisches Messverfahren zur Bestimmung der Brechkraft sehr flacher Glaslinsen.",
+          "Eine angeborene Unterentwicklung der kleinen Zehenknochen ohne Einschränkung beim Gehen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_06",
+        "word": "Kehldeckel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkeːlˌdɛkl̩/",
+        "trueDefinition": "Blattförmiger, elastischer Knorpel im Rachen, der beim Schlucken die Luftröhre verschließt, damit keine Speisen oder Flüssigkeiten hineingelangen.",
+        "fakeDefinitions": [
+          "Ein gewölbter Metallverschluss an historischen Destillierkolben zum Regulieren des Dampfdrucks.",
+          "Die obere knöcherne Wölbung der Mundhöhle unmittelbar hinter den Schneidezähnen.",
+          "Ein kleines medizinisches Instrument aus Silber, mit dem früher der Zungengrund heruntergedrückt wurde.",
+          "Eine ringförmige Muskelfalte am Übergang zwischen Speiseröhre und Mageneingang.",
+          "Der äußere Schutzschild aus Bindegewebe, der die Schilddrüse an der Halsvorderseite umgibt.",
+          "Eine kleine Luftkammer über den Stimmbändern, die bei tiefen Tönen als Resonanzraum dient."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_07",
+        "word": "Gaumenzäpfchen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡaʊ̯mənˌt͡sɛpfçən/",
+        "trueDefinition": "Kleiner, frei herabhängender Muskel- und Schleimhautfortsatz am hinteren Rand des weichen Gaumens im Rachenraum.",
+        "fakeDefinitions": [
+          "Ein winziges Geschmacksbläschen an der Zungenwurzel, das ausschließlich salzige Reize erfasst.",
+          "Ein kegelförmiger Milchzahn, der selten zwischen den beiden oberen Eckzähnen durchbricht.",
+          "Eine kleine Drüse neben dem Ohrläppchen, die beim Gähnen dünnflüssigen Speichel abgibt.",
+          "Ein zylindrisches Gewürzstück aus getrockneten Nelken, das früher gegen Zahnschmerzen gekaut wurde.",
+          "Eine winzige knöcherne Verdickung am hinteren Oberkiefer bei manchen Säugetieren.",
+          "Ein schmaler Bindegewebsstrang, der die Unterlippe mit dem Zahnfleisch verbindet."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_08",
+        "word": "Steigbügel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃtaɪ̯kˌbyːɡl̩/",
+        "trueDefinition": "Der kleinste Knochen des menschlichen Körpers im Mittelohr, der Schallschwingungen über das ovale Fenster an das Innenohr weiterleitet.",
+        "fakeDefinitions": [
+          "Ein gebogener Haltebügel aus Messing an alten Mikroskopen zum Festklemmen der Glasobjektträger.",
+          "Ein bogenförmiges Muskelband im Fußgewölbe, das beim Springen die Aufprallkraft dämpft.",
+          "Eine kleine knorpelige Spange in der Nasenscheidewand, die den Luftstrom beim Einatmen lenkt.",
+          "Ein U-förmiges Glasröhrchen zur Messung geringer Druckunterschiede in chemischen Apparaturen.",
+          "Die bogenförmige Verbindung zwischen zwei benachbarten Wirbelbögen in der Brustwirbelsäule.",
+          "Ein medizinisches Hilfsmittel aus Stahl, das gebrochene Kieferknochen ruhigstellt."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_09",
+        "word": "Bogengänge",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈboːɡn̩ˌɡɛŋə/",
+        "trueDefinition": "Drei nahezu senkrecht zueinander stehende, flüssigkeitsgefüllte Kanäle im Innenohr, die Drehbewegungen des Kopfes für den Gleichgewichtssinn erfassen.",
+        "fakeDefinitions": [
+          "Geschwungene Blutgefäßschlingen an der Schädeldecke, die das Gehirn vor Überhitzung bewahren.",
+          "Die halbkreisförmigen Umlaufbahnen kurzperiodischer Kometen im äußeren Sonnensystem.",
+          "Feine, gebogene Kanäle in der Zahnsubstanz, die den Nerv mit Nährstoffen versorgen.",
+          "Gewölbte Luftkanäle in den Röhrenknochen großer Vögel zur Verringerung des Körpergewichts.",
+          "Die gebogenen Lichtbahnen von Sternenlicht in der Nähe extrem massereicher Galaxien.",
+          "Schmale Nervenbahnen zwischen linker und rechter Großhirnhälfte zur Koordination der Hände."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_10",
+        "word": "Tränensack",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʁɛːnənˌzak/",
+        "trueDefinition": "Kleines häutiges Reservoir im inneren Augenwinkel, das die über das Auge geflossene Tränenflüssigkeit sammelt und in Richtung Nase ableitet.",
+        "fakeDefinitions": [
+          "Die lockere Fettschicht unmittelbar unter dem unteren Augenlid, die bei Schlafmangel anschwillt.",
+          "Ein tropfenförmiger Glaskolben in der Chemie zum Auffangen zähflüssiger Destillate.",
+          "Eine winzige Blase in der Bindehaut, die bei starker Zugluft vorübergehend hervortritt.",
+          "Der oberhalb des Augapfels gelegene Drüsenkörper, in dem frische Tränenflüssigkeit gebildet wird.",
+          "Ein kleiner Beutel aus dünner Tierhaut, in dem antike Ärzte kühlende Augensalben aufbewahrten.",
+          "Eine schmale Ausbuchtung in der Kieferhöhle, die bei Erkältungen Druck auf die Augen ausübt."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_11",
+        "word": "Regenbogenhaut",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁeːɡn̩boːɡn̩ˌhaʊ̯t/",
+        "trueDefinition": "Pigmentierte, ringförmige Muskelschicht im Auge, die die Pupille umgibt, die Augenfarbe bestimmt und wie eine Blende den Lichteinfall steuert.",
+        "fakeDefinitions": [
+          "Eine dünne, schillernde Ölschicht auf stehendem Wasser, die durch Lichtinterferenz bunt leuchtet.",
+          "Die äußerste, lichtbrechende Zellschicht auf den Facettenaugen von Libellen und Käfern.",
+          "Eine seltene, streifenförmige Hautverfärbung nach dem Kontakt mit bestimmten Wiesenpflanzen.",
+          "Die zarte Membran hinter der Augenlinse, auf der das farbige Bild erstmals gebündelt wird.",
+          "Eine hauchdünne Kristallschicht, die sich beim Abkühlen bestimmter Metalllegierungen bildet.",
+          "Die lichtdurchlässige Schutzhaut, mit der Reptilien ihre Augen unter Wasser verschließen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_12",
+        "word": "Rachenmandel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁaxn̩ˌmandl̩/",
+        "trueDefinition": "Unpaariges Polster aus lymphatischem Gewebe am Dach des Nasenrachenraums, das besonders im Kindesalter eine wichtige Rolle bei der Immunabwehr spielt.",
+        "fakeDefinitions": [
+          "Ein mandelförmiger Knorpel am unteren Ende der Luftröhre unmittelbar vor der Verzweigung.",
+          "Eine historische Lutschpastille aus gemahlenen Bittermandeln und Süßholz gegen Heiserkeit.",
+          "Ein kleiner Muskelknoten im oberen Teil der Speiseröhre, der den Schluckreflex auslöst.",
+          "Eine gutartige, harte Verkalkung in den Speichelgängen des Unterkiefers.",
+          "Der hinterste Abschnitt der Zunge, auf dem die größten Geschmacksknospen sitzen.",
+          "Ein paariger Drüsenkörper hinter dem Gaumenbogen, der Schleim zur Befeuchtung der Atemluft bildet."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_13",
+        "word": "Fresszelle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfʁɛsˌt͡sɛlə/",
+        "trueDefinition": "Spezialisierte Zelle des Immunsystems, die Krankheitserreger, Zelltrümmer und Fremdkörper umschließt, aufnimmt und enzymatisch abbaut.",
+        "fakeDefinitions": [
+          "Eine vergrößerte Drüsenzelle in der Magenschleimhaut, die beim Anblick von Nahrung Säure ausschüttet.",
+          "Ein einzelliger Süßwasserorganismus, der sich ausschließlich von mikroskopischen Algen ernährt.",
+          "Eine krankhaft wuchernde Knochenzelle, die bei Vitaminmangel gesundes Zahnbein auflöst.",
+          "Ein winziger Hohlraum in fleischfressenden Pflanzen, in dem gefangene Insekten zersetzt werden.",
+          "Eine besonders große Fettzelle im Unterhautgewebe, die Reserven für längere Hungerphasen speichert.",
+          "Ein Fachbegriff aus der Metallkunde für mikroskopische Korrosionsstellen in feuchtem Eisen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_14",
+        "word": "Schorf",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʃɔʁf/",
+        "trueDefinition": "Feste, trockene Schutzkruste aus geronnenem Blut, Lymphe und abgestorbenen Zellen, die sich während der Heilung über einer Hautwunde bildet.",
+        "fakeDefinitions": [
+          "Eine feine Ablagerung aus Kalk und Mineralien an den Innenwänden älterer Dampfkessel.",
+          "Ein rauer, schuppiger Belag, der sich im Winter an der Rinde junger Obstbäume absetzt.",
+          "Die verhornte Schutzschicht auf dem Schnabel frisch geschlüpfter Singvögel.",
+          "Ein historisches Pulver aus gebranntem Alaun, das Apotheker zum Stillen von Nasenbluten verkauften.",
+          "Eine trockene, rissige Kruste aus Vulkanglas auf rasch erkalteten Lavaströmen.",
+          "Der oberste, abgestorbene Zellsaum am Rand von Fingernägeln bei trockener Luft."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_15",
+        "word": "Schwiele",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃviːlə/",
+        "trueDefinition": "Durch anhaltenden mechanischen Druck oder wiederholte Reibung entstandene, flächig verdickte und verhornte Stelle der Oberhaut.",
+        "fakeDefinitions": [
+          "Eine schmale, längliche Narbe im Muskelgewebe nach einem tiefen Faserriss.",
+          "Eine vorübergehende, juckende Quaddel auf der Haut nach dem Kontakt mit Brennnesseln.",
+          "Ein feiner, blasser Dehnungsstreifen im Bindegewebe bei raschem Körperwachstum.",
+          "Eine schmerzhafte Verhärtung eines Sehnenansatzes durch einseitige Überlastung.",
+          "Die wulstige Verdickung an Baumstämmen rund um alte, überwachsene Astwunden.",
+          "Ein kleiner, harter Bluterguss unter dem Fingernagel nach einer Quetschung."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_16",
+        "word": "Hühnerauge",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhyːnɐˌʔaʊ̯ɡə/",
+        "trueDefinition": "Schmerzhafte, meist kreisrunde Hornhautverdickung am Fuß, deren spitzer, harter Kern kegelförmig in tiefere Hautschichten drückt.",
+        "fakeDefinitions": [
+          "Eine kleine, harmlose gelbliche Fetteinlagerung am inneren Rand des oberen Augenlids.",
+          "Ein kreisrunder Pigmentfleck auf der Regenbogenhaut ohne Einfluss auf die Sehkraft.",
+          "Eine schmerzhafte Entzündung des Nagelbetts am großen Zeh durch eingewachsene Nagelränder.",
+          "Ein historisches Vergrößerungsglas aus Bergkristall für Uhrmacher und Botaniker.",
+          "Eine seltene Fehlsichtigkeit, bei der kleine Gegenstände im Dämmerlicht doppelt erscheinen.",
+          "Ein kleines, kugelrundes Überbein auf dem Handrücken neben den Strecksehnen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_17",
+        "word": "Frostbeule",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfʁɔstˌbɔɪ̯lə/",
+        "trueDefinition": "Schmerzhafte, bläulich-rote und beim Aufwärmen stark juckende Hautschwellung an Fingern, Zehen oder Ohren infolge feuchter Kälte.",
+        "fakeDefinitions": [
+          "Eine kuppelförmige Aufwölbung von gefrorenem Ackerboden durch unterirdische Eislinsen.",
+          "Eine harte, schmerzlose Knorpelverdickung an der Ohrmuschel bei Menschen in arktischen Regionen.",
+          "Ein plötzlicher, krampfartiger Schüttelanfall beim Eintauchen in sehr kaltes Wasser.",
+          "Eine weißliche Blase auf Glasgefäßen, die beim raschen Abkühlen in Eiswasser entsteht.",
+          "Eine vorübergehende Schwellung der Nasenschleimhaut beim Wechsel aus eisiger Luft in warme Räume.",
+          "Ein kleiner, fester Knoten im Unterhautfettgewebe nach wiederholten Kältekompressen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_18",
+        "word": "Gerstenkorn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡɛʁstn̩ˌkɔʁn/",
+        "trueDefinition": "Akute, schmerzhafte und meist eitrige Entzündung einer Talg- oder Schweißdrüse am Rand des Augenlids.",
+        "fakeDefinitions": [
+          "Ein winziges, hartes Kalkkörnchen, das sich manchmal in den Speicheldrüsen unter der Zunge bildet.",
+          "Ein historisches Apothekergewicht von etwa fünfzig Milligramm zum Abwiegen von Pflanzenextrakten.",
+          "Eine kleine, juckende Hauterhebung am Unterarm nach dem Umgang mit trockenem Getreidestaub.",
+          "Ein feiner Kristall im Innenohr, der bei Schwindelanfällen aus seiner normalen Lage verrutscht.",
+          "Eine gelbliche Verhärtung am Rand der Hornhaut, die bei starker Sonneneinstrahlung entsteht.",
+          "Ein kleiner, harmloser Knoten im Ohrläppchen durch eine verstopfte Talgdrüse."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_19",
+        "word": "Hagelkorn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhaːɡl̩ˌkɔʁn/",
+        "trueDefinition": "Meist schmerzlose, derbe und langsam wachsende knotige Schwellung am Augenlid infolge einer verstopften und chronisch entzündeten Lidranddrüse.",
+        "fakeDefinitions": [
+          "Ein winziger, weißlicher Nierenstein aus Kalziumoxalat mit auffällig geschichteter Oberfläche.",
+          "Eine kleine, runde Verkalkung in den Gelenkkapseln der Finger nach jahrzehntelanger Kältearbeit.",
+          "Ein winziges Bläschen an der Lippeninnenseite nach dem Verzehr sehr kalter Speisen.",
+          "Eine schmerzlose, erbsengroße Zyste unter der Kopfhaut aus angesammeltem Hauttalg.",
+          "Ein kugelförmiger Einschluss von gefrorenem Gas in den Kernen bestimmter Kometen.",
+          "Ein kleiner, harter Lymphknoten im Nacken, der nach leichten Infekten tastbar bleibt."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_20",
+        "word": "Hexenschuss",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhɛksn̩ˌʃʊs/",
+        "trueDefinition": "Plötzlich einschießender, heftiger Schmerz im unteren Rücken mit starker Bewegungseinschränkung, meist durch Muskelverspannungen oder gereizte Nerven.",
+        "fakeDefinitions": [
+          "Ein krampfartiger Schmerz in der Wade, der bevorzugt nachts im Schlaf ohne Vorwarnung auftritt.",
+          "Eine plötzliche, kurzzeitige Gesichtslähmung einer Wange nach starker Zugluft.",
+          "Ein blitzartiger, stechender Kopfschmerz an der Schläfe nach dem schnellen Trinken eiskalter Getränke.",
+          "Eine schmerzhafte Blockade des Kiefergelenks, bei der sich der Mund kurzzeitig kaum öffnen lässt.",
+          "Ein scharfer Schmerz zwischen den Rippen beim tiefen Einatmen infolge einer gereizten Muskulatur.",
+          "Ein plötzliches, unwillkürliches Zucken des Augenlids bei Erschöpfung oder Magnesiummangel."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_21",
+        "word": "Sehnenscheide",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzeːnənˌʃaɪ̯də/",
+        "trueDefinition": "Mit Gleitflüssigkeit gefüllte Röhre aus Bindegewebe, die stark beanspruchte Sehnen umhüllt und ihre Reibung am Knochen verringert.",
+        "fakeDefinitions": [
+          "Die scharfe anatomische Grenzlinie zwischen rotem Muskelfleisch und weißem Sehnengewebe.",
+          "Ein spezielles chirurgisches Skalpell mit schmaler Klinge zum Durchtrennen verkürzter Bänder.",
+          "Eine flache, bindegewebige Platte unter der Fußsohle, die das Längsgewölbe verspannt.",
+          "Ein elastischer Verband aus gewebtem Leinen zur Ruhigstellung verstauchter Handgelenke.",
+          "Die knöcherne Rinne am Schienbein, in der die lange Fußstrecksehne nach unten verläuft.",
+          "Eine faserige Trennwand zwischen zwei benachbarten Muskelgruppen im Oberschenkel."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_22",
+        "word": "Schleimbeutel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃlaɪ̯mˌbɔɪ̯tl̩/",
+        "trueDefinition": "Kleines, flüssigkeitsgefülltes Gewebekissen an stark belasteten Körperstellen wie Gelenken, das Knochen, Sehnen und Muskeln vor Druck und Reibung schützt.",
+        "fakeDefinitions": [
+          "Ein kleines Säckchen im Rachen mancher Frösche, das beim Quaken als zusätzlicher Luftspeicher dient.",
+          "Eine vorübergehende, flüssigkeitsgefüllte Blase in den Nasennebenhöhlen bei langwierigem Schnupfen.",
+          "Ein winziges Speicherorgan in der Gallenwand, das überschüssige Verdauungssekrete eindickt.",
+          "Ein historisches Leinenkissen mit warmem Leinsamenbrei zur Linderung von Brustschmerzen.",
+          "Eine schützende Drüsenkapsel am Mageneingang, die die Speiseröhre vor Magensäure bewahrt.",
+          "Ein kleines Depot aus gallertartigem Gewebe unter den Fingerbeeren zur Druckdämpfung."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_23",
+        "word": "Meniskus",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/meˈnɪskʊs/",
+        "trueDefinition": "Halbmondförmige Scheibe aus Faserknorpel im Kniegelenk, die Stöße abfedert, Druck verteilt und die Gelenkflächen aneinander anpasst.",
+        "fakeDefinitions": [
+          "Ein sichelförmiger Knochenfortsatz am Schulterblatt, der das Auskugeln des Oberarms verhindert.",
+          "Die gebogene Schnittlinie am Rand eines Teleskopspiegels zur Korrektur von Randunschärfen.",
+          "Ein kleines, halbmondförmiges Muskelbündel unter dem Zwerchfell zur Steuerung der Bauchatmung.",
+          "Eine gekrümmte Kalkablagerung im Innenohr, die bei plötzlichen Drehbewegungen Schwindel erzeugt.",
+          "Die weiße, halbmondförmige Zone an der Basis jedes menschlichen Finger- und Fußnagels.",
+          "Ein sichelförmiger Lichtreflex auf der Netzhaut bei der Untersuchung mit dem Augenspiegel."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_24",
+        "word": "Gelenkschmiere",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡəˈlɛŋkˌʃmiːʁə/",
+        "trueDefinition": "Zähflüssige, klare Flüssigkeit im Inneren einer Gelenkhöhle, die Reibung vermindert, Stöße dämpft und den Gelenkknorpel mit Nährstoffen versorgt.",
+        "fakeDefinitions": [
+          "Eine dickflüssige, nach Kampfer riechende Salbe aus früheren Apotheken gegen steife Finger.",
+          "Ein zäher Fettbelag, der sich bei älteren Menschen manchmal an den Sehnenscheiden ablagert.",
+          "Eine eiweißreiche Flüssigkeit, die sich bei Verstauchungen im umliegenden Unterhautgewebe sammelt.",
+          "Das historische Schmiermittel aus Knochenöl für feinmechanische Gelenke an Messinstrumenten.",
+          "Eine weißliche, talgartige Schicht, die neugeborene Säuglinge in den Hautfalten schützt.",
+          "Ein zähflüssiger Schleim, der bei Entzündungen der Wirbelkörper in den Bandscheiben entsteht."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_25",
+        "word": "Aderlass",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaːdɐˌlas/",
+        "trueDefinition": "Historisches medizinisches Behandlungsverfahren, bei dem eine Vene gezielt geöffnet und eine bestimmte Menge Blut abgelassen wurde.",
+        "fakeDefinitions": [
+          "Die krankhafte Erweiterung oberflächlicher Hautvenen nach jahrzehntelangem Stehen.",
+          "Ein chirurgisches Verfahren zum vorübergehenden Abklemmen einer Schlagader während einer Operation.",
+          "Der natürliche Rückgang des Blutdrucks in den Beinen nach längerem Liegen.",
+          "Eine feine, rote Hautzeichnung im Gesicht durch geplatzte Äderchen infolge starker Kälte.",
+          "Das kunstvolle Aufspüren unterirdischer Wasseradern mit einer gegabelten Haselrute.",
+          "Ein altes Kräuterbad, das in mittelalterlichen Badestuben zur Erweiterung der Blutgefäße diente."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_26",
+        "word": "Schröpfen",
+        "partOfSpeech": "Verb",
+        "pronunciation": "/ˈʃʁœpfn̩/",
+        "trueDefinition": "Durch das Aufsetzen erwärmter Gläser oder Saugglocken auf der Haut einen örtlichen Unterdruck erzeugen, um die Durchblutung zu fördern und Beschwerden zu lindern.",
+        "fakeDefinitions": [
+          "Mit einem kleinen löffelartigen Instrument verkrustete Beläge vorsichtig von einer Wunde abtragen.",
+          "Frische Heilkräuter in einem Mörser mit kaltem Quellwasser zerquetschen, bis der Saft austritt.",
+          "Die Oberfläche eines Knochens während einer Operation leicht anrauen, damit Implantate besser anwachsen.",
+          "Durch kurzes, rasches Beklopfen des Brustkorbs fest sitzenden Schleim in den Bronchien lockern.",
+          "Eine trübe Arzneilösung durch feinporiges Filterpapier gießen, um Schwebstoffe abzutrennen.",
+          "Ein verstauchtes Gelenk abwechselnd mit sehr warmen und kalten Leinentüchern umwickeln."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_27",
+        "word": "Latwerge",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/latˈvɛʁɡə/",
+        "trueDefinition": "Historische, dickflüssige bis musartige Arzneizubereitung aus fein zerriebenen Heilpflanzen, Fruchtmark und Honig oder Zuckersirup.",
+        "fakeDefinitions": [
+          "Ein schweres hölzernes Gestell in alten Apotheken zum Auspressen von Heilölen aus Samen.",
+          "Eine entzündliche Schwellung der Gelenke, die früher besonders bei Seeleuten nach langen Fahrten auftrat.",
+          "Ein bleihaltiges Gefäß mit engem Hals zur lichtgeschützten Lagerung flüchtiger Säuren.",
+          "Eine dicke, wärmende Wollbinde, die im Mittelalter bei Brustfellentzündungen angelegt wurde.",
+          "Ein getrockneter Pilz, dessen feines Sporenpulver früher zur Wundtrocknung eingesetzt wurde.",
+          "Die zähe Rückstandsmasse am Boden eines Destillierkolbens nach dem Abkochen von Baumharzen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_28",
+        "word": "Zwölffingerdarm",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/t͡svœlfˈfɪŋɐˌdaʁm/",
+        "trueDefinition": "Der erste, hufeisenförmige Abschnitt des Dünndarms direkt hinter dem Magenausgang, in den Galle und Bauchspeicheldrüsensaft münden.",
+        "fakeDefinitions": [
+          "Der stark gefaltete Endabschnitt des Dickdarms, der etwa zwölf Querfalten zur Wasseraufnahme bildet.",
+          "Eine seltene angeborene Ausstülpung der Darmwand, die in zwölf kleine Kammern unterteilt ist.",
+          "Ein historisches Längenmaß von Anatomieprofessoren für die durchschnittliche Länge der Speiseröhre.",
+          "Der mittlere Teil des Dünndarms, in dem zwölf größere Lymphknotenketten nebeneinander liegen.",
+          "Ein gebogener Verbindungsgang zwischen Gallenblase und Leberpforte zur Regulierung des Gallenflusses.",
+          "Eine ringförmige Muskelschicht am Magenausgang, die aus zwölf fächerförmigen Faserbündeln besteht."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_29",
+        "word": "Zwerchfell",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡svɛʁçˌfɛl/",
+        "trueDefinition": "Kuppelartige Platte aus Muskeln und Sehnen zwischen Brust- und Bauchhöhle, die als wichtigster Atemmuskel wirkt.",
+        "fakeDefinitions": [
+          "Eine dünne, schützende Bindegewebshaut, die Herz und Lunge direkt von den Rippen trennt.",
+          "Die quer verlaufende Fettschicht unter der Bauchhaut, die innere Organe vor Auskühlung bewahrt.",
+          "Eine empfindliche Schleimhautfalte im Rachen, die bei raschem Trinken den Schluckauf auslöst.",
+          "Ein elastisches Sehnenband zwischen Schulterblatt und Schlüsselbein zur Stabilisierung der Arme.",
+          "Die hauchdünne, durchsichtige Membran, die im Mittelohr die Gehörknöchelchen umkleidet.",
+          "Eine feste Hautschicht im Inneren von Röhrenknochen, die das Knochenmark von der Wand abgrenzt."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_30",
+        "word": "Wadenbein",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvaːdn̩ˌbaɪ̯n/",
+        "trueDefinition": "Der dünnere, außen gelegene der beiden Unterschenkelknochen, der das obere Sprunggelenk stabilisiert und Muskeln als Ansatzfläche dient.",
+        "fakeDefinitions": [
+          "Ein kleiner, erbsengroßer Knochen in der Kniekehle, der in die Sehne des Wadenmuskels eingebettet ist.",
+          "Der dicke, lasttragende Hauptknochen an der Vorderseite des Unterschenkels unterhalb der Kniescheibe.",
+          "Ein bogenförmiger Fußwurzelknochen unmittelbar vor der Ferse, der das Fußgewölbe trägt.",
+          "Eine schmerzhafte Knochenhautentzündung am hinteren Schienbeinrand nach langen Märschen.",
+          "Der hintere Fortsatz des Fersenbeins, an dem die Achillessehne fest verankert ist.",
+          "Ein kurzes Knochenstück, das bei manchen Tieren das Sprunggelenk mit dem Knie verbindet."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_31",
+        "word": "Speiche",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃpaɪ̯çə/",
+        "trueDefinition": "Der daumenseitige der beiden Unterarmknochen, der sich bei Drehbewegungen der Hand um die benachbarte Elle herumschwenkt.",
+        "fakeDefinitions": [
+          "Der kleinfingerseitige Unterarmknochen, der am Ellbogen das charakteristische Scharniergelenk bildet.",
+          "Einer der fünf schmalen Mittelhandknochen, die strahlenförmig zu den Fingergrundgelenken ziehen.",
+          "Ein feiner knöcherner Fortsatz am Brustwirbel, an dem die tiefen Rückenmuskeln ansetzen.",
+          "Ein länglicher Knochensplitter, der bei unvollständigen Brüchen junger Knochen entsteht.",
+          "Eine strahlenförmige Faserstruktur in der Augenlinse, die deren elastische Wölbung steuert.",
+          "Der schmale Knochenbogen zwischen Jochbein und Schläfe an der Seite des menschlichen Schädels."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_32",
+        "word": "Milz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/mɪlt͡s/",
+        "trueDefinition": "Blutreiches Organ im linken Oberbauch, das überalterte rote Blutkörperchen aus dem Kreislauf filtert und wichtige Immunzellen bildet.",
+        "fakeDefinitions": [
+          "Eine kleine Verdauungsdrüse neben dem Blinddarm, die schwer verdauliche Pflanzenfasern spaltet.",
+          "Ein elastisches Speicherorgan hinter dem Brustbein, das bei Stress zusätzliches Adrenalin freisetzt.",
+          "Eine flache, lappenförmige Drüse unterhalb der Nieren zur Regulierung des Salzhaushalts im Blut.",
+          "Die innerste, schwammartige Gewebeschicht der Leber, in der die Gallenflüssigkeit gesammelt wird.",
+          "Ein kleines Lymphorgan in der linken Achselhöhle, das besonders auf Verletzungen am Arm reagiert.",
+          "Ein kräftiger Muskelstrang links neben der Wirbelsäule, der beim Laufen Seitenstechen verursacht."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_33",
+        "word": "Blutsturz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbluːtˌʃtʊʁt͡s/",
+        "trueDefinition": "Plötzlicher, sehr starker Austritt von Blut aus Mund, Nase oder inneren Gefäßen infolge einer schweren Erkrankung oder Gefäßverletzung.",
+        "fakeDefinitions": [
+          "Ein rascher, schwindelerregender Abfall des Blutdrucks beim zu schnellen Aufstehen aus dem Liegen.",
+          "Die plötzliche Umverteilung großer Blutmengen aus den Extremitäten in den Körperkern bei Kälte.",
+          "Eine dunkelrote Verfärbung der Haut an den Knöcheln durch schlecht schließende Venenklappen.",
+          "Das schnelle Absinken der roten Blutkörperchen in einer stehenden Blutprobe bei Entzündungen.",
+          "Ein vorübergehender Ausfall der Durchblutung in einzelnen Fingern bei starker seelischer Erregung.",
+          "Die historische Bezeichnung für eine plötzliche Ohnmacht während einer fieberhaften Erkrankung."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_34",
+        "word": "Fieberwahn",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfiːbɐˌvaːn/",
+        "trueDefinition": "Vorübergehender Zustand schwerer geistiger Verwirrtheit mit Sinnestäuschungen und wirrem Sprechen infolge sehr hoher Körpertemperatur.",
+        "fakeDefinitions": [
+          "Die krankhafte, unbegründete Angst mancher Patienten, ständig an einer verborgenen Infektion zu leiden.",
+          "Ein plötzliches, starkes Hitzegefühl in den Wangen ohne tatsächlichen Anstieg der Körpertemperatur.",
+          "Die historische Irrlehre, wonach Fieber durch eine Überhitzung der Gallenflüssigkeit im Herzen entstehe.",
+          "Ein unruhiger, von lebhaften Träumen begleiteter Schlaf nach dem Abklingen einer Erkältung.",
+          "Das zwanghafte, wiederholte Messen der eigenen Körpertemperatur trotz völliger Gesundheit.",
+          "Eine heftige, aber rasch abklingende Reizbarkeit bei kleinen Kindern während des Zahnens."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_35",
+        "word": "Beugung",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbɔɪ̯ɡʊŋ/",
+        "trueDefinition": "Physikalisches Phänomen, bei dem Wellen wie Licht, Schall oder Wasserwellen an Hindernissen oder schmalen Spalten abgelenkt werden und sich in den Schattenraum ausbreiten.",
+        "fakeDefinitions": [
+          "Die dauerhafte Krümmung eines langen Metallstabs unter anhaltender einseitiger Wärmeeinwirkung.",
+          "Die Aufspaltung von weißem Sonnenlicht in seine Spektralfarben beim Durchgang durch ein Glasprisma.",
+          "Die allmähliche Abschwächung von Schallwellen beim Übergang aus trockener Luft in dichtes Wasser.",
+          "Die Ablenkung eines fallenden Körpers nach Osten durch die Eigenrotation der Erde.",
+          "Die Verringerung der Wellenlänge einer Lichtquelle, wenn sie sich rasch auf den Beobachter zubewegt.",
+          "Die vollständige Rückstrahlung eines Lichtstrahls an der Grenzfläche zwischen Glas und Luft."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_36",
+        "word": "Kapillarität",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kapilaʁiˈtɛːt/",
+        "trueDefinition": "Physikalische Eigenschaft von Flüssigkeiten, in sehr engen Röhrchen, Poren oder Spalten entgegen der Schwerkraft aufzusteigen oder abzusinken.",
+        "fakeDefinitions": [
+          "Die Elastizität feinster Blutgefäße bei plötzlichen Schwankungen des äußeren Luftdrucks.",
+          "Die maximale Menge eines Salzes, die sich bei Raumtemperatur in einem Liter Wasser lösen lässt.",
+          "Die Fähigkeit poröser Gesteine, elektrische Ladungen entlang feiner Risse zu leiten.",
+          "Die Neigung zähflüssiger Öle, bei starker Abkühlung fadenförmige Kristallketten zu bilden.",
+          "Der Widerstand, den eine dünne Flüssigkeitsschicht der schnellen Bewegung fester Körper entgegensetzt.",
+          "Die Geschwindigkeit, mit der gelöste Gase durch die Wand eines dünnen Glasschlauchs entweichen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_37",
+        "word": "Adhäsion",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/athɛˈzi̯oːn/",
+        "trueDefinition": "Anziehungskraft zwischen den Molekülen zweier verschiedener Stoffe, die an ihrer gemeinsamen Berührungsfläche zum Aneinanderhaften führt.",
+        "fakeDefinitions": [
+          "Die gegenseitige Abstoßung gleichnamig geladener Teilchen in verdünnten Gasen.",
+          "Die allmähliche Aufnahme von Luftfeuchtigkeit durch trockene Kristalle aus der Umgebung.",
+          "Die innere Reibung einer zähen Flüssigkeit beim langsamen Fließen durch ein gerades Rohr.",
+          "Die dauerhafte Verbindung zweier Metalle durch starkes Erhitzen bis über den Schmelzpunkt.",
+          "Die Abscheidung fester Kristalle am Boden eines Gefäßes beim Abkühlen einer gesättigten Lösung.",
+          "Die elektrische Spannung, die beim schnellen Reiben zweier Glasplatten gegeneinander entsteht."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_38",
+        "word": "Kohäsion",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kohɛˈzi̯oːn/",
+        "trueDefinition": "Innere Anziehungs- und Zusammenhaltekraft zwischen gleichartigen Atomen oder Molekülen innerhalb eines festen oder flüssigen Stoffes.",
+        "fakeDefinitions": [
+          "Die gleichzeitige Ausbreitung zweier Lichtwellen mit genau übereinstimmender Schwingungsrichtung.",
+          "Die sprunghafte Ausdehnung eines Metalls beim Übergang in den flüssigen Aggregatzustand.",
+          "Das langsame Vermischen zweier zunächst getrennter Gase in einem geschlossenen Behälter.",
+          "Die Fähigkeit bestimmter Legierungen, nach einer Verformung ihre ursprüngliche Gestalt wieder einzunehmen.",
+          "Die Anlagerung feiner Staubteilchen an eine elektrisch geladene Oberfläche.",
+          "Der Druck, der nötig ist, um ein Gas bei konstanter Temperatur auf die Hälfte zusammenzupressen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_39",
+        "word": "Sublimation",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/zublimaˈt͡si̯oːn/",
+        "trueDefinition": "Unmittelbarer Übergang eines Stoffes vom festen direkt in den gasförmigen Zustand, ohne dass er dazwischen schmilzt.",
+        "fakeDefinitions": [
+          "Die langsame Reinigung von Trinkwasser durch mehrfaches Filtern über feinen Quarzsand.",
+          "Die spontane Umwandlung eines flüssigen Stoffes in durchsichtige Kristalle bei Erschütterung.",
+          "Das schlagartige Gefrieren unterkühlter Wassertröpfchen beim Auftreffen auf eine kalte Scheibe.",
+          "Die Trennung zweier gemischter Flüssigkeiten durch langsames Erhitzen bis zu ihrem Siedepunkt.",
+          "Die Anreicherung schwerer Gase in den untersten Schichten der Erdatmosphäre bei Windstille.",
+          "Die Auflösung feiner Metallspäne in einer verdünnten Säure unter starker Wärmeabgabe."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_40",
+        "word": "Osmose",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɔsˈmoːzə/",
+        "trueDefinition": "Gerichteter Fluss eines Lösungsmittels durch eine halbdurchlässige Membran von der niedriger zur höher konzentrierten Lösung.",
+        "fakeDefinitions": [
+          "Die schrittweise Verknöcherung von Knorpelgewebe während des Wachstums junger Säugetiere.",
+          "Die gleichmäßige Verteilung von Duftstoffen in einem windstillen Raum allein durch Teilchenbewegung.",
+          "Die Umwandlung von Sonnenlicht in chemische Energie in den grünen Blättern von Wasserpflanzen.",
+          "Das langsame Absinken schwerer Schwebeteilchen in einer ruhenden Flüssigkeit durch Schwerkraft.",
+          "Die elektrische Zersetzung von Salzwasser in seine Bestandteile mithilfe zweier Metallstäbe.",
+          "Die schaumige Blasenbildung beim raschen Entweichen gelösten Kohlendioxids aus einer Flasche."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_41",
+        "word": "Katalyse",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kataˈlyːzə/",
+        "trueDefinition": "Beschleunigung oder gezielte Lenkung einer chemischen Reaktion durch einen Stoff, der die nötige Aktivierungsenergie senkt und dabei selbst unverbraucht bleibt.",
+        "fakeDefinitions": [
+          "Die vollständige Zerlegung einer organischen Verbindung in ihre Elemente durch extreme Hitze.",
+          "Die plötzliche Verfestigung einer übersättigten Salzlösung beim Einwerfen eines einzelnen Kristalls.",
+          "Die Messung des Säuregehalts einer Flüssigkeit mithilfe sich verfärbender Pflanzenfarbstoffe.",
+          "Das schrittweise Abklingen einer radioaktiven Strahlung über mehrere Jahrtausende hinweg.",
+          "Die Bildung eines schützenden Metallbelags auf einer Eisenfläche durch elektrischen Strom.",
+          "Die gleichmäßige Zerkleinerung fester Mineralien zu feinstem Pulver in einer Kugelmühle."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_42",
+        "word": "Isotop",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/izoˈtoːp/",
+        "trueDefinition": "Variante eines chemischen Elements, deren Atomkerne die gleiche Anzahl an Protonen, jedoch eine unterschiedliche Anzahl an Neutronen besitzen.",
+        "fakeDefinitions": [
+          "Ein Kristall, der Licht in allen räumlichen Richtungen mit exakt derselben Geschwindigkeit leitet.",
+          "Eine Linie auf astronomischen Karten, die Orte gleicher magnetischer Anziehungskraft verbindet.",
+          "Ein künstlich hergestelltes Molekül, das spiegelbildlich zu einem natürlichen Stoff aufgebaut ist.",
+          "Ein winziges Elementarteilchen ohne elektrische Ladung, das Materie fast ungehindert durchdringt.",
+          "Eine chemische Lösung, deren Salzgehalt genau dem des menschlichen Blutplasmas entspricht.",
+          "Ein chemischer Stoff, der unter hohem Druck bei derselben Temperatur zwei verschiedene Farben zeigt."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_43",
+        "word": "Tagundnachtgleiche",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/taːkʔʊntˈnaxtˌɡlaɪ̯çə/",
+        "trueDefinition": "Zweimal jährlich eintretender astronomischer Zeitpunkt im Frühling und Herbst, an dem die Sonne den Himmelsäquator kreuzt und Tag und Nacht fast gleich lang sind.",
+        "fakeDefinitions": [
+          "Eine seltene Mondphase, bei der der beleuchtete und der dunkle Teil der Mondscheibe exakt übereinstimmen.",
+          "Die geographische Breite nahe den Polen, an der die Sonne im Sommer nicht mehr unter den Horizont sinkt.",
+          "Ein altes Navigationsgerät aus Messing, mit dem Seeleute aus Sonnenhöhe und Uhrzeit ihren Standort bestimmten.",
+          "Derjenige Tag im Hochsommer, an dem die mittlere Tages- und Nachttemperatur rechnerisch denselben Wert erreichen.",
+          "Die schmale Dämmerungszone auf einem Planeten, die dauerhaft zwischen Licht- und Schattenseite verläuft.",
+          "Ein astronomischer Kalenderzyklus von neunzehn Jahren, nach dem Mondphasen wieder auf dasselbe Datum fallen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_44",
+        "word": "Ekliptik",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/eˈklɪptɪk/",
+        "trueDefinition": "Die scheinbare jährliche Bahn der Sonne vor dem Hintergrund der Fixsterne, die der Ebene der Erdumlaufbahn entspricht.",
+        "fakeDefinitions": [
+          "Der dunkle Kernschattenkegel, den der Mond während einer totalen Sonnenfinsternis auf die Erde wirft.",
+          "Die leicht ovale Form einer Planetenbahn im Vergleich zu einem geometrisch vollkommenen Kreis.",
+          "Ein optischer Fehler alter Linsenfernrohre, bei dem Sterne am Bildrand verzerrt erscheinen.",
+          "Die Grenze am Rand des Sonnensystems, jenseits derer der Sonnenwind deutlich schwächer wird.",
+          "Ein plötzlicher Helligkeitsausbruch auf der Sonnenoberfläche mit starker Teilchenstrahlung.",
+          "Der kleinste Winkelabstand zwischen zwei Planeten bei ihrer scheinbaren Begegnung am Nachthimmel."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_45",
+        "word": "Nadir",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/naˈdiːɐ̯/",
+        "trueDefinition": "Der dem Zenit genau gegenüberliegende Fußpunkt auf der Himmelskugel, senkrecht unterhalb des Standorts des Beobachters.",
+        "fakeDefinitions": [
+          "Ein besonders lichtschwacher Stern am südlichen Himmel, der zur Ausrichtung von Fernrohren dient.",
+          "Der nördlichste Punkt am Horizont, an dem die Sonne zur Sommersonnenwende aufgeht.",
+          "Ein historischer Sternkatalog arabischer Astronomen aus dem elften Jahrhundert.",
+          "Die tiefste gemessene Temperatur in den äußersten Schichten der oberen Erdatmosphäre.",
+          "Der gedachte Schnittpunkt zwischen dem Himmelsäquator und dem örtlichen Südmeridian.",
+          "Ein feines Fadenkreuz im Okular eines astronomischen Messgeräts zum genauen Anpeilen von Sternen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_46",
+        "word": "Perihel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/peʁiˈheːl/",
+        "trueDefinition": "Der sonnennächste Punkt auf der elliptischen Umlaufbahn eines Planeten, Zwergplaneten oder Kometen.",
+        "fakeDefinitions": [
+          "Ein leuchtender Lichtkranz um die Sonnenscheibe, der nur bei einer totalen Sonnenfinsternis sichtbar wird.",
+          "Die äußerste Gashülle eines sonnenähnlichen Sterns kurz vor dem Erlöschen seiner Kernfusion.",
+          "Der erdnächste Punkt auf der monatlichen Umlaufbahn des Mondes um die Erde.",
+          "Ein rundes optisches Glasfilter, das beim Beobachten der Sonne die blendende Helligkeit dämpft.",
+          "Die gedachte Kreisbahn rund um einen Stern, auf der flüssiges Wasser auf Planeten bestehen kann.",
+          "Ein heller Lichtfleck links oder rechts neben der tief stehenden Sonne bei eisiger Winterluft."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_47",
+        "word": "Aphel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/aˈfeːl/",
+        "trueDefinition": "Der sonnenfernste Punkt auf der Umlaufbahn eines Himmelskörpers, an dem er sich am langsamsten um die Sonne bewegt.",
+        "fakeDefinitions": [
+          "Eine dunkle, vergleichsweise kühle Region auf der Sonnenoberfläche mit starken Magnetfeldern.",
+          "Die vollständige Bedeckung eines fernen Sterns durch einen vorbeiziehenden Asteroiden.",
+          "Ein leichtes, farbloses Edelgas, das erstmals im Lichtspektrum der Sonne nachgewiesen wurde.",
+          "Der höchste Punkt über dem Horizont, den ein Planet im Laufe einer Beobachtungsnacht erreicht.",
+          "Die äußerste, extrem dünne Staubscheibe, die das Sonnensystem weit hinter Neptun umschließt.",
+          "Ein kleines Messfernrohr, das parallel an einem großen Teleskop zum Aufsuchen von Sternen befestigt ist."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_48",
+        "word": "Nebelfleck",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈneːbl̩ˌflɛk/",
+        "trueDefinition": "Historische astronomische Bezeichnung für ein am Nachthimmel verschwommen leuchtendes Gebilde aus Gas, Staub oder weit entfernten Sternansammlungen.",
+        "fakeDefinitions": [
+          "Eine milchige Trübung in der Augenlinse, die in der frühen Augenheilkunde den Grauen Star anzeigte.",
+          "Ein verschwommener Fleck auf der fotografischen Platte eines Fernrohrs durch feuchte Nachtluft.",
+          "Eine örtlich begrenzte Dunstwolke über tiefen Tälern, die selbst bei Sonnenschein nicht abzieht.",
+          "Ein blasser, runder Schatten auf einem Röntgenbild der Lunge infolge alter Gewebevernarbungen.",
+          "Eine helle, verwaschene Stelle auf polierten Teleskopspiegeln durch fehlerhaftes Schleifen.",
+          "Ein langsam ziehendes, dünnes Wolkenband in extrem großer Höhe kurz nach Sonnenuntergang."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_49",
+        "word": "Haloschein",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhaːloˌʃaɪ̯n/",
+        "trueDefinition": "Leuchtender Ring oder Lichthof um Sonne oder Mond, der durch Brechung und Spiegelung von Licht an winzigen Eiskristallen in hohen Wolken entsteht.",
+        "fakeDefinitions": [
+          "Das schwache Nachleuchten bestimmter Mineralien in völliger Dunkelheit nach starker Sonnenbestrahlung.",
+          "Ein bläulicher Schimmer über nächtlichen Meeren durch massenhaft vorkommende Leuchtalgen.",
+          "Die grünliche Lichterscheinung in den Polargebieten durch geladene Teilchen aus dem Sonnenwind.",
+          "Eine ringförmige Verfärbung um alte Lichtquellen auf unscharf eingestellten Mikroskopbildern.",
+          "Ein schwacher Lichtsaum entlang des Erdhorizonts kurz vor dem eigentlichen Beginn der Morgendämmerung.",
+          "Die optische Täuschung eines hellen Randes um dunkle Gegenstände bei übermüdeten Augen."
+        ],
+        "deckId": "pack_de_science"
+      },
+      {
+        "id": "de_sci_50",
+        "word": "Phlogiston",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/floˈɡɪstɔn/",
+        "trueDefinition": "Im siebzehnten und achtzehnten Jahrhundert angenommener, hypothetischer Feuerstoff, der vermeintlich bei jeder Verbrennung aus brennbaren Körpern entwich.",
+        "fakeDefinitions": [
+          "Ein gelbliches, wachsartiges Element, das bei Kontakt mit feuchter Luft von selbst zu glimmen beginnt.",
+          "Eine seltene, schmerzhafte Entzündung der Venenwände nach langem Krankenlager.",
+          "Ein fein zerstäubtes Pflanzenpulver, das frühe Naturforscher zur Sichtbarmachung von Luftströmungen nutzten.",
+          "Die historische Bezeichnung für das leuchtende Gas, das in Sümpfen über verrottenden Pflanzen schwebt.",
+          "Ein künstlich hergestelltes Glas, das unter Hitzeeinwirkung seine durchsichtige Farbe dauerhaft verliert.",
+          "Ein früher Name für die kleinste messbare Wärmemenge bei physikalischen Schmelzversuchen."
+        ],
+        "deckId": "pack_de_science"
+      }
+    ]
+  }
+}

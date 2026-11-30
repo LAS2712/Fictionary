@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_mythology",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_mythology",
+    "name": "Myths, Monsters & Folklore",
+    "description": "Strange legendary creatures, ancient talismans, folk beliefs, and arcane lore from every continent.",
+    "emoji": "🐉",
+    "accentColorIndex": 0,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_myth_01",
+        "word": "Peryton",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpɛr.ɪ.tɒn/",
+        "trueDefinition": "A mythical winged stag with bird plumage that casts the shadow of a human instead of its own.",
+        "fakeDefinitions": [
+          "A ceremonial brass bell rung at midnight to ward off winter frost.",
+          "A three-pronged ivory comb buried alongside ancient Mediterranean sailors.",
+          "A glowing swamp willow said in folklore to bend away from liars.",
+          "A miniature stone labyrinth carved onto amulets for safe mountain travel.",
+          "An ancient Greek messenger cloak dyed purple with crushed sea snails.",
+          "A twin-headed silver coin minted exclusively for temple fortune-tellers."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_02",
+        "word": "Cairn",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kɛərn/",
+        "trueDefinition": "A human-made stack of stones erected as a trail marker, memorial, or ancient burial mound.",
+        "fakeDefinitions": [
+          "A hollow horn carved from wild ram bone used to summon highland clans.",
+          "A fierce Scottish river spirit said to tangle fishermen's nets at dusk.",
+          "A heavy woolen saddle blanket woven in dark heather checks.",
+          "A circular stone hearth built in the exact center of a Celtic roundhouse.",
+          "A medicinal salve boiled from mountain moss and wild juniper berries.",
+          "A copper lantern fitted with thin translucent horn panels instead of glass."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_03",
+        "word": "Grimoire",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɡrɪmˈwɑːr/",
+        "trueDefinition": "A textbook of magic containing instructions for crafting talismans, performing rituals, and invoking spirits.",
+        "fakeDefinitions": [
+          "A carved wooden chest with a hidden false bottom used by medieval jewelers.",
+          "A somber funeral dirge chanted by monks during lunar eclipses.",
+          "A dark slate sundial mounted vertically on the north wall of an abbey.",
+          "A heavy iron gauntlet worn by falconers when handling golden eagles.",
+          "A bitter fermented elderberry wine bottled only in leap years.",
+          "A stone gargoyle designed to whistle ominously during autumn gales."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_04",
+        "word": "Amphisbaena",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌæm.fɪsˈbiː.nə/",
+        "trueDefinition": "A legendary venomous serpent with a head at each end of its body, able to crawl in either direction.",
+        "fakeDefinitions": [
+          "A double-walled bronze amphora used in Greek mysteries to cool sacred spring water.",
+          "An ancient Cretan theater stage surrounded on both sides by tiered seating.",
+          "A twin-bladed obsidian sickle used by priestesses to harvest mistletoe.",
+          "A mythical Aegean whirlpool that reverses its spin at every solstice.",
+          "A two-stringed bone harp played during oracle trances at Delphi.",
+          "A reversible woven cloak worn by Roman heralds traveling across borders."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_05",
+        "word": "Boggart",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbɒɡ.ərt/",
+        "trueDefinition": "A mischievous British household or marsh spirit blamed for souring milk, hiding keys, and rattling doors.",
+        "fakeDefinitions": [
+          "A flat-bottomed peat sledge dragged across moorland marshes by ponies.",
+          "A twisted willow stave planted at crossroads to warn travelers of quicksand.",
+          "A coarse smoked cheese aged inside damp earthen crocks beneath floorboards.",
+          "An old Yorkshire boundary stone notched to mark rival parish pastures.",
+          "A heavy leather hood pulled over hawks' eyes before an autumn hunt.",
+          "A thick iron grate fitted across village drainage ditches during spring floods."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_06",
+        "word": "Hippogriff",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhɪp.ə.ɡrɪf/",
+        "trueDefinition": "A legendary winged creature possessing the head, talons, and wings of an eagle and the hindquarters of a horse.",
+        "fakeDefinitions": [
+          "An ornate iron hitching ring forged in the shape of a coiled serpent.",
+          "A medieval tournament lance fitted with a blunted brass trefoil tip.",
+          "A heavy stone watering trough carved for cavalry mounts outside castle gates.",
+          "A heraldic crest awarded to knights who captured an enemy banner on horseback.",
+          "A woven horsehair plume dyed crimson and fastened to a parade helmet.",
+          "A mythical Thessalian bridle said to tame any wild stallion at a single touch."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_07",
+        "word": "Nisse",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈnɪs.ə/",
+        "trueDefinition": "A diminutive Scandinavian folklore sprite who secretly protects farmsteads and livestock when treated with respect.",
+        "fakeDefinitions": [
+          "A carved birch porridge spoon hung beside a barn door during midwinter.",
+          "A narrow turf-roofed shelter built in mountain pastures for stray lambs.",
+          "A pale Nordic marsh grass braided into harvest crowns at autumn equinox.",
+          "A small iron horseshoe nailed upside-down beneath a sleigh runner for luck.",
+          "A winter folk riddle recited around the hearth to pass the longest night.",
+          "A tiny copper thimble kept inside a bride's dowry chest to ensure prosperity."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_08",
+        "word": "Phylactery",
+        "partOfSpeech": "noun",
+        "pronunciation": "/fɪˈlæk.tər.i/",
+        "trueDefinition": "A protective amulet, ritual leather box holding sacred texts, or magical vessel said to house a spirit.",
+        "fakeDefinitions": [
+          "A vaulted stone crypt beneath a cathedral reserved for royal chroniclers.",
+          "A medicinal poultice made from crushed laurel leaves and frankincense resin.",
+          "An ancient Alexandrian index scroll listing forbidden alchemical treatises.",
+          "A slender bronze pointer used by temple scribes to read fragile papyri.",
+          "A circular brass astrolabe engraved with the constellations of the winter sky.",
+          "A ceremonial oath sworn by medieval apothecaries upon entering their guild."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_09",
+        "word": "Cockatrice",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɒk.ə.trɪs/",
+        "trueDefinition": "A two-legged dragon-like beast with the head of a rooster whose mere gaze can turn victims to stone.",
+        "fakeDefinitions": [
+          "A gilded weathervane shaped like a crowing bird atop medieval guildhalls.",
+          "A medieval spiced poultry stew thickened with ground almonds and saffron.",
+          "A scarlet velvet hood edged with brass bells worn by court jesters.",
+          "A venomous desert spider once believed by alchemists to guard buried gold.",
+          "A scalloped bronze mirror carried by noblewomen to deflect envious glances.",
+          "An archaic fencing lunge aimed swiftly beneath an opponent's guard."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_10",
+        "word": "Manticore",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmæn.tɪ.kɔːr/",
+        "trueDefinition": "A legendary Persian monster with the body of a lion, a human face, and a barbed venomous scorpion tail.",
+        "fakeDefinitions": [
+          "A curved ceremonial dagger inlaid with turquoise along its iron spine.",
+          "A domed brick wind-catcher built atop desert palaces to cool inner halls.",
+          "An ancient Persian board game played with carved agate and ivory pieces.",
+          "A rare mountain flower whose dried petals were burned during royal funerals.",
+          "A heavy silk tapestry woven with gold thread depicting star charts.",
+          "A bronze trumpet blown from fortress walls to announce an approaching caravan."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_11",
+        "word": "Wyvern",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈwaɪ.vərn/",
+        "trueDefinition": "A heraldic winged dragon with only two legs and a long, barbed serpentine tail.",
+        "fakeDefinitions": [
+          "A steep winding stone staircase built inside a medieval watchtower.",
+          "A forked iron boat-hook used to fend barges off mossy river pilings.",
+          "A bitter wild woodland herb steeped by herbalists to soothe persistent coughs.",
+          "A triangular silk pennant flown from the masthead of a merchant flagship.",
+          "A heavy oak crossbar bolted behind castle portcullises during a siege.",
+          "A nocturnal Welsh heath bird whose shrill cry was taken as an omen of rain."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_12",
+        "word": "Lindworm",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈlɪnd.wɜːrm/",
+        "trueDefinition": "A wingless Norse dragon-serpent with two clawed forelegs, famed in legend for guarding underground hoards.",
+        "fakeDefinitions": [
+          "A pale wood-boring beetle that leaves intricate spiral trails beneath linden bark.",
+          "A braided silver torque worn around the neck by Viking chieftains.",
+          "A narrow curving fjord inlet notorious for sudden swirling whirlpools.",
+          "A medicinal root twisted like a serpent and hung above medieval apothecary doors.",
+          "An ornamental carved timber ridgepole running along the roof of a stave church.",
+          "A long iron poker forged with a forked tip for tending blacksmiths' fires."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_13",
+        "word": "Selkie",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsɛl.ki/",
+        "trueDefinition": "A mythical shapeshifter of Scottish and Irish lore that lives as a seal at sea and sheds its pelt to walk on land as a human.",
+        "fakeDefinitions": [
+          "A fine hand-spun linen shawl bleached in sea spray along Hebridean beaches.",
+          "A small wicker lobster trap weighted with smooth basalt stones.",
+          "A plaintive Gaelic lullaby sung to calm infants during coastal storms.",
+          "A translucent sea-green pebble prized by island fishermen as a charm against fog.",
+          "A low dry-stone jetty built across tidal flats to reach mussel beds.",
+          "A salted kelp biscuit baked on flat iron griddles for winter voyages."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_14",
+        "word": "Kelpie",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɛl.pi/",
+        "trueDefinition": "A malevolent Scottish water spirit shaped like a horse that lures unsuspecting riders into deep lochs.",
+        "fakeDefinitions": [
+          "A long iron rake used by coastal crofters to drag storm-tossed seaweed ashore.",
+          "A woolen fisherman's cap knitted with an earflap for winter herring boats.",
+          "A mossy stepping-stone ford placed across shallow highland burns.",
+          "A sour fermented oat drink traditionally served at autumn harvest dances.",
+          "A small brass lantern suspended from the bow of a peat-carrying skiff.",
+          "A sharp stone scraper used in antiquity to clean cured hides."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_15",
+        "word": "Pooka",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈpuː.kə/",
+        "trueDefinition": "An Irish shapeshifting folklore spirit, often appearing as a sleek dark horse with glowing golden eyes.",
+        "fakeDefinitions": [
+          "A hollow bog-oak whistle carved by shepherds to call dogs across misty hills.",
+          "A wild autumn blackberry left unpicked on the bramble after November frost.",
+          "A round thatched grain-store built on mushroom-shaped stone stilts.",
+          "A stitched leather pouch carried by tinkers to hold silver solder and flux.",
+          "A brisk Irish reel danced in a figure-eight pattern around a bonfire.",
+          "A clay pipe with an extra-long stem smoked during rural wakes."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_16",
+        "word": "Spriggan",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈsprɪɡ.ən/",
+        "trueDefinition": "A grotesque Cornish fairy said to guard buried treasure in ancient ruins and swell to giant size when angered.",
+        "fakeDefinitions": [
+          "A crooked blackthorn walking stick tipped with a hammered copper ferrule.",
+          "A tiny dried juniper twig tucked inside woolen chests to repel moths.",
+          "A narrow ventilation shaft chiseled vertically into seaside tin mines.",
+          "A crumbly oat-and-treacle biscuit baked for Cornish midsummer fairs.",
+          "A weathered granite stile set into coastal hedgerows along cliff paths.",
+          "A mischievous coastal gull known for stealing bait from anchored fishing skiffs."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_17",
+        "word": "Knocker",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈnɒk.ər/",
+        "trueDefinition": "A tiny Cornish mine spirit believed to tap on underground rock walls to warn miners of cave-ins or rich ore veins.",
+        "fakeDefinitions": [
+          "A wooden mallet struck against ship hulls to test timbers for dry rot.",
+          "A nocturnal moorland bird that beats its beak rhythmically on hollow fence posts.",
+          "An archaic parish constable tasked with waking laborers before dawn.",
+          "A heavy brass pestle used by apothecaries to crush dried cinnabar ore.",
+          "A loose iron shutter latch said in folklore to rattle whenever a guest approaches.",
+          "A curved hazel wand used by rural dowsers to locate subterranean springs."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_18",
+        "word": "Redcap",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈrɛd.kæp/",
+        "trueDefinition": "A bloodthirsty goblin of Anglo-Scottish border folklore who dyes his cap in the blood of stray travelers.",
+        "fakeDefinitions": [
+          "A scarlet woodland mushroom once dried and ground into bright crimson ink.",
+          "A medieval watchman stationed atop border pele towers to light beacon fires.",
+          "A rust-colored iron finial capping the gable of a highland chapel.",
+          "A traditional wool bonnet knitted with crimson trim for salmon poachers.",
+          "A mythical meadow fox said to appear only during lunar eclipses.",
+          "A sealed wax stopper used by royal couriers to stamp urgent border dispatches."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_19",
+        "word": "Nuckelavee",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌnʌk.əl.əˈviː/",
+        "trueDefinition": "A terrifying skinless Orcadian sea demon whose human torso appears fused seamlessly onto a horse's back.",
+        "fakeDefinitions": [
+          "A jagged tidal reef off northern Scotland notorious for wrecking timber schooners.",
+          "A dense freezing sea-haar that drifts ashore and blights coastal barley crops.",
+          "A ritual bone-comb carved by Norse settlers to untangle wet fishing nets.",
+          "A mournful fiddle lament played in Orkney whenever a whaling crew is lost.",
+          "A heavy kelp-burning kiln built into sheltered stone coves.",
+          "A weathered whalebone archway erected at the entrance to an island churchyard."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_20",
+        "word": "Dullahan",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdʌl.ə.hæn/",
+        "trueDefinition": "A headless Irish fairy horseman who rides through the night carrying his own glowing head under one arm.",
+        "fakeDefinitions": [
+          "A dark woolen funeral cloak fastened at the throat with a pewter brooch.",
+          "A narrow stone bridge said in folklore to collapse if crossed by a perjurer.",
+          "A heavy blackthorn cudgel weighted with molten lead inside the grip.",
+          "An ancient Gaelic harvest horn blown to signal the end of reaping.",
+          "A solitary hawthorn tree growing at the intersection of three county roads.",
+          "A tallow rushlight dipped three times to burn through an entire winter vigil."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_21",
+        "word": "Leshy",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈlɛʃ.i/",
+        "trueDefinition": "A Slavic tutelary forest spirit who mimics familiar voices and shifts landmarks to lead travelers astray.",
+        "fakeDefinitions": [
+          "A woven birch-bark boot worn by Russian woodsmen in wet spring marshes.",
+          "A resinous pine-cone syrup brewed by village healers for winter fevers.",
+          "A carved wooden bird whistle used to lure grouse into forest clearings.",
+          "A boundary notch hacked into tall spruce trunks to mark noble hunting grounds.",
+          "A thick sheepskin vest lined with wild hare fur for sled drivers.",
+          "A slow campfire ballad sung by timber rafters floating logs downstream."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_22",
+        "word": "Domovoi",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌdoʊ.məˈvɔɪ/",
+        "trueDefinition": "A bearded Slavic household spirit dwelling beneath the stove who safeguards the home and warns of misfortune.",
+        "fakeDefinitions": [
+          "A painted clay chimney pot shaped like a crowned owl to deter nesting jackdaws.",
+          "A small brass samovar kept simmering overnight for unexpected winter guests.",
+          "A woven linen towel embroidered with crimson roosters and draped over icons.",
+          "A heavy oak threshold beam hollowed to hide a single silver coin for prosperity.",
+          "A rustic wooden snow-rake used to clear heavy drifts off thatched eaves.",
+          "A traditional bread-and-salt platter presented at the dedication of a new house."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_23",
+        "word": "Rusalka",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ruːˈsɑːl.kə/",
+        "trueDefinition": "A haunting Slavic water nymph dwelling in rivers and lakes who entices passersby with enchanting song.",
+        "fakeDefinitions": [
+          "A garland of wild chamomile and willow twigs floated downstream at midsummer.",
+          "A pale silver river-pearl harvested from freshwater mussels in northern streams.",
+          "A delicate translucent lace veil worn by peasant brides during spring weddings.",
+          "A shallow flat-bottomed ferry punted across marshy reeds with a long ash pole.",
+          "A sweet berry wine spiced with wild thyme and chilled in sunken river wells.",
+          "A mournful three-string balalaika prelude played at twilight beside lakes."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_24",
+        "word": "Kikimora",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌkiː.kiˈmɔːr.ə/",
+        "trueDefinition": "A nocturnal Slavic house spirit that hides behind the oven and tangles yarn or clatters dishes in untidy homes.",
+        "fakeDefinitions": [
+          "A carved wooden spindle weighted with a baked clay whorl for spinning flax.",
+          "A crackling marsh reed dried and braided into tall winter sleeping mats.",
+          "A bitter wild swamp cranberry steeped with honey to soothe toothaches.",
+          "A small iron ember-tongs forged with bird-claw tips for hearth fires.",
+          "A painted wooden rattle shaken at doorsteps to drive away early spring frost.",
+          "A nocturnal owl species famed in folklore for nesting inside abandoned belfries."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_25",
+        "word": "Vodyanoy",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌvɒd.jəˈnɔɪ/",
+        "trueDefinition": "A frog-faced Slavic water demon who smashes milldams and drags careless swimmers beneath river eddies.",
+        "fakeDefinitions": [
+          "A heavy oak sluice gate lifted by iron chains to flood timber millraces.",
+          "A waterproof sealskin satchel used by river ferrymen to keep dry tinder.",
+          "A mossy limestone wellhead carved with stylized wave motifs.",
+          "A long barbed spear forged for catching spawning pike beneath spring ice.",
+          "A deep wooden ladle kept beside village wells for thirsty travelers.",
+          "A low whistling river fog said to rise whenever spring floods approach."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_26",
+        "word": "Tengu",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɛŋ.ɡuː/",
+        "trueDefinition": "A winged Japanese mountain goblin with a long red nose, famed for martial mastery and arrogant mischief.",
+        "fakeDefinitions": [
+          "A single-toothed wooden sandal worn by ascetic monks climbing steep cedar peaks.",
+          "A lacquered bamboo flute blown at mountain shrines to disperse dense mist.",
+          "A scarlet silk kite shaped like a soaring hawk and flown on boys' festival day.",
+          "A curved pruning knife forged for shaping ancient cliffside bonsai pines.",
+          "A stone lantern carved with wide overhanging eaves to shelter candles from snow.",
+          "A sharp gust of wind that funnels suddenly down narrow volcanic ravines."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_27",
+        "word": "Kappa",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkæp.ə/",
+        "trueDefinition": "An amphibious Japanese river imp with a turtle shell and a water-filled dish on its head that holds its strength.",
+        "fakeDefinitions": [
+          "A woven bamboo fish-weir anchored with river boulders to trap migrating eels.",
+          "A small pickled cucumber roll wrapped in crisp toasted seaweed.",
+          "A shallow ceramic saucer placed under hot teapots to protect tatami mats.",
+          "A waterproof oiled-paper rain cape worn by provincial postal runners.",
+          "A smooth green river jade pebble placed on garden stones to summon rain.",
+          "A notched wooden bridge piling charred at the base to resist river rot."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_28",
+        "word": "Kitsune",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kɪtˈsuː.neɪ/",
+        "trueDefinition": "An intelligent Japanese folklore fox spirit capable of shapeshifting into human form and growing up to nine tails.",
+        "fakeDefinitions": [
+          "A flickering blue marsh flame seen drifting over rice paddies on humid autumn nights.",
+          "A vermilion wooden archway erected along hillside footpaths leading to harvest shrines.",
+          "A folded paper charm tied to pine branches to safeguard travelers from bandits.",
+          "A delicate amber silk fan painted with autumn maple leaves and silver clouds.",
+          "A crisp fried tofu pouch simmered in sweet soy broth and stuffed with rice.",
+          "A brief midday sun-shower believed to herald an auspicious wedding nearby."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_29",
+        "word": "Tanuki",
+        "partOfSpeech": "noun",
+        "pronunciation": "/tɑːˈnuː.ki/",
+        "trueDefinition": "A jovial Japanese raccoon-dog trickster spirit celebrated for shapeshifting, love of sake, and belly-drumming.",
+        "fakeDefinitions": [
+          "A broad straw rain-hat woven tightly enough to double as a drinking vessel.",
+          "A glazed brown ceramic sake flask carried slung over the shoulder on hemp cord.",
+          "A playful street-theater mask carved with puffed cheeks and twinkling eyes.",
+          "A small iron teakettle shaped like a plump gourd and suspended over charcoal.",
+          "A wooden clapper struck by night watchmen to warn neighborhoods of fire.",
+          "A rustic mountain bridge built from bundled bamboo poles lashed with vines."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_30",
+        "word": "Kodama",
+        "partOfSpeech": "noun",
+        "pronunciation": "/koʊˈdɑː.mə/",
+        "trueDefinition": "A Japanese woodland spirit that inhabits ancient trees and is believed to create eerie echoes in mountain valleys.",
+        "fakeDefinitions": [
+          "A miniature brass bell tied around the wrist of pilgrims walking forest trails.",
+          "A pale luminous lichen that grows exclusively on the north trunks of old cedars.",
+          "A carved wooden tally-tag nailed to sacred pines to forbid woodcutters from felling them.",
+          "A hollow bamboo wind-pipe hung beneath temple eaves to hum in mountain breezes.",
+          "A quiet Zen meditation bench crafted from a single split cedar bough.",
+          "A fragrant cypress incense cone burned during autumn ancestor vigils."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_31",
+        "word": "Baku",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbɑː.kuː/",
+        "trueDefinition": "A chimerical Japanese folklore spirit summoned upon waking to devour bad dreams and nightmares.",
+        "fakeDefinitions": [
+          "A small lacquered wooden headrest stuffed with dried buckwheat hulls.",
+          "A silk bedside charm embroidered with silver moons to prevent sleepwalking.",
+          "A drowsy herbal tea steeped from toasted barley and wild chrysanthemum.",
+          "A low folding paper screen painted with night herons to block drafty doorways.",
+          "A brass incense burner shaped like a sleeping badger kept beside futons.",
+          "A muffled wooden drum tapped softly at temples to mark the hour before dawn."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_32",
+        "word": "Qilin",
+        "partOfSpeech": "noun",
+        "pronunciation": "/tʃiːˈlɪn/",
+        "trueDefinition": "An auspicious East Asian mythical hoofed creature with dragon scales and antlers whose appearance heralds a wise ruler.",
+        "fakeDefinitions": [
+          "A translucent pale-green celadon incense bowl fired exclusively for imperial courts.",
+          "A carved jade belt-clasp worn by Ming scholars to signify high examination rank.",
+          "A ceremonial crimson silk banner embroidered with five-clawed cloud motifs.",
+          "A towering stone archway erected at the entrance to an ancestral village.",
+          "A rare fragrant mountain tea picked only during the first morning of spring frost.",
+          "A stringed bronze chime set struck during imperial solstice processions."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_33",
+        "word": "Simurgh",
+        "partOfSpeech": "noun",
+        "pronunciation": "/siːˈmɜːrɡ/",
+        "trueDefinition": "An immense, benevolent Persian mythical bird of radiant plumage said to hold the wisdom of all ages.",
+        "fakeDefinitions": [
+          "A gilded brass astrolabe crafted in medieval Shiraz for tracking comets.",
+          "A terraced mountain cypress grove planted to shelter royal hunting pavilions.",
+          "A fine turquoise glaze applied to arched palace tiles in ancient Isfahan.",
+          "A long-necked Persian lute strung with twisted silk and brass wire.",
+          "A ceremonial feathered plume fastened to a sultan's turban with a ruby pin.",
+          "A woven silk prayer rug patterned with interlocking geometric stars."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_34",
+        "word": "Lamassu",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ləˈmɑː.suː/",
+        "trueDefinition": "An ancient Mesopotamian protective deity depicted as a colossal winged bull or lion with a bearded human head.",
+        "fakeDefinitions": [
+          "A cylindrical lapis-lazuli seal rolled across wet clay tablets to authenticate royal decrees.",
+          "A stepped mudbrick watchtower erected along Euphrates irrigation canals.",
+          "A reed-woven river coracle coated in natural bitumen for carrying grain.",
+          "A bronze ceremonial bowl inscribed with astrological omens around its inner rim.",
+          "A fragrant resin ointment burned on ziggurat altars during new-moon rituals.",
+          "A cuneiform legal code carved into black basalt pillars at city gates."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_35",
+        "word": "Ifrit",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ɪˈfriːt/",
+        "trueDefinition": "A powerful, cunning Arabian folklore spirit forged from smokeless fire and known for fierce independence.",
+        "fakeDefinitions": [
+          "A scorching desert whirlwind that lifts towering columns of red sand at noon.",
+          "A brass oil brazier inlaid with silver script used to warm Bedouin tents.",
+          "A curved Damascus steel blade quenched in salt water to form wavy patterns.",
+          "A rare dark myrrh resin harvested only after desert thunderstorms.",
+          "A carved sandalwood chess piece representing a fortress tower.",
+          "A secret oasis spring whose warm mineral water smells faintly of sulfur."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_36",
+        "word": "Bunyip",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbʌn.jɪp/",
+        "trueDefinition": "An elusive amphibious creature of Australian Aboriginal folklore said to lurk in billabongs, swamps, and dark riverbeds.",
+        "fakeDefinitions": [
+          "A hollowed eucalyptus branch blown to create a deep resonant drone at dusk.",
+          "A flat woven reed basket used to carry wild river mussels back to camp.",
+          "A sudden roaring flash-flood that fills dry outback creekbeds after inland storms.",
+          "A nocturnal marsh bittern whose booming call echoes miles across wetlands.",
+          "A knotted bark fishing float painted with white ochre stripes.",
+          "A smooth boomerang-shaped digging stick hardened over glowing hardwood embers."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_37",
+        "word": "Taniwha",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtɑː.ni.fɑː/",
+        "trueDefinition": "A powerful supernatural water being in Māori lore that dwells in deep pools and can either protect tribes or punish transgressors.",
+        "fakeDefinitions": [
+          "A long cedar war canoe carved with swirling spiral patterns along its prow.",
+          "A polished greenstone pendant shaped like a stylized coiled fern frond.",
+          "A treacherous coastal undertow that shifts sandy channels after spring tides.",
+          "A woven flax rain cloak layered with overlapping dyed tassels.",
+          "A carved wooden boundary post erected along tribal eel-fishing streams.",
+          "A ceremonial conch-shell trumpet sounded from fortified hilltop terraces."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_38",
+        "word": "Aegis",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈiː.dʒɪs/",
+        "trueDefinition": "A mythical goatskin shield or breastplate borne by Zeus and Athena to inspire terror and grant divine protection.",
+        "fakeDefinitions": [
+          "A tall fluted marble column supporting the western portico of an Ionian temple.",
+          "A bronze sacrificial tripod set above a sacred hearth at Mount Olympus.",
+          "An ancient Athenian maritime tax collected to fund coastal watchtowers.",
+          "A braided gold fillet tied around the brow of victorious Olympic runners.",
+          "A warm southerly Aegean wind prized by ancient merchants sailing north.",
+          "A heavy bronze hinge pin fastening the twin oak doors of a citadel."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_39",
+        "word": "Caduceus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kəˈdjuː.si.əs/",
+        "trueDefinition": "A winged herald's staff entwined by two serpents, carried in Greek mythology by the messenger god Hermes.",
+        "fakeDefinitions": [
+          "A carved ivory scroll case used by Roman senators to carry sealed edicts.",
+          "A ceremonial olive-wood wreath laid upon the prow of newly launched galleys.",
+          "A twin-spouted bronze lamp kept burning inside ancient Mediterranean sanctuaries.",
+          "A notched limestone pillar marking distances along imperial military roads.",
+          "A silver voting token dropped into clay urns during Athenian assembly trials.",
+          "A curved brass flute played in pairs during sacred harvest processions."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_40",
+        "word": "Thyrsus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈθɜːr.səs/",
+        "trueDefinition": "A giant fennel staff topped with a pine cone and twined with ivy or vine leaves, carried by followers of Dionysus.",
+        "fakeDefinitions": [
+          "A wide shallow ceramic wine cup painted with dancing satyrs around its base.",
+          "A woven rush basket used to haul freshly crushed grapes from hillside presses.",
+          "A wild Mediterranean laurel crown worn by tragic playwrights at spring festivals.",
+          "A bronze rattle filled with dried chickpeas shaken during nocturnal revels.",
+          "A steep marble amphitheater aisle separating chorus seating from spectators.",
+          "A sweet resin-flavored vintage poured as a libation before theatrical contests."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_41",
+        "word": "Homunculus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/hɒˈmʌŋ.kjʊ.ləs/",
+        "trueDefinition": "A miniature, artificially created human being described in medieval and Renaissance alchemical lore.",
+        "fakeDefinitions": [
+          "A bulbous glass alembic used by apothecaries to distill rosewater over low heat.",
+          "A tiny wax effigy sealed inside a lead jar to preserve herbal extracts.",
+          "A pocket-sized anatomical ivory mannequin carried by traveling Renaissance physicians.",
+          "A minor household steward responsible for tallying candle wax in medieval manors.",
+          "A dwarf variety of mandrake root prized for its pale, forked tubers.",
+          "A mechanical brass figurine mounted inside cathedral clocks to strike the hours."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_42",
+        "word": "Ouroboros",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌʊər.əˈbɒr.əs/",
+        "trueDefinition": "An ancient symbolic emblem depicting a serpent or dragon swallowing its own tail to represent eternal cycles.",
+        "fakeDefinitions": [
+          "A circular subterranean water channel dug beneath Egyptian temples for purification rites.",
+          "A brass planetary dial designed to predict the return of lunar eclipses.",
+          "A spiral limestone staircase winding down inside a coastal lighthouse.",
+          "A braided gold wedding band engraved with continuous Greek key motifs.",
+          "An archaic astronomical treatise detailing the retrograde motion of Saturn.",
+          "A heavy iron wheel turned by oxen to raise well water for desert orchards."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_43",
+        "word": "Dolmen",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdɒl.mən/",
+        "trueDefinition": "A prehistoric megalithic tomb formed by a large flat capstone resting atop two or more upright standing stones.",
+        "fakeDefinitions": [
+          "A hooded woolen mantle fastened with braided cord worn by Breton sailors.",
+          "A wooden waterwheel paddle hollowed to catch swift mountain stream currents.",
+          "A weathered slate sundial embedded flat into a medieval churchyard path.",
+          "A dry-stone shepherd's hut roofed with overlapping slabs of coastal granite.",
+          "A ceremonial bronze axe-head buried at the corner of newly plowed fields.",
+          "A low mossy causeway laid across tidal estuaries in ancient Gaul."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_44",
+        "word": "Menhir",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɛn.hɪər/",
+        "trueDefinition": "A tall, solitary prehistoric standing stone erected vertically into the earth, often aligned with celestial events.",
+        "fakeDefinitions": [
+          "A pointed iron wedge driven into granite ledges by ancient quarrymen.",
+          "A narrow stone chimney stack rising from the gable of a Breton farmhouse.",
+          "A weathered boundary hedge planted with intertwined hawthorn and holly.",
+          "A tall ceramic beacon lamp placed on coastal headlands to guide fishing boats.",
+          "A ceremonial horn goblet banded in hammered pewter used at winter feasts.",
+          "An archaic Celtic calendar notched onto a polished yew staff."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_45",
+        "word": "Cromlech",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkrɒm.lɛk/",
+        "trueDefinition": "A prehistoric circular arrangement of standing stones or megalithic burial chamber found in Britain and Brittany.",
+        "fakeDefinitions": [
+          "A curved bronze sickle forged specifically for harvesting sacred oak mistletoe.",
+          "A hollow stone basin carved into hilltops to collect rainwater for ritual washing.",
+          "A winding sunken lane worn deep into chalk hillsides by centuries of cattle.",
+          "A woven willow coracle plastered with tallow for crossing highland rivers.",
+          "An ancient Welsh harp tuning reserved exclusively for winter funeral elegies.",
+          "A heavy granite quern stone turned by hand to grind roasted barley."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_46",
+        "word": "Augury",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɔː.ɡjʊr.i/",
+        "trueDefinition": "The ancient Roman practice of interpreting divine omens from the flight patterns, calls, and feeding of birds.",
+        "fakeDefinitions": [
+          "A spiral bronze drill used by Roman shipwrights to bore timber peg-holes.",
+          "The official tax archive stored inside the basement of the Temple of Saturn.",
+          "A ritual cleansing bath taken by magistrates before presiding over senate debates.",
+          "The annual census of olive groves conducted across imperial provinces.",
+          "A vaulted brick granary built along military frontiers to store winter wheat.",
+          "The ceremonial smashing of an earthen jar to seal a peace treaty."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_47",
+        "word": "Haruspex",
+        "partOfSpeech": "noun",
+        "pronunciation": "/həˈrʌs.pɛks/",
+        "trueDefinition": "An ancient Etruscan or Roman diviner trained to foretell events by examining the entrails of sacrificed animals.",
+        "fakeDefinitions": [
+          "A senior Roman military surveyor who laid out the square grid of army camps.",
+          "A gilded bronze eagle standard carried at the head of an imperial legion.",
+          "A curved ceremonial knife with a bone hilt used to trim sacred vineyard vines.",
+          "A nighttime town crier who announced lunar phases from temple steps.",
+          "A magistrate charged with inspecting grain weights in public markets.",
+          "A pointed conical felt cap worn by Etruscan chariot drivers during games."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_48",
+        "word": "Scrying",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈskraɪ.ɪŋ/",
+        "trueDefinition": "The divinatory practice of gazing intently into a reflective surface such as water, a mirror, or crystal to perceive visions.",
+        "fakeDefinitions": [
+          "The medieval craft of scratching fine botanical sketches onto blackened copper plates.",
+          "A loud ritual wailing performed by professional mourners along funeral roads.",
+          "The careful sifting of river gravel through horsehair sieves in search of garnets.",
+          "An archaic method of measuring cliff heights using knotted plumb lines.",
+          "The practice of carving protective runes along the undersides of wooden roofs.",
+          "A shrill whistling technique used by medieval falconers to recall stray hawks."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_49",
+        "word": "Oneiromancy",
+        "partOfSpeech": "noun",
+        "pronunciation": "/əˌnaɪ.rəˈmæn.si/",
+        "trueDefinition": "The ancient art of foretelling future events through the symbolic interpretation of dreams.",
+        "fakeDefinitions": [
+          "Divination practiced by listening to the whistling of wind through hollow reeds.",
+          "A Renaissance method of predicting weather from the halo rings around the moon.",
+          "The medieval belief that iron nails driven into oak trees cure chronic insomnia.",
+          "Fortune-telling performed by tossing polished onyx pebbles onto a chalk circle.",
+          "A classical Greek ritual of reciting epic poetry beside a hero's tomb at dusk.",
+          "The study of hidden numerical patterns encoded in ancient marble epitaphs."
+        ],
+        "deckId": "pack_en_mythology"
+      },
+      {
+        "id": "en_myth_50",
+        "word": "Chthonic",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈθɒn.ɪk/",
+        "trueDefinition": "Relating to, dwelling in, or belonging to the underworld and subterranean deities.",
+        "fakeDefinitions": [
+          "Carved out of rough volcanic pumice stone to float on sacred temple pools.",
+          "Spoken exclusively in solemn hushed whispers during eclipse ceremonies.",
+          "Woven from unbleached black sheep wool for winter solstice processions.",
+          "Possessing the mythical power to calm violent coastal storms with a song.",
+          "Engraved with interlocking geometric spirals along the rim of bronze shields.",
+          "Glowing faintly with a pale greenish light in damp limestone caverns."
+        ],
+        "deckId": "pack_en_mythology"
+      }
+    ]
+  }
+}

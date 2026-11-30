@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_en_nautical",
+  "version": 1,
+  "deck": {
+    "id": "pack_en_nautical",
+    "name": "Pirate & Nautical Lore",
+    "description": "Salty sea-captain jargon, obscure ship parts, rigging terms, and high-seas superstitions.",
+    "emoji": "⚓",
+    "accentColorIndex": 4,
+    "isBuiltIn": false,
+    "languageCode": "en",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "en_nau_01",
+        "word": "Scuttlebutt",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈskʌt.əl.bʌt/",
+        "trueDefinition": "A ship's drinking water cask bolted on deck, around which sailors gathered to trade gossip.",
+        "fakeDefinitions": [
+          "A hinged iron trapdoor fitted beneath a galley stove for dumping cold ash into the sea.",
+          "A blunt wooden mallet used to hammer salt-crusted canvas hatches open in winter.",
+          "A small flat-bottomed skiff towed astern to ferry mail between anchored warships.",
+          "A coarse canvas sack filled with wet sand and used to weight down signal flags.",
+          "A brass speaking tube connecting the captain's cabin to the crow's nest lookout.",
+          "A short iron pry bar issued to quartermasters for opening pickled pork barrels."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_02",
+        "word": "Lazarette",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌlæz.əˈrɛt/",
+        "trueDefinition": "A compact storage compartment located in the stern of a ship for provisions, spare gear, or cables.",
+        "fakeDefinitions": [
+          "A narrow brass sighting vane slid onto an octant to measure midday sun angles.",
+          "A silk distress pennant flown upside-down when a vessel runs short of fresh water.",
+          "A small swinging oil lantern hung inside a lifeboat to guide nocturnal rescues.",
+          "A curved bone needle used by sailmakers to mend heavy storm-jib stitching.",
+          "A waterproof oiled-leather pouch worn by naval couriers carrying sealed orders.",
+          "A decorative gilded scroll carved along the quarter galleries of seventeenth-century frigates."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_03",
+        "word": "Deadeye",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdɛd.aɪ/",
+        "trueDefinition": "A round hardwood rigging block pierced with three lanyard holes used to tighten standing shrouds.",
+        "fakeDefinitions": [
+          "A thick glass deck prism set flush into planking to illuminate dark below-deck cabins.",
+          "A sudden windless eddy that forms directly behind a tall cliff during coastal tides.",
+          "A small brass peephole drilled into a captain's cabin door to inspect the watch.",
+          "A superstitious chalk mark drawn on a mast to avert calms in tropical latitudes.",
+          "A corroded iron bolt that snaps silently beneath tarred timber sheathing.",
+          "A lone seabird perched motionless atop a ship's bowsprit before a squall."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_04",
+        "word": "Marlinespike",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɑːr.lɪn.spaɪk/",
+        "trueDefinition": "A tapered, pointed metal or hardwood tool used by sailors to pry apart rope strands when splicing.",
+        "fakeDefinitions": [
+          "A barbed iron harpoon reserved exclusively for landing deep-water swordfish.",
+          "A tall slender lightning rod bolted to the highest tip of a wooden mainmast.",
+          "A narrow steel wedge driven into ship timbers to pry loose rotting hull planks.",
+          "A sharp brass plumb bob hung beside a chart table to gauge a vessel's heel.",
+          "A spiked iron collar clamped around mooring pilings to stop dock rats from boarding.",
+          "A short ceremonial dirk presented to midshipmen upon passing their navigation exam."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_05",
+        "word": "Futtock",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfʌt.ək/",
+        "trueDefinition": "One of the curved middle timber ribs pieced together to form the rounded lower frame of a wooden ship.",
+        "fakeDefinitions": [
+          "A heavy canvas boot smeared with pine pitch worn by sailors scraping wet decks.",
+          "A braided rope mat laid beneath the helm to give helmsmen traction in heavy spray.",
+          "A small brass bell struck every half-hour to mark the turning of the sandglass.",
+          "A wooden toggle pin inserted into a reefing cringle to shorten sail in a gale.",
+          "A stout iron cleat bolted beside the galley door for securing swinging soup kettles.",
+          "A sour hardtack biscuit baked twice in brick ovens for long Arctic voyages."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_06",
+        "word": "Garboard",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɡɑːr.bɔːrd/",
+        "trueDefinition": "The first line of outer hull planking fitted directly alongside a wooden ship's keel.",
+        "fakeDefinitions": [
+          "A hinged wooden shelf folded down in the wardroom to serve officers' meals.",
+          "A painted timber signboard nailed beside a tavern wharf announcing departing packets.",
+          "A protective oak plank lashed across open gunports during severe winter storms.",
+          "A slotted hardwood rack mounted near the stern to keep boarding pikes upright.",
+          "A removable slatted grating placed over cargo holds to ventilate dried spices.",
+          "A weathered tally plank notched daily by whaling crews to record barrels rendered."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_07",
+        "word": "Kedge",
+        "partOfSpeech": "noun",
+        "pronunciation": "/kɛdʒ/",
+        "trueDefinition": "A small, light anchor rowed out ahead of a vessel and dropped so the crew can haul the ship forward.",
+        "fakeDefinitions": [
+          "A wooden wedge hammered beneath cannon carriages to adjust their elevation.",
+          "A stout hemp sling looped around live sheep to hoist them aboard merchantmen.",
+          "A flat iron scraper used to strip dried barnacles from rudder hinges.",
+          "A narrow sheltered notch in a rocky reef barely wide enough for a ship's boat.",
+          "A small copper keg used to store daily rations of lime juice and vinegar.",
+          "A notched wooden ruler used by shipwrights to measure mast taper."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_08",
+        "word": "Taffrail",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtæf.reɪl/",
+        "trueDefinition": "The decorative railing running along the uppermost edge of a sailing ship's stern.",
+        "fakeDefinitions": [
+          "A heavy greased timber slide used to launch wooden vessels down a shipyard slipway.",
+          "A narrow iron track bolted across a warship's deck to pivot a swivel cannon.",
+          "A braided cotton trim sewn along the collars of nineteenth-century naval uniforms.",
+          "A slim brass handrail mounted beside steep companionway ladders below decks.",
+          "A long floating boom of chained logs towed around harbors to block smuggling skiffs.",
+          "A wooden fence erected along seaside cliffs to guide coastguard patrols in fog."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_09",
+        "word": "Binnacle",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbɪn.ə.kəl/",
+        "trueDefinition": "A waist-high protective stand mounted near a ship's helm that houses and illuminates the compass.",
+        "fakeDefinitions": [
+          "A twin-lensed brass telescope fitted with smoked glass for sighting into bright glare.",
+          "A small salted shellfish that clusters beneath copper-sheathed rudders in warm seas.",
+          "A hanging wicker birdcage kept in naval sickbays to warn of stale air below decks.",
+          "A pair of iron shackles locked around an anchor chain to prevent accidental slipping.",
+          "A leather-bound logbook kept exclusively by harbor pilots for recording tidal depths.",
+          "A copper funnel used to pour whale oil cleanly into swinging cabin lamps."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_10",
+        "word": "Scupper",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈskʌp.ər/",
+        "trueDefinition": "A drainage opening cut through a ship's side wall at deck level to let shipped seawater flow overboard.",
+        "fakeDefinitions": [
+          "A long-handled copper dipper used to ladle boiling pitch into caulking kettles.",
+          "A nimble harbor tugboat hired to guide square-riggers through narrow river bends.",
+          "A heavy canvas chute rigged down a hatchway to funnel fresh breeze into lower berths.",
+          "A flat-bladed oar kept lashed beneath a lifeboat bench for steering in heavy surf.",
+          "A notched iron bracket mounted on masts to catch falling rigging blocks.",
+          "A seasoned deckhand assigned to inspect coiled hawsers for mildew after rain."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_11",
+        "word": "Belay",
+        "partOfSpeech": "verb",
+        "pronunciation": "/bɪˈleɪ/",
+        "trueDefinition": "To secure a running rope by winding it tightly around a pin or cleat, or to cancel a spoken order.",
+        "fakeDefinitions": [
+          "To coat freshly sewn canvas sails with melted tallow to keep them supple in frost.",
+          "To heave a ship's boat halfway up onto a pebble beach above the evening tide.",
+          "To signal a passing convoy at night by shuttering a red lantern three times.",
+          "To trim the ragged hemp ends of an anchor cable with a hot iron knife.",
+          "To inspect a merchant ship's bill of lading before granting harbor clearance.",
+          "To anchor a vessel temporarily in shallow mud flats while awaiting a favorable current."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_12",
+        "word": "Luff",
+        "partOfSpeech": "verb",
+        "pronunciation": "/lʌf/",
+        "trueDefinition": "To steer a sailing vessel closer into the wind until the forward edge of the sail begins to flap.",
+        "fakeDefinitions": [
+          "To scrub salt rime off brass compass bezels using crushed chalk and lemon peel.",
+          "To lower a heavy spar slowly to the deck using a pair of pulley tackles.",
+          "To splice two frayed mooring lines together with an interlocking short knot.",
+          "To rock a stranded skiff rhythmically from side to side until it frees from sand.",
+          "To stow damp hammock bedding neatly inside painted canvas nettings at dawn.",
+          "To whistle softly toward the horizon in the superstitious hope of summoning a breeze."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_13",
+        "word": "Bollard",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbɒl.ərd/",
+        "trueDefinition": "A stout, short vertical post on a wharf or ship's deck around which heavy mooring lines are tied.",
+        "fakeDefinitions": [
+          "A round lead weight sewn into the lower corners of naval signal flags.",
+          "A curved wooden fender slung over a ship's side to cushion impacts against stone quays.",
+          "A thick wool watch-coat fitted with horn toggles instead of brass buttons.",
+          "A wide-brimmed oiled canvas hat designed to channel rainwater off a helmsman's neck.",
+          "A heavy bronze bell buoy moored over submerged rocks outside foggy ports.",
+          "A small triangular sail rigged between the bowsprit and the foremast stay."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_14",
+        "word": "Gimbals",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɡɪm.bəlz/",
+        "trueDefinition": "Pivoted concentric rings that allow a ship's compass, lamp, or stove to stay level even when the hull pitches and rolls.",
+        "fakeDefinitions": [
+          "Small curved iron hooks hammered into overhead beams to sling sailors' hammocks.",
+          "Copper drainage valves fitted beneath wooden lifeboats to empty trapped rainwater.",
+          "Braided leather wrist-loops attached to boarding cutlasses to prevent dropping them.",
+          "Paired wooden rollers set into a wharf edge to ease the hauling of fishing nets.",
+          "Miniature brass gears inside a ship's chronometer that compensate for ocean humidity.",
+          "Decorative gilded knobs bolted to the outer spokes of a sailing ship's steering wheel."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_15",
+        "word": "Hawsehole",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhɔːz.hoʊl/",
+        "trueDefinition": "A reinforced, iron-lined opening in a ship's bow through which the anchor cable passes.",
+        "fakeDefinitions": [
+          "A small circular porthole cut into the captain's stern cabin for sighting trailing ships.",
+          "A sunken stone dock gate flooded at high tide to float timber hulls for repair.",
+          "A narrow slot in a masthead pulley block through which halyard lines are threaded.",
+          "A secret smuggling compartment built behind the false paneling of a cargo hold.",
+          "A deep sheltered tidal pool where sailors washed salt-stiffened canvas clothes.",
+          "A notched timber vent built into powder magazines to prevent dampness."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_16",
+        "word": "Hawser",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhɔː.zər/",
+        "trueDefinition": "A thick, heavy rope or steel cable used for mooring, warping, or towing large vessels.",
+        "fakeDefinitions": [
+          "A seasoned harbor watchman hired to tally cargo crates unloaded after dark.",
+          "A heavy brass megaphone used by captains to shout orders above gale-force winds.",
+          "A stout iron winch handle turned by two sailors to tighten standing rigging.",
+          "A wide shallow barge propelled by poles to bring fresh water barrels out to anchored ships.",
+          "A curved wooden shoulder yoke worn by dockworkers carrying coils of wet hemp.",
+          "A waterproof tarpaulin lashed over spare spars stowed amidships."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_17",
+        "word": "Capstan",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkæp.stən/",
+        "trueDefinition": "A vertical revolving barrel turned by sailors pushing long wooden bars to haul heavy anchors or sails.",
+        "fakeDefinitions": [
+          "A senior warrant officer responsible for issuing rum rations and weighing salted beef.",
+          "A brass navigational divider with three legs used to triangulate coastal headlands.",
+          "A protective canvas hood lashed over a ship's wheel when anchored in port.",
+          "A tall stone beacon tower topped with an iron basket for burning coal at night.",
+          "A reinforced oak bulkhead separating the crew's forecastle from the powder store.",
+          "A traditional sea shanty sung strictly while scrubbing decks on Sunday mornings."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_18",
+        "word": "Windlass",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈwɪnd.ləs/",
+        "trueDefinition": "A horizontal winch barrel mounted near a ship's bow for raising and paying out heavy anchor chains.",
+        "fakeDefinitions": [
+          "A delicate silk ribbon tied to a ship's shroud to indicate the slightest shift in breeze.",
+          "An eerie dead calm that descends abruptly over northern seas just before thick fog.",
+          "A curved brass baffle fitted around deck lanterns to keep gale gusts from snuffing the flame.",
+          "A small folding weatherglass hung in the chartroom to forecast dropping barometric pressure.",
+          "A light canvas storm-sail hoisted solely to steady a vessel's bow during hurricanes.",
+          "A wooden wind-scoop wedged into open portholes to pull cool air into lower cabins."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_19",
+        "word": "Ratline",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈræt.lɪn/",
+        "trueDefinition": "One of the short horizontal ropes tied across a ship's vertical shrouds to form ladders for climbing the masts.",
+        "fakeDefinitions": [
+          "A tarred hemp cord strung across cargo hatches to deter vermin from reaching biscuit casks.",
+          "A thin painted stripe along a ship's waterline indicating maximum safe cargo weight.",
+          "A knotted emergency rope trailed astern so a sailor washed overboard can grab hold.",
+          "A narrow strip of copper sheathing nailed along a vessel's keel to block shipworms.",
+          "A coiled length of fine twine kept in a sailmaker's palm bag for emergency repairs.",
+          "A coastal smuggling route charted closely around rocky coves at dead low tide."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_20",
+        "word": "Bowsprit",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbaʊ.sprɪt/",
+        "trueDefinition": "A stout wooden spar extending forward at an angle from a sailing ship's prow to support headsails.",
+        "fakeDefinitions": [
+          "A carved wooden figurehead bolted beneath the prow to bring luck on long voyages.",
+          "A narrow burst of white sea spray thrown sideways when a clipper cuts steep chop.",
+          "A curved iron anchor fluke designed to dig rapidly into soft muddy harbor floors.",
+          "A small triangular pennant flown at the front mast when a harbor pilot is aboard.",
+          "A reinforced oak knee joining the forward deck beams to the curved stempost.",
+          "A junior deck boy stationed at the very front of a vessel to watch for floating ice."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_21",
+        "word": "Cathead",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkæt.hɛd/",
+        "trueDefinition": "A heavy timber beam projecting outward over a ship's bow used to hoist and secure the anchor clear of the hull.",
+        "fakeDefinitions": [
+          "A decorative brass finial cast in the likeness of a snarling lion atop a ship's bell.",
+          "A nimble nine-tailed whip kept locked in the bosun's locker for naval discipline.",
+          "A sudden swirling downdraft that strikes sails violently near steep coastal cliffs.",
+          "A curved wooden cleat shaped like twin ears for belaying jib sheets quickly.",
+          "A small padded lookout platform lashed high above the foremast crosstrees.",
+          "A seasoned ship's tabby prized for keeping cargo holds free of grain-eating rodents."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_22",
+        "word": "Davit",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdæv.ɪt/",
+        "trueDefinition": "A curved, crane-like metal or timber arm mounted along a ship's side for hoisting and lowering lifeboats.",
+        "fakeDefinitions": [
+          "A tapered hardwood plug kept handy beside bilge pumps to seal accidental shot holes.",
+          "A small brass oil-can with a long curved spout used to grease rudder pintles.",
+          "A folding chart-room divider calibrated in nautical leagues and fathoms.",
+          "A short iron pin dropped vertically through a mooring chain link to lock it fast.",
+          "A heavy canvas sling wrapped around injured sailors to lift them up through hatches.",
+          "A carved wooden chock nailed onto the deck to keep spare anchors from sliding."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_23",
+        "word": "Fairlead",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈfɛər.liːd/",
+        "trueDefinition": "A smooth metal ring, eye, or guide block mounted on deck to route lines cleanly and prevent chafing.",
+        "fakeDefinitions": [
+          "A steady favoring ocean current that adds two knots to a merchant ship's daily run.",
+          "A bright white navigation light hoisted at the masthead during clear coastal passages.",
+          "A small lead sounding sinker coated in white chalk for charting sandy bays.",
+          "The clear deep-water channel marked between two opposing harbor breakwaters.",
+          "A polite maritime salute dipped with the stern flag when passing an allied flagship.",
+          "An experienced navigator hired to guide unfamiliar vessels through coral archipelagos."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_24",
+        "word": "Gunwale",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɡʌn.əl/",
+        "trueDefinition": "The uppermost edge of a boat's side planking, often reinforced to hold oarlocks or railings.",
+        "fakeDefinitions": [
+          "A thick oak plank bolted inside a warship's lower deck to absorb cannon recoil.",
+          "A dark brackish trench dug beside coastal drydocks to drain bilge water.",
+          "A heavy leather belt fitted with copper powder-horn loops worn by naval gunners.",
+          "A rolling ocean swell so wide that a vessel's deck vanishes completely between crests.",
+          "A brass sighting notch filed onto the barrel of a ship's swivel gun.",
+          "A stout iron ring driven into stone piers for mooring decommissioned naval hulks."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_25",
+        "word": "Bulwark",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbʊl.wərk/",
+        "trueDefinition": "The solid timber or metal side wall extending above a ship's weather deck to shield crew and gear from waves.",
+        "fakeDefinitions": [
+          "A heavy lead ballast ingot stowed lengthwise along the floor of a clipper's hold.",
+          "A wide stone sea-wall reinforced with chained granite blocks at a harbor mouth.",
+          "A reinforced canvas storm-curtain lashed around the helm during freezing gales.",
+          "A stout timber bulkhead separating the ship's powder magazine from the galley.",
+          "An iron-bound oak strongbox bolted beneath the captain's bunk for gold bullion.",
+          "A thick layer of tarred oak planking nailed over a ship's bow for navigating pack ice."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_26",
+        "word": "Coaming",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkoʊ.mɪŋ/",
+        "trueDefinition": "A raised timber or metal rim built around deck hatches and cockpits to stop seawater from flooding below.",
+        "fakeDefinitions": [
+          "The foamy white ribbon of broken water trailing directly behind a ship's rudder.",
+          "The painstaking task of combing out damp hemp fibers before spinning fresh rigging.",
+          "A curved wooden molding carved beneath a sailing ship's stern windows.",
+          "The faint buzzing whine of wind vibrating across tightly stretched stays in a gale.",
+          "A gentle rolling tide that lifts grounded vessels smoothly off muddy shoals.",
+          "A narrow leather strip stitched around canvas sail edges to slow salt fray."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_27",
+        "word": "Transom",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈtræn.səm/",
+        "trueDefinition": "The flat or slightly curved structural surface forming the rear stern wall of a boat or ship.",
+        "fakeDefinitions": [
+          "A brass speaking horn bolted beside the quarterdeck rail to hail passing ships.",
+          "A narrow hinged skylight opened over a ship's messroom during tropical calms.",
+          "A heavy timber beam slung beneath a harbor crane to weigh unloaded spice bales.",
+          "A folding wooden gangplank fitted with cross-cleats for boarding at steep tides.",
+          "A small copper stove vented through the forward deck of a fishing schooner.",
+          "A waterproof parchment roll detailing the exact tonnage and draft of a merchantman."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_28",
+        "word": "Skeg",
+        "partOfSpeech": "noun",
+        "pronunciation": "/skɛɡ/",
+        "trueDefinition": "A vertical structural fin projecting downward from the rear of a keel to aid straight tracking and protect the rudder.",
+        "fakeDefinitions": [
+          "A sharp wooden peg driven into leaky barrel staves during rough ocean passages.",
+          "A crusty rim of dried sea salt left behind on oilskin coats after a storm.",
+          "A notched iron boat-hook used to snag floating buoys in misty harbors.",
+          "A tiny three-cornered sail patched onto a torn mainsail as an emergency repair.",
+          "A narrow wooden cleat nailed inside a dory to brace a rower's heels.",
+          "A sour dark vinegar distilled from spoiled ship's beer and used to scrub decks."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_29",
+        "word": "Keelson",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkiːl.sən/",
+        "trueDefinition": "A massive internal timber bolted lengthwise atop a ship's floor frames directly above the keel to stiffen the hull.",
+        "fakeDefinitions": [
+          "An apprentice shipwright tasked with heating oak planks in long steam boxes.",
+          "A heavy iron chain looped underneath a vessel to scrape clinging seaweed off the bottom.",
+          "A brass pendulum gauge installed in the wardroom to measure maximum roll angle.",
+          "A sheltered mooring basin dug beside a shipyard for launching newly framed hulls.",
+          "A thick woven rope bumper hung vertically down a tugboat's prow.",
+          "The traditional silver coin placed beneath a ship's mainmast step for good fortune."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_30",
+        "word": "Bilge",
+        "partOfSpeech": "noun",
+        "pronunciation": "/bɪldʒ/",
+        "trueDefinition": "The lowest inner cavity of a ship's hull where seepage, rainwater, and stagnant runoff collect.",
+        "fakeDefinitions": [
+          "A wide curved oak barrel with extra iron hoops built for storing ship's gunpowder.",
+          "A sudden heavy swell that strikes a sailing vessel sideways when crossing a harbor bar.",
+          "A thick tarry sludge boiled from pine resin and tallow to waterproof rigging blocks.",
+          "A rounded timber bolster fastened beneath a mast yard to prevent chafing.",
+          "A salty stew of dried peas and pork scraps simmered continuously in the ship's copper.",
+          "A small leather bellows used to pump fresh air into deep timber shipyards."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_31",
+        "word": "Thwart",
+        "partOfSpeech": "noun",
+        "pronunciation": "/θwɔːrt/",
+        "trueDefinition": "A horizontal plank stretching across a rowboat from side to side that serves as a rower's seat and braces the hull.",
+        "fakeDefinitions": [
+          "A diagonal timber strut bolted between a ship's mainmast and the forward hatchway.",
+          "A stubborn cross-current flowing perpendicularly across the entrance to a river estuary.",
+          "A heavy oak locker built into the bow of a whaleboat to hold coiled harpoon line.",
+          "A notched wooden stop wedged against a tiller bar to lock the rudder straight.",
+          "A narrow canvas awning stretched across a gig to shade visiting admirals from sun.",
+          "A brass ring riveted to a ship's rail for securing signal halyards in rough weather."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_32",
+        "word": "Rowlock",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈrɒl.ək/",
+        "trueDefinition": "A U-shaped metal crutch or notch fitted into a boat's gunwale to hold and pivot an oar during rowing.",
+        "fakeDefinitions": [
+          "A heavy brass padlock used to seal a ship's spirit room between daily rum issues.",
+          "A hinged wooden gate in a canal lock operated by hand-cranked iron gears.",
+          "A knotted leather collar bound around an oar blade to keep it from splitting on rocks.",
+          "A small folding iron anchor carried aboard coastal pilot skiffs.",
+          "A rhythmic chanting cadence shouted by coxswains to synchronize exhausted oarsmen.",
+          "A sliding oak bolt used to fasten storm shutters across stern gallery windows."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_33",
+        "word": "Burgee",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈbɜːr.dʒi/",
+        "trueDefinition": "A small triangular or swallow-tailed distinguishing pennant flown by a yacht club or vessel.",
+        "fakeDefinitions": [
+          "A thick boiled oatmeal porridge sweetened with molasses and served on cold watches.",
+          "A flat-bottomed river lighter used to haul coal barrels out to anchored steamships.",
+          "A curved wooden fid carved from lignum vitae for opening tight rope knots.",
+          "A brass harbor token dropped into a customs box to prove anchorage fees were paid.",
+          "A short knitted woolen muffler tucked inside oilskin collars against North Atlantic spray.",
+          "A sudden foamy surge of tidal water rushing up a narrow stone slipway."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_34",
+        "word": "Mizzen",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈmɪz.ən/",
+        "trueDefinition": "The rearmost mast of a three-masted sailing vessel, or the fore-and-aft sail rigged upon it.",
+        "fakeDefinitions": [
+          "A fine clinging coastal drizzle that reduces harbor visibility to half a cable length.",
+          "A small brass compass carried in a pocket watch case by coastal smugglers.",
+          "A narrow strip of leather lashed around a wooden yardarm to stop rigging wear.",
+          "The final spare ration of salt beef opened only when a voyage exceeds six months.",
+          "A lightweight folding anchor grapnel tossed onto rocky reefs by pearl divers.",
+          "A low wooden stool placed beside the binnacle for short helmsmen during rough seas."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_35",
+        "word": "Lateen",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ləˈtiːn/",
+        "trueDefinition": "A large triangular sail suspended diagonally from a long sloping spar, iconic to Mediterranean and Arabian craft.",
+        "fakeDefinitions": [
+          "A gleaming brass deck lamp mounted inside a protective wire cage near the bow.",
+          "A narrow strip of beaten tin nailed over leaking hull seams as an emergency patch.",
+          "A swift two-oared Venetian harbor boat used to deliver customs dispatches.",
+          "A crisp evening sea breeze that carries fishing fleets smoothly back into southern ports.",
+          "A decorative braided fringe hung along the canopy of a ceremonial galley stern.",
+          "A curved bronze hook mounted on wharf cranes for lifting amphora crates."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_36",
+        "word": "Spinnaker",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈspɪn.ə.kər/",
+        "trueDefinition": "A large, lightweight balloon-like sail hoisted ahead of the mast to catch wind when sailing directly downwind.",
+        "fakeDefinitions": [
+          "A rotating brass log-spinner towed astern on a braided line to tally nautical miles.",
+          "A swift harbor swirl formed where opposing river and ocean tides collide.",
+          "A hand-cranked rope-twisting wheel used in naval dockyards to lay heavy cables.",
+          "A slender copper weathervane balanced atop a yacht's masthead to show true wind.",
+          "A tall racing dinghy rigged with dual rudders for maneuvering in tight estuaries.",
+          "A seasoned deckhand skilled at coiling wet halyards rapidly into flat spirals."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_37",
+        "word": "Careen",
+        "partOfSpeech": "verb",
+        "pronunciation": "/kəˈriːn/",
+        "trueDefinition": "To beach a wooden ship and heave it over onto one side so the crew can scrape barnacles and caulk its hull.",
+        "fakeDefinitions": [
+          "To lower a heavy cargo crate gently into a ship's hold using twin block tackles.",
+          "To salute a passing warship by dipping the ensign three times in slow succession.",
+          "To anchor a vessel behind a sheltering sandbar until an approaching hurricane passes.",
+          "To splice a fresh steel thimble cleanly into the end of a frayed mooring hawser.",
+          "To test the salinity of coastal waters using a weighted glass hydrometer.",
+          "To navigate cautiously along an uncharted reef using hand-held sounding poles."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_38",
+        "word": "Broach",
+        "partOfSpeech": "verb",
+        "pronunciation": "/broʊtʃ/",
+        "trueDefinition": "To veer suddenly and uncontrollably broadside to steep following waves while sailing downwind.",
+        "fakeDefinitions": [
+          "To hammer oakum tightly between drying deck planks using a flat-bladed iron.",
+          "To hoist a bright yellow quarantine flag before entering a foreign port.",
+          "To release a heavy anchor chain rapidly by knocking loose its iron stopper pin.",
+          "To carve a ship's name and home port neatly into a gilded teak sternboard.",
+          "To barter spare canvas and pitch with passing whalers on the open ocean.",
+          "To haul a tangled fishing trawl aboard using a steam-powered deck winch."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_39",
+        "word": "Leeward",
+        "partOfSpeech": "adjective",
+        "pronunciation": "/ˈliː.wərd/",
+        "trueDefinition": "Situated on or directed toward the sheltered side away from the direction the wind is blowing.",
+        "fakeDefinitions": [
+          "Lined with thick copper plates to guard wooden hulls against tropical shipworms.",
+          "Anchored too close to shallow rocky shoals during a falling spring tide.",
+          "Rigged with extra storm stays to brace tall masts against polar squalls.",
+          "Adrift without rudder control after a steering chain snaps in heavy swells.",
+          "Stained a deep amber tint from years of pine tar and salt-water exposure.",
+          "Charted exclusively by compass bearings rather than celestial noon sightings."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_40",
+        "word": "Offing",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɒf.ɪŋ/",
+        "trueDefinition": "The deeper, open expanse of sea visible from shore beyond coastal shoals and harbor hazards.",
+        "fakeDefinitions": [
+          "The slack interval of still water between the peak of high tide and the start of ebb.",
+          "A spare set of oiled hemp ropes stowed below decks for emergency mast repairs.",
+          "The official customs fee levied on vessels unloading cargo after sunset.",
+          "A small canvas drop-cloth spread on deck beneath sailors painting overhead spars.",
+          "The sharp wooden cutwater bolted to the very front edge of a wooden ship's bow.",
+          "The brisk evening breeze that sweeps off warm landmasses toward coastal fishing fleets."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_41",
+        "word": "Doldrums",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈdɒl.drəmz/",
+        "trueDefinition": "An equatorial belt of ocean notorious for prolonged dead calms and sudden, erratic, baffling winds.",
+        "fakeDefinitions": [
+          "Hollow wooden signaling drums beaten on foggy merchant ships before brass horns existed.",
+          "Heavy cast-iron counterweights suspended beneath ship's clocks to keep steady time.",
+          "Tiny luminous marine plankton that glow electric blue in a ship's midnight wake.",
+          "A double row of tarred oak kegs lashed along the waist of a whaling bark.",
+          "Slow-moving polar ice floes that drift unexpectedly into North Atlantic shipping lanes.",
+          "The rhythmic muffled groan of swollen oak timbers straining in a long ocean swell."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_42",
+        "word": "Leadline",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈlɛd.laɪn/",
+        "trueDefinition": "A marked sounding rope weighted with a lead sinker cast overboard to gauge water depth and seabed composition.",
+        "fakeDefinitions": [
+          "The foremost rope hauled by the bosun when guiding a tall ship into drydock.",
+          "A waterproof chalk guideline snapped across raw deck planks before cutting joints.",
+          "The primary convoy route plotted by naval admirals across wartime oceans.",
+          "A heavy chain bridle bolted to a lighthouse tender's bow for lifting sunken buoys.",
+          "The brightest horizontal band of light along the horizon indicating approaching clear weather.",
+          "A braided wire fuse run from a warship's bridge to its signal rockets."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_43",
+        "word": "Pelorus",
+        "partOfSpeech": "noun",
+        "pronunciation": "/pɪˈlɔːr.əs/",
+        "trueDefinition": "A compass-like sighting instrument without magnets mounted on deck to take relative bearings of distant landmarks.",
+        "fakeDefinitions": [
+          "A legendary Mediterranean sea monster blamed by ancient sailors for snapping steering oars.",
+          "A long brass speaking trumpet riveted to the bridge wing of nineteenth-century steamers.",
+          "A heavy stone mooring weight carved with a central eye for tying wooden galleys.",
+          "A pale luminous ring visible around the masthead during electrically charged squalls.",
+          "A small triangular storm-jib woven from double-weight flax canvas.",
+          "A curved wooden gauge used by coopers to inspect the tightness of naval water casks."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_44",
+        "word": "Bosun",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈboʊ.sən/",
+        "trueDefinition": "A senior petty officer in charge of a ship's hull upkeep, rigging, anchors, canvas, and deck crew.",
+        "fakeDefinitions": [
+          "A curved silver whistle blown strictly to signal the end of a harbor quarantine.",
+          "A stout wooden mallet used to drive oak treenails cleanly into hull frames.",
+          "A small flat-bottomed tender carried upside-down atop a schooner's main hatch.",
+          "A thick brass lantern fitted with red glass panels mounted on a ship's port side.",
+          "A seasoned wharf pilot authorized to inspect wooden hulls for marine borers.",
+          "A coarse salted biscuit baked with caraway seeds for royal navy officers."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_45",
+        "word": "Coxswain",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈkɒk.sən/",
+        "trueDefinition": "The crew member responsible for steering a ship's boat or racing shell and commanding its oarsmen.",
+        "fakeDefinitions": [
+          "A carved wooden weather-cock mounted atop a coastal harbormaster's boathouse.",
+          "A senior gunner's mate tasked with drying damp cannon powder on sunny decks.",
+          "A heavy brass hinge fastening a wooden rudder cleanly to a ship's sternpost.",
+          "A coastal fisherman who specializes in dredging deep oyster beds during winter.",
+          "A small swinging hammock slung exclusively for a ship's junior apprentice boys.",
+          "A curved timber cleat bolted beside the anchor windlass to snub running chains."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_46",
+        "word": "Supercargo",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˌsuː.pərˈkɑːr.ɡoʊ/",
+        "trueDefinition": "A merchant's representative aboard a trading ship who oversees the cargo and negotiates sales and purchases in port.",
+        "fakeDefinitions": [
+          "Emergency deck freight lashed atop hatch covers once a vessel's lower hold is full.",
+          "A heavily reinforced crane barge hired to hoist steam boilers into ship hulls.",
+          "A tax surcharge collected by colonial ports on exotic silk and porcelain shipments.",
+          "A double-walled timber crate lined with sheet zinc to keep tea dry on long voyages.",
+          "A specially chartered fast clipper hired to carry perishable fruit before winter.",
+          "A spare set of iron ballast blocks shifted forward to trim an unevenly loaded ship."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_47",
+        "word": "Scrimshaw",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈskrɪm.ʃɔː/",
+        "trueDefinition": "Intricate decorative carving and ink-rubbed engraving crafted by sailors on whale teeth, baleen, or bone.",
+        "fakeDefinitions": [
+          "A hasty rough splice made in torn sails using tarred twine during a heavy gale.",
+          "A bitter stew of salted cod scraps and crumbled hardtack served on stormy nights.",
+          "A ragged fringe of frayed canvas hanging from an old jib worn thin by trade winds.",
+          "A quiet card game played by off-duty watchmen using bone chips instead of coins.",
+          "A lightweight folding wooden easel clamped onto a ship's rail by naval cartographers.",
+          "A shimmering band of sea foam that drifts ashore ahead of an autumn hurricane."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_48",
+        "word": "Oakum",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈoʊ.kəm/",
+        "trueDefinition": "Loose, tarred hemp fiber picked apart from old ropes and hammered between wooden hull planks to seal leaks.",
+        "fakeDefinitions": [
+          "A dark amber varnish distilled from boiled oak galls and linseed oil for cabin paneling.",
+          "A heavy mallet carved from seasoned white oak used to strike caulking chisels.",
+          "A thick salty fog that clings to wooded estuaries along the English Channel.",
+          "A sweet dark molasses ration stirred into hot water for sailors on cold night watches.",
+          "A curved iron grappling hook thrown across deck railings during naval boarding actions.",
+          "A woven wicker basket used by dockside chandlers to deliver fresh bread to anchored ships."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_49",
+        "word": "Holystone",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈhoʊ.li.stoʊn/",
+        "trueDefinition": "A soft sandstone block scrubbed back and forth across wooden ship decks by kneeling sailors to scour them white.",
+        "fakeDefinitions": [
+          "A smooth round beach pebble carried in a sailor's pocket as a talisman against drowning.",
+          "A carved granite mooring ring embedded beside medieval monastic river quays.",
+          "A porous volcanic ballast rock prized for absorbing dampness inside wooden bilges.",
+          "A small chalk tablet used by navigators to mark temporary bearings on slate boards.",
+          "A sacred coastal rock formation charted as a crucial landmark by Mediterranean mariners.",
+          "A heavy whetstone mounted inside a brass trough for sharpening boarding cutlasses."
+        ],
+        "deckId": "pack_en_nautical"
+      },
+      {
+        "id": "en_nau_50",
+        "word": "Grogram",
+        "partOfSpeech": "noun",
+        "pronunciation": "/ˈɡrɒɡ.rəm/",
+        "trueDefinition": "A coarse, stiff fabric woven of silk, mohair, and wool and stiffened with gum, famed for inspiring the nickname 'Old Grog'.",
+        "fakeDefinitions": [
+          "A small pewter measuring cup holding exactly one-quarter pint of watered naval rum.",
+          "A grumbling superstition among deckhands that whistling in the galley ruins the wind.",
+          "A heavy tarred canvas hood pulled over deck hatches during tropical downpours.",
+          "A spiced ginger biscuit soaked in warm ale to cure seasickness among new recruits.",
+          "A notched wooden tally stick used by pursers to track each sailor's monthly tobacco debt.",
+          "A rusty iron anchor shackle jammed tight by years of salt corrosion."
+        ],
+        "deckId": "pack_en_nautical"
+      }
+    ]
+  }
+}

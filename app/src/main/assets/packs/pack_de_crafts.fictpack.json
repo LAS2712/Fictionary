@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack_de_crafts",
+  "version": 1,
+  "deck": {
+    "id": "pack_de_crafts",
+    "name": "Zunft, Handwerk & Baukunst",
+    "description": "Alte Berufe, seltsame Werkzeuge, Zunftbräuche und geheimnisvolle Bauteile.",
+    "emoji": "🔨",
+    "accentColorIndex": 0,
+    "isBuiltIn": false,
+    "languageCode": "de",
+    "source": "DOWNLOADED",
+    "packVersion": 1,
+    "words": [
+      {
+        "id": "de_crf_01",
+        "word": "Böttcher",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈbœtçɐ/",
+        "trueDefinition": "Ein traditioneller Handwerker, der hölzerne Fässer, Bottiche und Eimer aus gebogenen Dauben herstellt.",
+        "fakeDefinitions": [
+          "Ein alter Facharbeiter in Ziegeleien, der nassen Ton mit den Füßen geschmeidig stampfte.",
+          "Ein städtischer Handwerker, der lederne Botentaschen und Sattelriemen für die Post nähte.",
+          "Ein Gehilfe auf Baustellen, der frischen Kalkmörtel in hölzernen Trögen anrührte.",
+          "Ein spezialisierter Schmied, der ausschließlich die eisernen Beschläge für schwere Kirchentore fertigte.",
+          "Ein fahrender Schleifer, der auf Wochenmärkten stumpfe Beile und Hackmesser schärfte.",
+          "Ein junger Geselle, der bei Dacharbeiten Ziegel in einem Tragekorb die Leiter hinauftrug."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_02",
+        "word": "Stellmacher",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃtɛlˌmaxɐ/",
+        "trueDefinition": "Ein historischer Handwerker, der hölzerne Räder, Wagen, Kutschen und landwirtschaftliche Geräte aus Holz baute.",
+        "fakeDefinitions": [
+          "Ein spezialisierter Zimmermann, der vor dem Hausbau das hölzerne Baugerüst errichtete.",
+          "Ein Beamter der Handwerkszunft, der wandernden Gesellen freie Arbeitsstellen vermittelte.",
+          "Ein Uhrmacher, der ausschließlich große mechanische Turmuhren nach der Sonne einstellte.",
+          "Ein Kunsttischler, der prunkvolle Bettgestelle aus geschnitztem Nussbaumholz anfertigte.",
+          "Ein Mitarbeiter in der Weberei, der die tausenden Kettfäden auf dem Webstuhl ausrichtete.",
+          "Ein Steinmetz, der für historische Brücken die schrägen Widerlager aus Granit behaute."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_03",
+        "word": "Kürschner",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkʏʁʃnɐ/",
+        "trueDefinition": "Ein Handwerker, der gegerbte Tierfelle zuschneidet und zu Pelzmänteln, Mützen, Kragen oder Decken verarbeitet.",
+        "fakeDefinitions": [
+          "Ein Kunsthandwerker, der getrocknete Kirschholzspäne zu feinen Zierkörben flocht.",
+          "Ein historischer Brauer, der besonders dunkles Malz über offenem Obstholz röstete.",
+          "Ein feiner Metallstecher, der Wappen und Initialen in silberne Siegelringe gravierte.",
+          "Ein Dachdecker, der schmale Holzlatten für steile Kirchturmdächer zurechtsägte.",
+          "Ein spezialisierter Buchbinder, der wertvolle Chroniken mit messingnen Eckschließen versah.",
+          "Ein Steinbildhauer, der runde Schlusssteine für gotische Gewölbedecken anfertigte."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_04",
+        "word": "Posamentierer",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/pozamɛnˈtiːʁɐ/",
+        "trueDefinition": "Ein Kunsthandwerker, der kunstvolle Borten, Quasten, Kordeln, Fransen und Zierknöpfe herstellt.",
+        "fakeDefinitions": [
+          "Ein Fachmann in herrschaftlichen Schlössern, der Gemälde und Büsten exakt ausrichtete.",
+          "Ein Handwerker, der feinen Marmormörtel für barocke Treppenhäuser anmischte.",
+          "Ein spezialisierter Orgelbauer, der die großen hölzernen Posaunenpfeifen abstimmte.",
+          "Ein Steinsetzer, der bunte Mosaikmuster in das Kopfsteinpflaster von Marktplätzen legte.",
+          "Ein Vermesser, der vor Beginn eines Neubaus die Grundstücksecken mit Holzpflöcken absteckte.",
+          "Ein Polsterer, der ausschließlich prächtige Kutschsitze mit Pferdehaar ausstopfte."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_05",
+        "word": "Köhler",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkøːlɐ/",
+        "trueDefinition": "Ein früherer Waldhandwerker, der in langsam schwelenden, mit Erde abgedeckten Meilern Holzkohle herstellte.",
+        "fakeDefinitions": [
+          "Ein Bergmann, der in flachen Stollen mit der Hacke schwarze Steinkohle abbaute.",
+          "Ein Kesselschmied, der große kupferne Kühlspiralen für Schnapsbrennereien lötete.",
+          "Ein Vorarbeiter in einer Glasbläserei, der das langsame Abkühlen der Gläser überwachte.",
+          "Ein Steinmetz, der geschwungene Hohlkehlen in Sandsteingesimse meißelte.",
+          "Ein Fuhrmann, der im Winter schwere Kohlesäcke an städtische Schmieden lieferte.",
+          "Ein Holzfäller, der abgestorbene Baumstümpfe aus dem Waldboden rodete."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_06",
+        "word": "Modistin",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/moˈdɪstɪn/",
+        "trueDefinition": "Eine ausgebildete Handwerkerin, die Damenhüte, feine Kopfbedeckungen und passenden Hutschmuck entwirft und fertigt.",
+        "fakeDefinitions": [
+          "Eine Zeichnerin in einer Textilfabrik, die kleinteilige Webmuster auf Millimeterpapier übertrug.",
+          "Eine erfahrene Kunststopferin, die kostbare seidene Wandteppiche unsichtbar ausbesserte.",
+          "Eine Handwerkerin, die für Architekten winzige maßstabsgetreue Häusermodelle aus Lindenholz baute.",
+          "Eine Porzellanmalerin, die zarte Blumenränder von Hand auf Kaffeetassen auftrug.",
+          "Eine spezialisierte Schneiderin, die ausschließlich historische Kostüme für Stadttheater anfertigte.",
+          "Eine Färberin, die neue Farbnuancen aus heimischen Pflanzenwurzeln anmischte."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_07",
+        "word": "Hafner",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhaːfnɐ/",
+        "trueDefinition": "Eine süddeutsche und österreichische Bezeichnung für einen Töpfer sowie einen Handwerker, der Kachelöfen setzt.",
+        "fakeDefinitions": [
+          "Ein erfahrener Zimmerer, der hölzerne Anlegestege und Dalben in Binnenhäfen baute.",
+          "Ein Müller, der sich auf das Entspelzen und Mahlen von Hafer spezialisiert hatte.",
+          "Ein Schmied, der schwere eiserne Haken und Beschläge für Scheunentore herstellte.",
+          "Ein Seiler, der besonders dicke Hanftaue zum Vertäuen großer Flusskähne drehte.",
+          "Ein Vorarbeiter in einer Brauerei, der die großen kupfernen Maischebottiche reinigte.",
+          "Ein Steinmetz, der runde Mühlsteine aus hartem Basalt mit feinen Rillen versah."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_08",
+        "word": "Spengler",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃpɛŋlɐ/",
+        "trueDefinition": "Ein vor allem im Süden und in Österreich gebräuchlicher Berufsname für einen Handwerker, der Bleche für Dächer und Rinnen verarbeitet.",
+        "fakeDefinitions": [
+          "Ein Goldschmied, der filigrane Metallspangen und Haarreifen aus Silber schmiedete.",
+          "Ein Arbeiter im Steinbruch, der große Granitblöcke mit Schwarzpulver aus der Felswand löste.",
+          "Ein Holzhandwerker, der dünne Holzschindeln aus Lärchenholz für Almhütten spaltete.",
+          "Ein Schuhmacher, der alte Lederschuhe mit neuen metallenen Schnallen versah.",
+          "Ein Spezialist für das Verspannen großer Leinwände auf hölzerne Keilrahmen.",
+          "Ein Uhrmacher, der die winzigen Spiralfedern für Taschenuhren aus Stahl zog."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_09",
+        "word": "Flaschner",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈflaʃnɐ/",
+        "trueDefinition": "Die vor allem in Südwestdeutschland übliche Berufsbezeichnung für einen Klempner und Blechbearbeiter.",
+        "fakeDefinitions": [
+          "Ein Glasbläser, der in Waldglashütten mundgeblasene Weinflaschen aus grünem Glas formte.",
+          "Ein Handwerker, der bauchige Glasballons zum Schutz mit feinen Weidenruten umflocht.",
+          "Ein Mechaniker, der schwere Flaschenzüge aus Eisen für Hafenkräne und Mühlen wartete.",
+          "Ein Korkschneider, der passende Naturkorken für Apotheker- und Weinflaschen zuschneidet.",
+          "Ein Zinngießer, der flache Feldflaschen aus Zinn für Reisende und Fuhrleute goss.",
+          "Ein Kellermeister, der frisch abgefüllte Weinflaschen mit heißem Wachs versiegelte."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_10",
+        "word": "Fassmaler",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfasˌmaːlɐ/",
+        "trueDefinition": "Ein spezialisierter Kunsthandwerker, der geschnitzte Holzskulpturen und Altäre farbig bemalt und mit Blattgold versieht.",
+        "fakeDefinitions": [
+          "Ein Dekorationsmaler, der große Weinfässer in Ratskellern mit Sprüchen und Reben verzierte.",
+          "Ein Anstreicher, der Hausfassaden in Altstädten mit aufgemalten Fensterrahmen versah.",
+          "Ein Schriftenmaler, der hölzerne Zunftschilder für Handwerksbetriebe vergoldete.",
+          "Ein Böttchergehilfe, der fertige Bierfässer von innen mit heißem Brauerpech auskleidete.",
+          "Ein Restaurator, der alte Ölgemälde reinigt und fehlende Farbstellen im Hintergrund ergänzt.",
+          "Ein Schildermaler, der bunt bemalte Meilensteine entlang historischer Poststraßen gestaltete."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_11",
+        "word": "Kesselflicker",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkɛsl̩ˌflɪkɐ/",
+        "trueDefinition": "Ein früherer umherziehender Handwerker, der löchrige Töpfe, Pfannen und Kupferkessel mit Nieten und Lot ausbesserte.",
+        "fakeDefinitions": [
+          "Ein städtischer Heizer, der die riesigen Dampfkessel früher Textilfabriken überwachte.",
+          "Ein besonders geschickter Maurer, der rissige Kachelöfen von innen neu verfugte.",
+          "Ein Brauereigehilfe, der nach jedem Sud die kupferne Braupfanne blitzblank scheuerte.",
+          "Ein fahrender Musikant, der auf Märkten zwei kleine Kupferpauken schlug.",
+          "Ein Schmied, der alte Pferdehufeisen einschmolz und zu einfachen Nägeln verarbeitete.",
+          "Ein Vorarbeiter in der Gerberei, der die großen hölzernen Farbkessel abdichtete."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_12",
+        "word": "Drahtzieher",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdʁaːtˌt͡siːɐ/",
+        "trueDefinition": "Ursprünglich ein Metallhandwerker, der glühende oder kalte Metallstäbe durch immer engere Zieheisen zu dünnem Draht zog.",
+        "fakeDefinitions": [
+          "Ein Elektromonteur der Frühzeit, der die ersten Telegrafenleitungen über Holzmasten spannte.",
+          "Ein Kunstschmied, der filigrane Vogelkäfige und Lampenschirme aus Eisendraht bog.",
+          "Ein Zangenwerkzeug mit langer Spitze zum Herausziehen verbogener Nägel aus Fachwerkbalken.",
+          "Ein Gehilfe im Puppentheater, der von einer Brücke über der Bühne die Marionetten führte.",
+          "Ein Bauarbeiter, der vor dem Betonieren schwere Stahlmatten auf der Baustelle verknüpfte.",
+          "Ein Goldschmied, der dünne Goldketten Glied für Glied unter dem Vergrößerungsglas lötete."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_13",
+        "word": "Gerber",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡɛʁbɐ/",
+        "trueDefinition": "Ein Handwerker, der rohe Tierhäute durch Einlegen in pflanzliche oder mineralische Bäder zu haltbarem Leder verarbeitet.",
+        "fakeDefinitions": [
+          "Ein traditioneller Kornmüller, der Getreidegarben auf dem Hof mit dem Dreschflegel ausdrosch.",
+          "Ein Färbermeister, der feine Leinenstoffe in warmen Bottichen tiefgelb einfärbte.",
+          "Ein Zimmermann, der lange Balken an den Enden schräg absägte, um sie zusammenzufügen.",
+          "Ein Werkstoffprüfer der Zunft, der neue Werkzeuge auf ihre Härte und Biegsamkeit testete.",
+          "Ein Steinmetz, der raue Sandsteinblöcke mit dem Zahneisen gleichmäßig glättete.",
+          "Ein Hutmacher, der rohe Hasenhaare in heißem Dampf zu festem Hutfilz verarbeitete."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_14",
+        "word": "Seiler",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzaɪ̯lɐ/",
+        "trueDefinition": "Ein Handwerker, der aus Hanf, Flachs oder anderen Fasern auf langen Bahnen Seile, Taue, Netze und Stricke dreht.",
+        "fakeDefinitions": [
+          "Ein waghalsiger Dachdecker, der hohe Kirchturmspitzen ausschließlich am Sicherungsseil bestieg.",
+          "Ein Schiffbauer, der die hohen hölzernen Masten und Segelstangen von Handelsschiffen fertigte.",
+          "Ein Brunnenbauer, der hölzerne Seilwinden über tiefen Dorfbrunnen montierte.",
+          "Ein Messerschmied, der feine Zugsägen für die Forstarbeit schärfte und schränkte.",
+          "Ein Sattler, der besonders schmale Lederzügel für herrschaftliche Reitpferde flocht.",
+          "Ein Maurer, der mit einem langen Senkblei die genaue Senkrechte hoher Wände prüfte."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_15",
+        "word": "Walz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/valt͡s/",
+        "trueDefinition": "Die traditionelle, meist drei Jahre und einen Tag dauernde Wanderschaft junger Handwerksgesellen nach der Lehre.",
+        "fakeDefinitions": [
+          "Eine schwere steinerne Rolle, mit der Pflasterer neu verlegtes Kopfsteinpflaster ebneten.",
+          "Ein rundes Holzwerkzeug zum gleichmäßigen Auftragen von Druckerschwärze in alten Druckereien.",
+          "Der feierliche erste Tanz eines frisch ernannten Handwerksmeisters auf dem Zunftball.",
+          "Eine gewölbte Dachform ohne scharfen First bei historischen Scheunen und Gutshöfen.",
+          "Eine Maschine in der Metallwerkstatt zum Biegen flacher Kupferbleche zu runden Regenrohren.",
+          "Ein altes Längenmaß der Zimmerleute, das dem Umfang eines ausgewachsenen Eichenstamms entsprach."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_16",
+        "word": "Tippelei",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/tɪpəˈlaɪ̯/",
+        "trueDefinition": "Die zünftige Bezeichnung für die Wanderschaft der Handwerksgesellen zu Fuß von Werkstatt zu Werkstatt.",
+        "fakeDefinitions": [
+          "Das äußerst geduldige Einschlagen winziger Ziernägel in das Leder antiker Polsterstühle.",
+          "Eine kleine Werkstatt, in der früher hölzerne Drucklettern von Hand geschnitzt wurden.",
+          "Das feine Verzieren von Bauernmöbeln mit tausenden kleinen aufgetupften Farbpunkten.",
+          "Eine langwierige Prüfung, bei der angehende Maurer Hunderte von Ziegeln nach Klang sortierten.",
+          "Das wiederholte leichte Klopfen mit dem Hammer, um lockere Dachschiefer aufzuspüren.",
+          "Ein altes Handwerkerspiel mit kleinen Eisenstiften, das abends in der Gesellenherberge gespielt wurde."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_17",
+        "word": "Kluft",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/klʊft/",
+        "trueDefinition": "Die traditionelle, robuste Arbeits- und Wanderkleidung zünftiger Handwerksgesellen aus schwerem Cord oder Deutschleder.",
+        "fakeDefinitions": [
+          "Ein gefährlicher tiefer Riss in einem tragenden Eichenbalken durch zu schnelles Trocknen.",
+          "Eine schmale Luftfuge zwischen zwei aneinandergebauten Stadthäusern zum Brandschutz.",
+          "Ein tiefer, schmaler Schacht in einem mittelalterlichen Steinbruch zum Abbauen von Schiefer.",
+          "Ein gabelförmiges Holzwerkzeug zum Spalten langer Weidenruten für die Korbflechterei.",
+          "Der vorgeschriebene Mindestabstand zwischen zwei Werkstätten derselben Zunft in einer Stadt.",
+          "Eine tiefe Aussparung in einem Türpfosten zur Aufnahme eines schweren Eisenschlosses."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_18",
+        "word": "Ehrbarkeit",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈeːɐ̯baːɐ̯ˌkaɪ̯t/",
+        "trueDefinition": "Die charakteristische Krawatte oder Halsbinde der Handwerksgesellen auf der Walz, deren Farbe die Zunft anzeigt.",
+        "fakeDefinitions": [
+          "Ein feierliches Holzbrett an der Werkstattwand mit den Namen aller früheren Lehrmeister.",
+          "Die schriftliche Bescheinigung einer Stadt, dass ein Geselle seine Schulden beglichen hat.",
+          "Ein silberner Trinkpokal, aus dem jeder neue Meister bei seiner Aufnahme einen Schluck trinkt.",
+          "Ein traditioneller Eid, mit dem Zimmerleute die Tragfähigkeit eines Dachstuhls verbürgten.",
+          "Die höchste Auszeichnung einer Zunft für ein fehlerfrei gearbeitetes Meisterstück.",
+          "Ein besonderer Ehrenplatz am Kopfende der langen Tafel in der Gesellenherberge."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_19",
+        "word": "Zunftlade",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡sʊnftˌlaːdə/",
+        "trueDefinition": "Eine kunstvoll gearbeitete, oft mehrfach verschließbare Truhe, in der eine Zunft ihre Urkunden, Siegel und Kasse verwahrte.",
+        "fakeDefinitions": [
+          "Ein fester Holzkasten mit Griffen, in dem ein Meister seine wertvollsten Werkzeuge zur Baustelle trug.",
+          "Eine kleine Verkaufsbude vor dem Rathaus, in der nur geprüfte Zunftmitglieder Waren anbieten durften.",
+          "Ein ausziehbares Fach unter einer Hobelbank zum geordneten Aufbewahren kleiner Stemmeisen.",
+          "Die feierliche schriftliche Einladung an alle Meister einer Stadt zur jährlichen Zunftversammlung.",
+          "Eine breite hölzerne Laderampe an der Stadtmauer für schwere Lieferwagen der Handwerker.",
+          "Ein hölzerner Schaukasten am Marktplatz, in dem gelungene Gesellenstücke ausgestellt wurden."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_20",
+        "word": "Ortgang",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɔʁtˌɡaŋ/",
+        "trueDefinition": "Der seitliche Abschluss einer geneigten Dachfläche an der Giebelseite eines Gebäudes zwischen Traufe und First.",
+        "fakeDefinitions": [
+          "Ein schmaler, überdachter Gang zwischen der Werkstatt und dem Wohnhaus eines Handwerkers.",
+          "Der feierliche Rundgang der Baukommission durch ein neu errichtetes öffentliches Gebäude.",
+          "Ein unterirdischer Stollen in alten Bergwerken, der genau entlang der Grundstücksgrenze verlief.",
+          "Die traditionelle Besichtigung einer fremden Stadt durch einen frisch eingetroffenen Wandergesellen.",
+          "Ein schmaler steinerner Sims rund um einen Kirchturm zur regelmäßigen Inspektion des Mauerwerks.",
+          "Der vorgeschriebene Fluchtweg für Gesellen durch den Hinterhof einer engen Altstadtschmiede."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_21",
+        "word": "Traufe",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʁaʊ̯fə/",
+        "trueDefinition": "Die untere, waagerechte Tropfkante einer geneigten Dachfläche, an der das ablaufende Regenwasser aufgefangen wird.",
+        "fakeDefinitions": [
+          "Eine tiefe, längliche Rinne in einem Holzblock zum Auffangen von auslaufendem Harz.",
+          "Ein schmaler steinerner Wassertrog direkt neben der Esse zum schnellen Abschrecken von Stahl.",
+          "Die oberste, spitz zulaufende Balkenkante ganz oben auf dem Giebel eines Fachwerkhauses.",
+          "Ein einfacher hölzerner Trichter zum Einfüllen von feinem Sand in steinerne Gussformen.",
+          "Ein feuchter Kellerraum in alten Tischlereien zum schonenden Biegen dünner Holzleisten.",
+          "Der schmale gepflasterte Streifen rund um ein Bauernhaus zum Abstellen von Holzkarren."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_22",
+        "word": "Gaube",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɡaʊ̯bə/",
+        "trueDefinition": "Ein aus einer schrägen Dachfläche heraustretender, mit eigenem kleinem Dach versehener Aufbau für ein Dachfenster.",
+        "fakeDefinitions": [
+          "Ein halbrunder steinerner Torbogen über der Einfahrt eines alten Handwerkerhofes.",
+          "Ein hölzernes Gestell mit schrägem Dach zum regengeschützten Lagern frischer Dachziegel.",
+          "Eine leicht gewölbte Decke aus Ziegelsteinen über einem historischen Backofen.",
+          "Ein altes Schutzbrett über der Eingangstür einer Schmiede gegen herabfallenden Schnee.",
+          "Ein kleines, vergittertes Luftloch knapp über dem Boden zur Belüftung von Gewölbekellern.",
+          "Ein gedrechselter Holzzapfen, der zwei schräge Dachbalken an der Spitze zusammenhält."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_23",
+        "word": "Dachreiter",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈdaxˌʁaɪ̯tɐ/",
+        "trueDefinition": "Ein schlankes, kleines Türmchen, das ohne eigenen Unterbau direkt auf dem Dachfirst einer Kirche oder eines Rathauses sitzt.",
+        "fakeDefinitions": [
+          "Ein schwindelfreier Dachdecker, der ohne Gerüst rittlings auf dem Firstbalken arbeitet.",
+          "Ein gebogener Dachziegel, der genau über der obersten Kante eines Satteldachs verlegt wird.",
+          "Ein hölzerner Sattel mit Werkzeugtaschen, der über den First eines Daches gehängt wird.",
+          "Eine bunt bemalte Wetterfahne aus Kupferblech in Form eines reitenden Postboten.",
+          "Ein schwerer Holzbalken, der während des Richtfestes provisorisch über zwei Giebel gelegt wird.",
+          "Ein eiserner Schneefanghaken, der im Winter schwere Schneelawinen vom Dach bremst."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_24",
+        "word": "Pfette",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpfɛtə/",
+        "trueDefinition": "Ein waagerecht in Längsrichtung des Daches verlaufender Haupttragbalken, auf dem die schrägen Dachsparren ruhen.",
+        "fakeDefinitions": [
+          "Eine dünne Schicht aus Kalk und Tierhaaren als erster Unterputz auf alten Ziegelwänden.",
+          "Ein schmaler, keilförmiger Holzspan zum Ausgleichen unebener Dielenbretter.",
+          "Eine fette, geschmeidige Lehmmischung, mit der Hafner undichte Ofenfugen abdichteten.",
+          "Ein breites Lederband am Handgelenk von Steinmetzen zum Schutz vor scharfen Splittern.",
+          "Ein kleiner eiserner Maueranker in S-Form an den Außenwänden alter Backsteinhäuser.",
+          "Ein kräftiger Holzpflock zum Spannen der Schnur beim exakten Mauern einer geraden Wand."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_25",
+        "word": "Kehlbalken",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkeːlˌbalkn̩/",
+        "trueDefinition": "Ein waagerechter Querbalken im Dachstuhl, der zwei gegenüberliegende Dachsparren auf halber Höhe stabilisierend verbindet.",
+        "fakeDefinitions": [
+          "Ein rundlich ausgehöhlter Holzbalken, der früher als einfache Regenrinne an Bauernhäusern diente.",
+          "Der unterste, besonders dicke Balken eines Fachwerkhauses direkt über dem Steinfundament.",
+          "Ein verzierter Querbalken über dem Kamin, in den das Baujahr des Hauses eingeschnitzt wurde.",
+          "Ein schräger Stützbalken, der einen vorspringenden Erker von unten gegen die Wand abstützt.",
+          "Ein spezieller Hobelbalken in der Tischlerei, auf dem geschwungene Zierleisten ausgearbeitet werden.",
+          "Ein abgerundeter Deckenbalken in alten Werkstätten, über den schwere Seile für Lasten liefen."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_26",
+        "word": "Gefach",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ɡəˈfax/",
+        "trueDefinition": "Der von Holzbalken umschlossene Zwischenraum einer Fachwerkwand, der mit Lehmflechtwerk oder Mauerwerk ausgefüllt wird.",
+        "fakeDefinitions": [
+          "Ein geordnetes Wandregal mit dutzenden kleinen Fächern für Nägel, Schrauben und Beschläge.",
+          "Die kunstvoll geschnitzte Holzverkleidung unter einem vorstehenden Erkerfenster.",
+          "Ein doppeltes Dachgewölbe über großen Kirchenschiffen zur Verbesserung der Raumakustik.",
+          "Die Gesamtheit aller tragenden Balken, die vor dem Aufbau am Boden nummeriert werden.",
+          "Ein geschützter Verschlag unter einer Holztreppe zur Lagerung von trockenem Bauholz.",
+          "Ein schmaler Hohlraum in einer Außenwand zur besseren Wärmedämmung alter Stadthäuser."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_27",
+        "word": "Rähm",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ʁɛːm/",
+        "trueDefinition": "Der obere waagerechte Abschlussbalken einer Fachwerkwand, der alle senkrechten Ständer verbindet und die Deckenbalken trägt.",
+        "fakeDefinitions": [
+          "Ein großer hölzerner Spannrahmen, auf dem Gerber nasse Tierhäute an der Luft trockneten.",
+          "Die feine, cremige Kalkschicht, die sich oben auf abgelagertem Sumpfkalk bildet.",
+          "Ein schmaler Zierrahmen aus Stuck um runde Oberlichter über barocken Haustüren.",
+          "Ein langer hölzerner Hebel, mit dem Zimmerleute schwere Balken auf das Gerüst stemmten.",
+          "Die glatte, entrindete Längsseite eines frisch gefällten Fichtenstamms im Sägewerk.",
+          "Ein einfaches Holzgestell zum gleichmäßigen Aufspannen von frischem Pergament."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_28",
+        "word": "Knagge",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈknakə/",
+        "trueDefinition": "Ein kleines, konsolenartiges oder schräges Stützholz, das vorspringende Balken, Dachüberstände oder Obergeschosse abfängt.",
+        "fakeDefinitions": [
+          "Ein fest verwachsener Astknoten im Bauholz, an dem selbst scharfe Hobelmesser ausbrechen.",
+          "Ein kurzer, klobiger Holzkeil zum Festklemmen eines losen Hammerkopfes auf dem Stiel.",
+          "Ein lautes Knacken im frisch errichteten Dachstuhl, wenn sich das Holz erstmals setzt.",
+          "Ein gezacktes eisernes Sperrrad an einer historischen Seilwinde auf Baustellen.",
+          "Ein altes, abgenutztes Stemmeisen, das nur noch zum Entfernen von altem Putz dient.",
+          "Ein hölzerner Türriegel mit Kerbe, der schwere Scheunentore von innen sicher verriegelt."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_29",
+        "word": "Schwalbenschwanz",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃvalbn̩ˌʃvant͡s/",
+        "trueDefinition": "Eine äußerst zugfeste, trapezförmig ausgeschnittene Holzverbindung, bei der Zapfen und Aussparung formschlüssig ineinandergreifen.",
+        "fakeDefinitions": [
+          "Ein zweigeteiltes, spitz zulaufendes Kupferblech am unteren Ende historischer Regenrohre.",
+          "Ein besonders feiner Pinsel mit gespaltener Spitze zum Ziehen doppelter Zierlinien.",
+          "Ein geschwungener Ziergiebel mit doppelter Spitze an norddeutschen Kaufmannshäusern.",
+          "Eine lange, schmale Handsäge mit gekrümmtem Griff zum Aussägen feiner Rundungen.",
+          "Ein doppelter Lederschurz mit seitlichen Schlitzen, den Hufschmiede bei der Arbeit tragen.",
+          "Eine dreieckige Aussparung im Mauerwerk unter dem Dach als geschützter Nistplatz."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_30",
+        "word": "Raubank",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁaʊ̯ˌbaŋk/",
+        "trueDefinition": "Ein besonders langer Handhobel der Tischler zum präzisen Glätten und absolut geraden Abrichten langer Bretter und Kanten.",
+        "fakeDefinitions": [
+          "Eine grobe, unbehobelte Holzbank im Vorraum einer Werkstatt zum Abstellen roher Baumstämme.",
+          "Ein schweres Metallgestell, auf dem Gerber raue Tierhäute mit scharfen Klingen abschabten.",
+          "Ein rauer Sandsteinblock in der Schmiede, auf dem stumpfe Werkzeuge grob vorgeschliffen wurden.",
+          "Die erste Arbeitsstation eines neuen Lehrlings, an der er zunächst nur Holz grob entrindete.",
+          "Ein langer, rauer Arbeitstisch im Steinbruch zum Sortieren gebrochener Schieferplatten.",
+          "Ein eiserner Schraubstock mit gezahnten Backen zum Festhalten runder Wasserrohre."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_31",
+        "word": "Simshobel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈzɪmsˌhoːbl̩/",
+        "trueDefinition": "Ein schmaler Hobel, dessen Messer bis an die Seitenkanten reicht, zum exakten Nacharbeiten von Falzen, Ecken und Absätzen.",
+        "fakeDefinitions": [
+          "Ein gebogener Hobel mit halbrunder Sohle zum Ausarbeiten runder Fensterbänke aus Stein.",
+          "Ein großer Zweimannhobel mit zwei seitlichen Griffen zum Glätten ganzer Dachbalken.",
+          "Ein kleines Messingwerkzeug zum Abziehen dekorativer Stuckprofile an Zimmerdecken.",
+          "Ein besonders feiner Miniaturhobel der Geigenbauer zum Aushöhlen dünner Fichtendecken.",
+          "Ein Hobel mit gezahntem Eisen zum Aufrauen von Holzflächen vor dem Verleimen.",
+          "Ein schwerer Eisenhobel zum Entgraten scharfer Kanten an frisch geschnittenem Kupferblech."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_32",
+        "word": "Schweifhobel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃvaɪ̯fˌhoːbl̩/",
+        "trueDefinition": "Ein kleines, mit beiden Händen geführtes Hobelwerkzeug mit sehr kurzer Sohle zum Glätten gekrümmter und geschwungener Holzteile.",
+        "fakeDefinitions": [
+          "Ein langer Handhobel mit auffällig geschwungenem Griff aus gebogenem Buchenholz.",
+          "Ein spezieller Hobel der Stellmacher, der lange, gedrehte Holzspäne für Polsterungen erzeugt.",
+          "Ein breites Schabeisen zum schnellen Entfernen von altem Anstrich auf geschwungenen Türen.",
+          "Ein kleiner Hobel mit auswechselbaren Messern zum Einfräsen wellenförmiger Ziermuster.",
+          "Ein Werkzeug der Bürstenbinder zum gleichmäßigen Kürzen langer Rosshaarbüschel.",
+          "Ein schmaler Hobel mit gebogener Klinge zum Aushöhlen hölzerner Dachrinnen."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_33",
+        "word": "Ziehklinge",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈt͡siːˌklɪŋə/",
+        "trueDefinition": "Ein flaches, scharfkantiges Stück Federstahl mit feinem Grat, mit dem Tischler hauchdünne Späne zum Glätten feiner Hölzer abziehen.",
+        "fakeDefinitions": [
+          "Ein langes Messer mit zwei Griffen zum Abziehen der Rinde von frisch gefällten Stämmen.",
+          "Ein schmales Eisenblatt, das beim Drahtziehen zum Abschneiden überschüssiger Metallreste dient.",
+          "Ein gezackter Metallspachtel zum gleichmäßigen Aufziehen von Fliesenkleber an Wänden.",
+          "Ein spitzes Lederwerkzeug zum Herausziehen fester Nähte aus abgetragenen Stiefeln.",
+          "Eine schmale, biegsame Sägeklinge ohne Griff zum Durchtrennen enger Holzverbindungen.",
+          "Ein scharfer Glaserhaken zum sauberen Nachziehen frisch eingeritzter Bruchkanten im Glas."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_34",
+        "word": "Klüpfel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈklʏpfl̩/",
+        "trueDefinition": "Ein runder oder zylindrischer Holzhammer aus hartem Weißbuchenholz, den Holzbildhauer und Steinmetze für ihre Meißel nutzen.",
+        "fakeDefinitions": [
+          "Ein kleiner hölzerner Klöppel zum Drehen feiner Spitze auf einem gepolsterten Kissen.",
+          "Ein dicker Knoten am Ende eines schweren Baugerüstseils gegen das Herausrutschen.",
+          "Ein kleiner rundlicher Holzknopf zum Verschließen geschnitzter Truhendeckel.",
+          "Ein rundes Polierkissen aus Wolle und Leder zum Auftragen von Schellack auf Möbel.",
+          "Ein kurzes, dickes Rundholz, mit dem Zimmerleute verkeilte Zapfen aus Balken lösen.",
+          "Ein runder Bleistempel, mit dem geprüfte Zinngießer ihre fertigen Krüge kennzeichneten."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_35",
+        "word": "Fäustel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈfɔɪ̯stl̩/",
+        "trueDefinition": "Ein kurzer, schwerer Hammer mit beidseitig flacher, gedrungener Schlagfläche für Steinmetz-, Maurer- und Bergbauarbeiten.",
+        "fakeDefinitions": [
+          "Ein derber Lederhandschuh ohne einzelne Finger zum sicheren Anfassen heißer Eisenstangen.",
+          "Ein runder Holzgriff mit eiserner Spitze zum Einschlagen kleiner Ziernägel mit der Handfläche.",
+          "Ein kurzer, kräftiger Meißel, der ohne Hammer allein durch Handdruck im weichen Sandstein geführt wird.",
+          "Ein kleines, kugeliges Bleigewicht am Ende einer Maurerschnur gegen starken Wind.",
+          "Ein dicker Filzballen zum Einreiben von Leinöl in frisch geschliffene Eichentische.",
+          "Ein kurzer Holzschlägel, mit dem Böttcher lose Fassreifen vorsichtig zurechtklopfen."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_36",
+        "word": "Schlägel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃlɛːɡl̩/",
+        "trueDefinition": "Ein schwerer Hammer im Bergbau und Handwerk, historisch vor allem bekannt aus dem gekreuzten Bergbausymbol Schlägel und Eisen.",
+        "fakeDefinitions": [
+          "Ein langer eiserner Hebel zum Anheben schwerer Mühlsteine bei der jährlichen Wartung.",
+          "Ein schweres Fallgewicht an einem hölzernen Gerüst zum Einschlagen langer Brückenpfähle.",
+          "Ein breites, flaches Brett mit Stiel zum Festklopfen von nassem Lehm in Fachwerkwänden.",
+          "Ein dicker Lederriemen, der in alten Mühlen die Kraft vom Wasserrad auf das Mahlwerk übertrug.",
+          "Ein kräftiger Holzbügel, mit dem Dachdecker neue Schieferplatten auf ihre Festigkeit abklopften.",
+          "Ein gebogener Schmiedehammer mit sehr schmaler Finne zum Austreiben dünner Kupferkessel."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_37",
+        "word": "Esse",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈɛsə/",
+        "trueDefinition": "Die mit einem Gebläse betriebene Feuerstelle einer Schmiede, in der Metall zum Schmieden glühend erhitzt wird.",
+        "fakeDefinitions": [
+          "Ein kleines, rundes Prüfzeichen, das Goldschmiede in echte Silberarbeiten einschlagen.",
+          "Ein schmaler steinerner Abzugsschacht für feuchte Luft in alten Färbereien.",
+          "Eine zähe, erhitzte Mischung aus Baumharz und Wachs zum Abdichten alter Holzboote.",
+          "Die geschwungene S-Form zweier ineinandergreifender Schmiedezangen im Zunftwappen.",
+          "Ein langes, flaches Kühlbecken aus Stein zum langsamen Härten langer Schwertklingen.",
+          "Ein enger Raum neben dem Ziegelofen, in dem geformte Lehmziegel vorgetrocknet wurden."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_38",
+        "word": "Ahle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈaːlə/",
+        "trueDefinition": "Ein spitzes, nadelförmiges Stechwerkzeug mit gedrechseltem Griff zum Vorstechen von Löchern in Leder, Holz oder Pappe.",
+        "fakeDefinitions": [
+          "Ein langer, schmaler Hobel mit gebogener Klinge zum Aushöhlen hölzerner Holzschuhe.",
+          "Ein biegsamer Stahlstreifen zum Prüfen sehr enger Fugen zwischen zwei Steinquadern.",
+          "Eine feine, geölte Schnur aus Hanf, mit der Buchbinder mehrere Papierlagen zusammenheften.",
+          "Ein glattes Knochenwerkzeug zum faltenfreien Glattstreichen von feuchtem Leder.",
+          "Eine schmale Messinglehre zum Messen der genauen Stärke dünner Blechtafeln.",
+          "Ein langer, dünner Pinsel zum Vergolden schwer zugänglicher Vertiefungen an Bilderrahmen."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_39",
+        "word": "Pfriem",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/pfʁiːm/",
+        "trueDefinition": "Ein spitzes, stiftförmiges Handwerkzeug mit Heft zum Stechen, Weiten von Löchern oder Einziehen von Fäden in Leder und Stoff.",
+        "fakeDefinitions": [
+          "Ein kleiner keilförmiger Holzstift zum Fixieren lockerer Stuhlbeine ohne Metallnägel.",
+          "Ein feiner Metallkamm zum Gleichrichten der Borsten bei der Herstellung von Pinseln.",
+          "Eine erste, dünne Grundierung aus Kreide und Leim auf rohen Holzschnitzereien.",
+          "Ein schmaler, scharfer Meißel zum Ausstemmen rechteckiger Schlüssellöcher in Türen.",
+          "Ein kurzer Lederriemen zum Festhalten kleiner Werkstücke auf dem Knie des Sattlers.",
+          "Ein kleines Messinglot zum Prüfen der Tiefe neu gebohrter Zapfenlöcher im Balken."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_40",
+        "word": "Knieriemen",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkniːˌʁiːmən/",
+        "trueDefinition": "Ein geschlossener Lederriemen, mit dem Schuster den zu bearbeitenden Schuh mit dem Fuß über dem eigenen Knie festspannen.",
+        "fakeDefinitions": [
+          "Ein gepolsterter Lederschutz mit Schnalle, den Fliesenleger und Pflasterer beim Knien tragen.",
+          "Ein stark gebogener Holzbalken im Schiffsbau, der Deck und Bordwand rechtwinklig verbindet.",
+          "Ein schmaler Antriebsriemen aus Rindsleder für fußbetriebene Drechselbänke.",
+          "Ein verstärkter Lederbesatz an den Knien der traditionellen Zunfthose der Zimmerleute.",
+          "Ein langes Messband aus Leder, das Schneider um das Knie wickelten, um es griffbereit zu haben.",
+          "Ein biegsames Metallband zum Verbinden zweier schräg aneinanderstoßender Ofenrohre."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_41",
+        "word": "Pechdraht",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈpɛçˌdʁaːt/",
+        "trueDefinition": "Ein mehrfädiges, mit Schusterpech eingeriebenes, besonders reißfestes und wasserabweisendes Nähgarn für Schuhmacher und Sattler.",
+        "fakeDefinitions": [
+          "Ein dünner, schwarz gebrannter Eisendraht zum sicheren Festbinden von Dachziegeln bei Sturm.",
+          "Ein erhitzter Metalldraht zum sauberen Abtrennen frischer Tongefäße von der Töpferscheibe.",
+          "Ein mit Baumharz getränkter Docht zum Anzünden großer Schmiedefeuer am frühen Morgen.",
+          "Ein biegsamer Messingdraht, mit dem Kesselflicker gerissene Tonkrüge außen fest umschnürten.",
+          "Ein grober Stahldraht zum Reinigen verrußter Ofenrohre und enger Schornsteine.",
+          "Ein schwarzer Drahtstift ohne Kopf zum unsichtbaren Befestigen feiner Holzleisten."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_42",
+        "word": "Rocken",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʁɔkn̩/",
+        "trueDefinition": "Der aufrechte Stab oder das hölzerne Gestell am Spinnrad, auf dem unversponnener Flachs oder Wolle zum Abzupfen befestigt wird.",
+        "fakeDefinitions": [
+          "Ein schwerer hölzerner Webbaum, auf dem das fertige Leinentuch im Webstuhl aufgewickelt wird.",
+          "Ein schwerer, unbehauener Findling, der als Eckstein im Fundament eines Fachwerkhauses dient.",
+          "Ein grob gewebter Arbeitskittel aus ungebleichtem Roggenleinen für Steinmetzlehrlinge.",
+          "Ein langer Holzhebel zum Drehen großer Mühlsteine beim Schärfen der Mahlflächen.",
+          "Ein runder Holzblock mit eingeschnitzter Mulde zum Formen gewölbter Kupferschalen.",
+          "Ein altes Maß für genau zwölf aufeinander gestapelte Bündel trockener Dachschindeln."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_43",
+        "word": "Haspel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈhaspl̩/",
+        "trueDefinition": "Ein drehbares Gestell mit Kurbel zum Aufwickeln von gesponnenem Garn zu Strängen sowie eine einfache Seilwinde im Bergbau.",
+        "fakeDefinitions": [
+          "Ein kleiner eiserner Überwurf mit Öse zum Verschließen hölzerner Werkzeugkästen.",
+          "Ein ungeduldiger junger Geselle, der beim Hobeln zu hastig arbeitet und das Holz ausreißt.",
+          "Eine gezahnte Holzfeile mit grobem Hieb zum schnellen Formen weicher Lindenholzblöcke.",
+          "Ein schmales, gebogenes Zieheisen zum Abschälen von Weidenrinde in der Korbmacherei.",
+          "Ein kleines hölzernes Schaufelrad in einem Bach zum Antrieb einer einfachen Schleifscheibe.",
+          "Eine geflochtene Schlinge aus Hanf zum sicheren Tragen langer Holzbohlen zu zweit."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_44",
+        "word": "Karde",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈkaʁdə/",
+        "trueDefinition": "Ein kammartiges Werkzeug mit feinen, gebogenen Drahtzähnen zum Auflockern, Entwirren und Ausrichten von roher Schafwolle.",
+        "fakeDefinitions": [
+          "Eine feste Schablone aus starkem Karton zum Übertragen von Schnittmustern auf Leder.",
+          "Eine schmale, gerade Einkerbung in einem Dachbalken zur Aufnahme eines Querbalkens.",
+          "Ein rauer Stein aus dem Flussbett zum Aufrauen von glattem Leder vor dem Verkleben.",
+          "Ein kurzes, breites Messer zum gleichmäßigen Abschneiden überstehender Holzkeile.",
+          "Eine eiserne Klammer mit zwei Spitzen zum provisorischen Zusammenhalten schwerer Balken.",
+          "Ein steifes Bürstenbrett zum Auftragen von heißem Knochenleim auf große Möbelflächen."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_45",
+        "word": "Walkmühle",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈvalkˌmyːlə/",
+        "trueDefinition": "Eine wasserbetriebene Handwerksmühle, in der gewebte Wollstoffe durch schwere Holzstampfer verfilzt und verdichtet wurden.",
+        "fakeDefinitions": [
+          "Eine historische Tretmühle, die von Arbeitern durch ständiges Gehen im Inneren angetrieben wurde.",
+          "Eine spezielle Mühle zum Zermahlen getrockneter Baumrinde für die benachbarte Gerberei.",
+          "Ein kleines Mahlwerk zum Zerkleinern harter Farbsteine für die Herstellung von Ölfarben.",
+          "Eine bewegliche Schiffsmühle, die je nach Wasserstand an verschiedenen Stellen im Fluss ankerte.",
+          "Ein schweres Walzwerk in einer Zinngießerei zum Ausrollen dünner Zinnbleche.",
+          "Eine bäuerliche Ölmühle, in der geschälte Walnüsse zu feinem Speise- und Holzöl gepresst wurden."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_46",
+        "word": "Lohgrube",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈloːˌɡʁuːbə/",
+        "trueDefinition": "Eine tief in den Boden eingelassene Grube einer Gerberei, in der Tierhäute über Monate in Eichenrindenbrühe gegerbt wurden.",
+        "fakeDefinitions": [
+          "Eine feuerfeste Grube unter einer Schmiedeesse zum Auffangen heißer Schlacke und Asche.",
+          "Ein ausgehobenes Becken auf einer Baustelle, in dem gebrannter Kalk mit Wasser gelöscht wurde.",
+          "Eine tiefe Lehmgrube neben einer Ziegelei, aus der der Rohstoff für Mauersteine gestochen wurde.",
+          "Eine kleine Vertiefung im Boden einer Gießerei, in der große Kirchenglocken gegossen wurden.",
+          "Ein überdachter Erdgraben, in dem Zimmerleute frisch geschlagene Eichenstämme jahrelang wässerten.",
+          "Eine flache Grube in der Köhlerei zum Sammeln von flüssigem Holzteer neben dem Meiler."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_47",
+        "word": "Schmiege",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃmiːɡə/",
+        "trueDefinition": "Ein verstellbares Winkelmaß mit zwei durch eine Schraube verbundenen Schenkeln zum Abnehmen und Übertragen beliebiger Winkel.",
+        "fakeDefinitions": [
+          "Eine geschmeidige, elastische Kelle aus Federstahl zum Glätten gebogener Putzflächen.",
+          "Ein besonders weicher Lederlappen zum streifenfreien Polieren von Messingbeschlägen.",
+          "Eine sanft gerundete Holzleiste, die den Übergang zwischen Wand und Decke verdeckt.",
+          "Eine biegsame Holzlatte zum Anzeichnen gleichmäßiger Bögen auf großen Werkstücken.",
+          "Ein feines Schmierfett aus Talg und Graphit für hölzerne Schraubspindeln an Hobelbänken.",
+          "Eine eng anliegende Manschette aus Blei rund um einen Schornstein auf einem Ziegeldach."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_48",
+        "word": "Streichmaß",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈʃtʁaɪ̯çˌmaːs/",
+        "trueDefinition": "Ein Tischlerwerkzeug mit verschiebbarem Holzanschlag und feiner Reißspitze zum Anzeichnen exakter Parallellinien entlang einer Kante.",
+        "fakeDefinitions": [
+          "Ein altes Hohlmaß der Maurer für genau eine gestrichene Schaufel feinen Quarzsand.",
+          "Ein breiter Pinsel mit eingekerbtem Stiel zum Messen der nötigen Farbmenge für eine Wand.",
+          "Ein gerades Holzbrett, mit dem Bäcker und Müller randvolle Getreidescheffel glatt abstreichen.",
+          "Eine Metallschablone der Maler zum Ziehen schnurgerader Farbstreifen an Zimmerwänden.",
+          "Ein kalibriertes Holzlineal mit Farbkissen zum Markieren der genauen Sägelinie auf Brettern.",
+          "Ein kleines Messgerät der Stuckateure zum Prüfen der gleichmäßigen Dicke von frischem Gipsputz."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_49",
+        "word": "Traufel",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/ˈtʁaʊ̯fl̩/",
+        "trueDefinition": "Eine rechteckige, flache Platte aus Stahlblech mit mittigem Bügelgriff zum gleichmäßigen Aufziehen und Glätten von Putz und Mörtel.",
+        "fakeDefinitions": [
+          "Ein kleines Kupferröhrchen am unteren Rand eines Dachfensters zum Ableiten von Kondenswasser.",
+          "Ein schmaler, gezackter Meißel zum Auskratzen verwitterter Mörtelfugen in alten Backsteinmauern.",
+          "Ein kleiner Trichter aus Blech zum gezielten Eintröpfeln von Leinöl in enge Türscharniere.",
+          "Ein hölzerner Wasserfänger unter einem Schleifstein zum Befeuchten der rotierenden Scheibe.",
+          "Eine spitze Maurerkelle mit besonders schmaler Klinge für filigrane Restaurierungsarbeiten.",
+          "Ein schweres Gewicht aus Gusseisen zum Beschweren frisch verleimter Furnierblätter."
+        ],
+        "deckId": "pack_de_crafts"
+      },
+      {
+        "id": "de_crf_50",
+        "word": "Kartätsche",
+        "partOfSpeech": "Substantiv",
+        "pronunciation": "/kaʁˈtɛːt͡ʃə/",
+        "trueDefinition": "Eine lange, absolut gerade Holz- oder Metalllatte, mit der Maurer und Stuckateure frischen Putz oder Estrich plan abziehen.",
+        "fakeDefinitions": [
+          "Eine derbe Ledertasche mit vielen kleinen Fächern, die Zimmerleute am Gürtel tragen.",
+          "Eine besonders harte Drahtbürste zum schnellen Entfernen von Rost auf alten Eisenbeschlägen.",
+          "Eine schwere Eisenklammer zum Zusammenziehen zweier frisch verleimter Tischplatten.",
+          "Ein grobes Sieb mit Holzrahmen zum Aussondern kleiner Steine aus feinem Mauersand.",
+          "Ein rechteckiger Holzklotz mit aufgenageltem Filz zum Nachreiben von feuchtem Kalkputz.",
+          "Eine schmale Blechschere mit langen Griffen zum Schneiden dicker verzinkter Dachbleche."
+        ],
+        "deckId": "pack_de_crafts"
+      }
+    ]
+  }
+}
